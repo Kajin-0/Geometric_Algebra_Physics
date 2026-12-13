@@ -251,6 +251,99 @@ checks remain complete. Chapter 4's superposition and interference
 narrative is next; the full core audit, assembly and versioned first
 edition remain pending.
 
+## Editorial development E5 — chapter 4
+
+[Combining fields](../text/04-superposition.md) is now a developed
+teaching draft. It starts from linear superposition and derives the
+mutual terms in the field square, energy density and Poynting vector.
+The full brackets \(\{A,B\}=AB+BA\) and \([A,B]=AB-BA\) fix the
+otherwise ambiguous factor of two. The symmetric product is
+scalar–pseudoscalar, and the antisymmetric product is a bivector.
+
+The core explicitly distinguishes the bilinear overlap
+\(\mathbf Z_1\cdot\mathbf Z_2\) from the Hermitian overlap
+\(\mathbf Z_1^\dagger\mathbf Z_2\). The crossing-field construction
+derives
+
+$$
+\chi=\sqrt{u_1u_2}(1-\cos\varphi),\qquad
+u=u_1+u_2+\sqrt{u_1u_2}(1+\cos\varphi)\cos\delta.
+$$
+
+The invariant pair depends on the phase sum, while energy interference
+depends on the phase difference in the specified transverse bases.
+All densities and angles use one observer, and the fields are
+instantaneous rather than implicitly time averaged.
+The complete-square identity
+
+$$
+u-\chi=(\sqrt{u_1}-\sqrt{u_2})^2
++2\sqrt{u_1u_2}(1+\cos\varphi)\cos^2(\delta/2)
+$$
+
+gives the exact zero-local-flux conditions and separates a nonzero rest
+field from co-propagating cancellation.
+
+The worked equal-amplitude, opposite-duality example cancels the magnetic
+field explicitly. A [vector figure](../text/figures/04-crossing-fields.svg)
+shows the \(60^\circ\) case, for which \(u=\chi=u_0/2\).
+Co-propagating interference and unequal opposite profiles supply the
+contrasts. Signed profile amplitudes yield
+\(\chi=2\epsilon_0|f_+f_-|\) and
+\(\mathbf v_{\rm rest}/c=(|f_+|-|f_-|)\hat z/(|f_+|+|f_-|)\),
+with the zero/null exceptions explicit.
+The choice \(f_+=3E_0/2,\ f_-=E_0/2\) recovers chapter 2's
+\(v_E=4c/5\) and \(v_{\rm rest}=c/2\).
+
+Commutation is proved equivalent to complex proportionality for a nonzero
+base; the positive Hermitian denominator supplies a smooth multiplier
+even for a null base. Chapter 3 then supplies non-null vacuum rigidity.
+The sandwich identity \(ABA=2KA-A^2B\) gives a normalized non-null
+involution and an unnormalized null map with complex rank one and square
+zero. Operator examples use a dimensionless reference.
+
+The fixed-coordinate half-turn example preserves the field square but
+produces both an electric-current sector and a Faraday residual.
+Rotating the spatial argument as well restores a vacuum wave.
+This gives a direct conceptual transition into rotors and covariance.
+Existing §4.3, the angular/Fourier paragraph in §4.5, and §4.6 with its
+exercises remain unchanged; their general theorems are not newly audited
+or promoted by this pass.
+
+The [six complete solutions](../text/solutions/04-superposition-solutions.md)
+cover prediction, derivation, translation, counterexample, assumptions
+and transfer. The [shared convention sheet](../text/conventions.md) now
+includes mutual products, instantaneous energy interference, and the
+distinction between a field square and composition of maps.
+
+Root reproduction of [check_chapter4_core.py](check_chapter4_core.py)
+passed **81 exact identities in nine groups**, comparing all 16 Clifford
+coefficients per equality without numerical sampling.
+The [figure source](plot_chapter4_geometry.py) regenerated a byte-identical
+SVG; both the figure author and root inspected the PNG rendering.
+Separate read-only mathematical and teaching reviews of the actual core
+and answer key passed. The teaching review requested an explicit
+\(\mathbf v_E\) vector in solution 3 alongside its magnitude; that
+completion is included. The
+[verification record](verification-chapter4-20261213.txt) records commands,
+versions, outputs, scope and document checks.
+
+Primary foundations were checked directly: Dressel, Bliokh and Nori,
+*Spacetime algebra as a powerful tool for electromagnetism*, §§3.5.2
+and 3.6.1; Bialynicki-Birula and Bialynicka-Birula, *The role of the
+Riemann–Silberstein vector in classical and quantum theories of
+electromagnetism*, §2; and Kaiser, *Electromagnetic inertia, reactive
+energy, and energy flow velocity*, §4. The text states its normalization
+and bracket conventions. These references support the algebra and energy
+framework; no priority claim is made for the particular specializations.
+The checks are internal review, not external peer review or experiments.
+
+Progress: **four of five** core chapters developed, **twenty-four of
+thirty** core exercise solutions complete, and six separate capstone
+answer checks retained. Chapter 5 is next; the full audit, assembly and
+versioned first-edition release remain pending. This is E5, not GA61
+or a reopening of the discovery campaign.
+
 ## Recorded research results
 
 | ID | Result | Status / next check |
@@ -260,10 +353,10 @@ edition remain pending.
 | GA03 | Exact modulation singular spectrum and sharp residual bound | Derived; reproducible numerical check below; priority unresolved |
 | GA04 | Null twist obstruction and coupled amplitude–phase residual | Established qualitative ingredients; residual derived; review Frobenius scope and sign conventions |
 | GA05 | Sharp temporal and plane-fronted aperture residual bounds | Derived from standard Poincaré inequalities; no claim of universal diffraction or power limit |
-| GA06 | Two-field crossing-angle and interference laws | Derived; numerical check below; priority unresolved |
+| GA06 | Two-field crossing-angle and interference laws | Developed core derivation, local zero-flux criterion and six solutions checked in E5; no priority claim |
 | GA07 | Three-field triangle criterion and attainable proper-energy interval | Derived pointwise; independent proof review and priority check needed |
-| GA08 | Commuting vacuum fields; null and non-null sandwich maps | Derived using bivector algebra; known ingredients |
-| GA09 | Constant non-null sandwich angular residual and finite-energy obstruction | Derived; independent audit needed |
+| GA08 | Commuting vacuum fields; null and non-null sandwich maps | Core proofs and explicit differential counterexample checked in E5; known ingredients and stated scope |
+| GA09 | Constant non-null sandwich angular residual and finite-energy obstruction | Elementary half-turn counterexample checked in E5; general angular/Fourier extension remains optional with independent audit needed |
 | GA10 | Universal finite-input pointwise algebraic rigidity | Derived; compare generalized symmetry classification; independent audit needed |
 | GA11 | Local rotor product rule, covariant derivative and pure-gauge curvature | Established; chapter 5 distinguishes frame changes from active physical rotations |
 | GA12 | Two-probe curvature observability and exact singular spectrum | Separate model proof and full-Gram audit passed; scope clarified: complete calibrated transport responses are assumed, not supplied by Maxwell propagation |

@@ -163,18 +163,18 @@ it belongs to a possible later project.
 ## Current status
 
 The structural consolidation and worked capstone are implemented.
-Chapters 1–3 are developed teaching drafts. Chapter 1 builds the geometric
-product, observer split, full Maxwell expansion, continuity and waves.
-Chapter 2 derives field invariants, the inverse and stress-energy map,
-and the local rest-observer construction.
-Chapter 3 derives the complete multiplier product rule, non-null rigidity,
-arbitrary null traveling profiles and the coupled transverse exception
-to a real-multiplier restriction. A laboratory-time gate exposes the
-difference between algebraic nullity and a Maxwell solution; independent
-counterpropagating profiles prepare the transition to superposition.
-Each chapter has six complete solutions.
-The shared [convention sheet](text/conventions.md) includes the multiplier
-and duality conventions; the final cross-chapter consistency audit remains.
+Chapters 1–4 are developed teaching drafts. They progress from the
+geometric product and Maxwell translation to field invariants and rest
+observers, then modulation and the geometry of superposition.
+Chapter 4 now distinguishes bilinear invariant products from Hermitian
+energy products, works through a crossing-field cancellation with a
+geometric figure, and compares co-propagating and unequal opposite waves.
+The commutator and sandwich identities lead to an explicit counterexample:
+rotating field components alone can preserve invariants while violating
+Maxwell; rotating the spatial argument as well repairs the wave.
+Each developed chapter has six complete solutions.
+The shared [convention sheet](text/conventions.md) includes the product
+and map conventions; the final cross-chapter consistency audit remains.
 
 | Unit | Development status | Complete exercise solutions |
 |---|---|---|
@@ -182,14 +182,14 @@ and duality conventions; the final cross-chapter consistency audit remains.
 | Chapter 1 | Developed draft; focused mathematical and teaching checks complete | [6 of 6](text/solutions/01-one-field-solutions.md) |
 | Chapter 2 | Developed draft; focused mathematical and teaching checks complete | [6 of 6](text/solutions/02-field-geometry-solutions.md) |
 | Chapter 3 | Developed draft; focused mathematical and teaching checks complete | [6 of 6](text/solutions/03-modulation-solutions.md) |
-| Chapter 4 | Source draft; next to develop | 0 of 6 in the planned answer key |
-| Chapter 5 | Source draft; development pending | 0 of 6 in the planned answer key |
+| Chapter 4 | Developed draft; focused mathematical and teaching checks complete | [6 of 6](text/solutions/04-superposition-solutions.md) |
+| Chapter 5 | Source draft; next to develop | 0 of 6 in the planned answer key |
 | Closing field laboratory | Worked capstone; internal mathematical review complete | 6 of 6 closing answer checks |
 
-The active pass remains **core development**. The next unit is chapter 4:
-work through superposition and interference, distinguish complex bilinear
-from Hermitian products, and connect the elementary sandwich identity to
-the difference between an algebraic transformation and a Maxwell solution.
-The core answer key stands at **18 of 30**.
+The active pass remains **core development**. The next unit is chapter 5:
+introduce a plane-rotation rotor and its half-angle, distinguish an active
+field change from a change of frame, and derive the connection and
+curvature statements with every derivative contribution explicit.
+The core answer key stands at **24 of 30**.
 The full five-chapter audit, assembled manuscript and versioned first
 edition remain unfinished.

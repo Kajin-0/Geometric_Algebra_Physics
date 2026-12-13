@@ -197,4 +197,38 @@ does not establish the field equation for a varying multiplier.
 The local polar form \(h=e^{\alpha+I\theta}\) requires \(h\ne0\) and a
 local phase branch. The Cartesian form \(a+Ib\) includes zeros.
 
+## Mutual products and field maps
+
+The core uses full brackets,
+
+$
+[A,B]=AB-BA,\qquad \{A,B\}=AB+BA.
+$
+
+For bivectors, \(K=(AB+BA)/2\) is scalar–pseudoscalar and
+\([A,B]/2\) is a bivector. In the observer's complex-vector translation,
+
+$
+K\longleftrightarrow\mathbf Z_A\cdot\mathbf Z_B,\qquad
+[A,B]\longleftrightarrow2i\,\mathbf Z_A\times\mathbf Z_B.
+$
+
+The dot and cross products in these equations are bilinear, without
+complex conjugation. Energy interference instead uses
+
+$
+u_{A+B}=u_A+u_B+
+\epsilon_0\operatorname{Re}(\mathbf Z_A^\dagger\mathbf Z_B).
+$
+
+Here the dagger conjugates the first vector's components. It is not
+spacetime reversion. The energy formula and all quoted angles/directions
+use the same observer, with instantaneous fields rather than cycle averages.
+
+Chapter 4's operator examples take \(A\) dimensionless and \(B\) in
+field units. For non-null \(A\), \(M_A(B)=ABA^{-1}\) obeys
+\(M_A^2=\mathrm{Id}\). For null \(A\), \(N_A(B)=ABA\) instead obeys
+\(N_A^2=0\). These squares denote composition of maps; a field square
+such as \(B^2\) is a different operation.
+
 Return to [chapter 1](01-one-field.md) or the [reading map](00-reading-map.md).

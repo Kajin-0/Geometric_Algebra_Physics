@@ -52,10 +52,10 @@ proof status and checks.
 | GA03 | Nearly null modulation sensitivity | Chapter 3 extension; physical interpretation before singular-spectrum proof |
 | GA04 | Null twist and coupled amplitude/phase | Core chapter 3 includes a constant-null transverse cancellation example; varying-direction twist and general compatibility remain optional, with Frobenius and global prerequisites explicit |
 | GA05 | Duration and aperture residuals | Chapter 3 extension; distinguish residual from power, diffraction and bandwidth |
-| GA06 | Two-field invariants and interference | Core chapter 4; crossing and counterpropagating examples |
+| GA06 | Two-field invariants and interference | Core chapter 4 developed: explicit bilinear/Hermitian distinction, crossing-field figure, complete local zero-flux criterion, co-/counterpropagating contrasts and six worked solutions |
 | GA07 | Three-field invariant triangle | Chapter 4 extension; finish outstanding proof audit before promotion |
-| GA08 | Commuting fields and sandwich maps | Core chapter 4 elementary identities; optional null-map/operator refinements |
-| GA09 | Sandwich angular residual and finite-energy obstruction | Chapter 4 extension; separate Fourier/global assumptions from local algebra |
+| GA08 | Commuting fields and sandwich maps | Core chapter 4 derives smooth proportionality, non-null involution, null nilpotence and the fixed-coordinate Maxwell counterexample; assumptions and units explicit |
+| GA09 | Sandwich angular residual and finite-energy obstruction | A concrete half-turn counterexample is checked in the chapter-4 core; exact angular and Fourier/global claims remain optional and retain their prior audit status |
 | GA10 | Universal pointwise nonlinear rigidity | Chapter 4 extension; not a prerequisite for superposition |
 | GA11 | Rotor connection and curvature | Core chapter 5; rotors and half-angle first |
 | GA12, GA18 | Ideal curvature probes and isotropic designs | Chapter 5 extension; calibrated transport data are extra observables |
@@ -89,6 +89,7 @@ the archive, and no advanced branch is required to finish the five chapters.
 | Duality conjugation versus spacetime reversion | For \(h=a+Ib\), \(\bar h=a-Ib\) while \(\widetilde h=h\); factor order in the derivative matters |
 | Common multiplier versus independent constituent changes | Rigidity of \(hF\) does not prohibit reshaping separate solutions before superposition |
 | Pointwise algebraic preservation versus Maxwell preservation | A null square or unchanged stress-energy map does not determine the derivative residual |
+| Rotated components versus a rotated spatial field | A physical spatial rotation also transforms the field's argument; a fixed-coordinate sandwich alone need not preserve Maxwell |
 | Energy velocity versus rest-frame boost | \(\lvert\mathbf S\rvert/u\) and \(\mathbf S/(u+\chi)\) answer different questions |
 | Instantaneous zero versus full phasor zero | A temporal zero crossing need not eliminate the time derivative |
 | Spacetime versus internal-state or feature-space wedge | The operation generalizes, but its physical space and metric have changed |
