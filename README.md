@@ -12,9 +12,9 @@ This developing text is intended for upper-level undergraduates and graduate stu
 2. [Squaring a field](text/02-field-geometry.md) — invariants, nullity, energy flow, and electromagnetic rest frames.
 3. [Changing a field](text/03-modulation.md) — duality, exact modulation, local rigidity, twist and confinement.
 4. [Combining fields](text/04-superposition.md) — crossing radiation, interference, mutual invariants and nonlinear composition.
-5. Rotating the field and its geometry — planned: rotors, connections, and covariance.
+5. [Rotating a field](text/05-rotating-fields.md) — covariant differentiation, curvature, and electromagnetic probe observability.
 
-The first four chapters are working drafts. Read them in order or follow a physical question of interest.
+The first five chapters are working drafts. Read them in order or follow a physical question of interest.
 
 ## Method
 
