@@ -25,11 +25,14 @@ The detailed scope, remaining passes and definition of done are in
 [BOOK_PLAN.md](BOOK_PLAN.md). The current sources are drafts; the fully
 expanded manuscript and complete core answer key are still to be finished.
 
-Chapter 1 is now a developed teaching draft with its full Maxwell
-translation, worked traveling wave, two contrasts and
-[six complete solutions](text/solutions/01-one-field-solutions.md).
+Chapters 1–2 are now developed teaching drafts, with the full Maxwell
+translation, traveling-wave geometry, field invariants and the local
+energy/rest-observer construction. Each has six complete solutions:
+[chapter 1](text/solutions/01-one-field-solutions.md) and
+[chapter 2](text/solutions/02-field-geometry-solutions.md).
 The [shared convention sheet](text/conventions.md) fixes the algebra and
-SI factors. Chapters 2–5 are next in the core-development pass.
+SI factors. Chapter 3 is next in the core-development pass; the core
+answer key now contains 12 of the planned 30 solutions.
 
 ## Start here
 

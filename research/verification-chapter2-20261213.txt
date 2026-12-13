@@ -1,0 +1,75 @@
+Chapter 2 development verification — 2026-12-13
+Repository: Kajin-0/Geometric_Algebra_Physics
+Editorial milestone: E3; established-physics teaching revision
+
+Command, run from repository root:
+    python research/check_chapter2_core.py
+
+Root reproduction exit code: 0
+Dependency: research/check_chapter1_core.py (imported without executing its tests)
+
+Captured root execution output:
+-------------------------------
+Chapter 2 exact symbolic verification
+Python 3.12.16; SymPy 1.14.0
+Convention: Cl(1,3), F=E+I c B, T(a)=epsilon_0 F a reverse(F)/2
+PASS 01: F squared, pseudoscalar wedge, two-sided inverse numerator, and complex dictionary
+PASS 02: constructive simplicity proof and equal-magnitude nonsimple counterexample
+PASS 03: energy identity, flux bound numerator, and sourced Poynting theorem
+PASS 04: stress map, component signs, Lorentz self-adjointness, and T squared
+PASS 05: rest observer, projectors, and minimal-energy identity with constraints explicit
+PASS 06: crossed-field anchor: energy speed 4c/5, rest speed c/2, and pure-electric rest field
+PASS 07: pure-field contrasts and nonunique rest observers along a common field axis
+PASS 08: null field: rank-one stress, no finite rest energy minimum, and zero-field exception
+PASS 09: energy-flow diagnostic versus the particular rest-boost velocity
+SUCCESS: 9 groups; 76 exact multivector identities; all 16 coefficients checked per identity.
+Non-null rest construction assumes chi>0 and chi^2=epsilon_0^2(p^2+q^2)/4.
+Observer arguments assume future unit timelike vectors; null-wave boost has |beta|<1.
+No floating-point sampling, empirical validation, or global radiation criterion is asserted.
+
+Scope:
+- Real electromagnetic fields in flat spacetime, metric +---.
+- F=E+I c B; script variable b denotes c B and keeps electric-field units.
+- Nine groups; 76 multivector equalities, all 16 coefficients per equality.
+- The 1216 coefficient slots include absent grades; they are not 1216
+  independent physical claims.
+- Arbitrary symbolic field and observer components; no sampled directions.
+- Inverse division assumes p^2+q^2>0; numerator identities are exact.
+- Rest construction assumes chi>0; constraint residuals are explicit.
+- Observer energy inequalities use future unit timelike vectors and
+  positivity of real electromagnetic energy; these assumptions are written.
+- Null-wave boosts have |beta|<1. The limit beta->1 is not an observer.
+- No global radiation, finite-energy beam, material signal-speed, or
+  empirical validation claim is inferred from local algebra.
+
+Internal reviews:
+- Separate mathematical review of the actual expanded chapter and all
+  six saved solutions: PASS; no substantive corrections required.
+- Separate teaching review of the same files: PASS; prompts and answers
+  match, prerequisites are introduced, scope and zero/null cases explicit.
+- Root read the verification implementation and all six solutions.
+- Added the two elementary null-sandwich identities recommended by the
+  teaching review; added the orthogonality explanation for the negative
+  stress eigenspace in the optional projector paragraph.
+
+Document checks passed before saving:
+- 111 relative link paths resolve against the repository tree and new files.
+- The linked exercise anchor resolves to the actual chapter heading.
+- Six numbered exercise headings match six numbered solution headings.
+- Display and inline math delimiters are balanced in the changed Markdown.
+- No unexpected control characters were found in the changed files.
+
+Primary references checked:
+https://justindressel.com/papers/PhysRep.589.1.pdf
+  Dressel, Bliokh and Nori (2015), sections 3.5, 5.3, 7.5.1.
+https://arxiv.org/pdf/1111.2755
+  Ferrando and Saez, section 2; opposite metric signature translated.
+https://arxiv.org/abs/1105.4834
+  Kaiser, invariant energy combination and local flux/density diagnostic.
+https://arxiv.org/abs/2105.05355
+  Johns, difference between the flux ratio and a zero-flux boost.
+
+These are internal mathematical and editorial checks, not external peer
+review, experimental validation, or a research novelty claim.
+The full cross-chapter audit and assembled first edition remain pending.
+

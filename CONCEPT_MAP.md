@@ -47,7 +47,7 @@ proof status and checks.
 
 | Result IDs | Main concept | Destination and editorial treatment |
 |---|---|---|
-| GA01 | Grade separation, invariants, stress-energy and rest frames | Core chapters 1–2; expand component bridge and physical examples |
+| GA01 | Grade separation, invariants, stress-energy and rest frames | Core chapters 1–2 developed with the component bridge, physical examples and twelve worked solutions; final cross-chapter audit pending |
 | GA02 | Local modulation and compatibility | Core chapter 3 for null/non-null modulation; extension for candidate-field compatibility |
 | GA03 | Nearly null modulation sensitivity | Chapter 3 extension; physical interpretation before singular-spectrum proof |
 | GA04 | Null twist and coupled amplitude/phase | Chapter 3 extension; Frobenius and global prerequisites explicit |

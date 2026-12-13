@@ -163,24 +163,29 @@ it belongs to a possible later project.
 ## Current status
 
 The structural consolidation and worked capstone are implemented.
-Chapter 1 is now a developed teaching draft, including the geometric
-product, observer split, full Maxwell expansion, continuity, sourced wave
-equations, a traveling-profile example, two contrasts and six complete
-solutions. The shared [convention sheet](text/conventions.md) is in place;
+Chapters 1–2 are developed teaching drafts. Chapter 1 builds the geometric
+product, observer split, full Maxwell expansion, continuity and waves.
+Chapter 2 derives the field invariants, simplicity and inverse criteria,
+energy identity, stress-energy square and local rest-observer construction.
+Its crossed-field example distinguishes the flux-to-density ratio from
+the boost removing the flux; pure electric and null fields provide the
+contrasts. Each chapter has six complete solutions.
+The shared [convention sheet](text/conventions.md) is in place;
 the remaining chapters still need their cross-chapter consistency audit.
 
 | Unit | Development status | Complete exercise solutions |
 |---|---|---|
 | Entrance and convention sheet | Implemented; final reading audit pending | Not applicable |
 | Chapter 1 | Developed draft; focused mathematical and teaching checks complete | [6 of 6](text/solutions/01-one-field-solutions.md) |
-| Chapter 2 | Source draft; next to develop | 0 of 6 in the planned answer key |
-| Chapter 3 | Source draft; development pending | 0 of 6 in the planned answer key |
+| Chapter 2 | Developed draft; focused mathematical and teaching checks complete | [6 of 6](text/solutions/02-field-geometry-solutions.md) |
+| Chapter 3 | Source draft; next to develop | 0 of 6 in the planned answer key |
 | Chapter 4 | Source draft; development pending | 0 of 6 in the planned answer key |
 | Chapter 5 | Source draft; development pending | 0 of 6 in the planned answer key |
 | Closing field laboratory | Worked capstone; internal mathematical review complete | 6 of 6 closing answer checks |
 
-The active pass remains **core development**. The next unit is chapter 2:
-use the field square to distinguish a pure electric field from a traveling
-wave, then build the energy identity and local rest-frame interpretation.
-The core answer key stands at **6 of 30**. The full five-chapter audit,
+The active pass remains **core development**. The next unit is chapter 3:
+explain constant duality and local modulation, apply the product rule with
+factor order explicit, and compare non-null inversion with a null
+traveling-profile kernel. The core answer key stands at **12 of 30**.
+The full five-chapter audit,
 assembled manuscript and versioned first edition remain unfinished.

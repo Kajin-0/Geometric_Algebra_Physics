@@ -129,11 +129,44 @@ no time-harmonic assumption is implied. The bilinear product
 
 Chapter 2 uses
 \(F^2=p+Iq\),
+\(p=E^2-c^2B^2\), \(q=2c\,\mathbf E\cdot\mathbf B\),
 \(u=\epsilon_0(E^2+c^2B^2)/2\),
 \(\mathbf S=\epsilon_0c^2\mathbf E\times\mathbf B\), and the nonnegative
 proper energy density
 \(\chi=\sqrt{u^2-|\mathbf S|^2/c^2}\).
 At a nonzero null field \(\chi=0\); at the zero field energy-speed ratios
 are undefined.
+
+For nonzero fields, \(\mathbf v_E=\mathbf S/u\) is the local
+flux-to-density ratio and \(v_E=|\mathbf v_E|\). For \(\chi>0\),
+\(\mathbf v_{\rm rest}=\mathbf S/(u+\chi)\) selects the boost along the
+laboratory Poynting vector that removes the local flux. These are different
+quantities. The latter formula's light-speed value at a nonzero null event
+does not define a timelike rest observer.
+
+## Stress-energy and observers
+
+The stress-energy map and its composition square are
+
+$$
+T(a)=\frac{\epsilon_0}{2}Fa\widetilde F,\qquad
+T^2(a)=T(T(a))=\chi^2a.
+$$
+
+An observer is a dimensionless future unit timelike vector \(w\), with
+\(w^2=1\); its physical four-velocity is \(cw\). Its measured energy
+density and spatial energy current are
+
+$$
+u_w=w\cdot T(w),\qquad
+s_w=T(w)-u_ww,\qquad w\cdot s_w=0.
+$$
+
+In that observer's frame, \(s_w\) represents the Poynting vector divided
+by \(c\). Zero flux is \(s_w=0\). For a non-null field, \(\chi>0\) is
+the minimum observer energy density, attained by the local rest observers.
+For a nonzero null field, the infimum is zero but no timelike observer
+attains it. At \(F=0\), every observer sees zero energy and flux.
+These are local statements, not a global rest-frame or radiation test.
 
 Return to [chapter 1](01-one-field.md) or the [reading map](00-reading-map.md).

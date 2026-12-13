@@ -97,6 +97,80 @@ exercise solutions complete. The six capstone answer checks from E1
 remain complete. Next is chapter 2's field-square and energy narrative;
 the full core audit, assembly and versioned first edition remain pending.
 
+## Editorial development E3 — chapter 2
+
+[Squaring a field](../text/02-field-geometry.md) is now a developed teaching
+draft. It derives \(F^2=p+Iq\), proves the simple-field criterion
+\(q=0\) constructively, and checks the two-sided Clifford inverse.
+The equal parallel-field example separates a vanishing scalar invariant
+from nullity. An explicit contraction counterexample prevents transferring
+Clifford invertibility to a different operation.
+
+The energy narrative includes the sourced Poynting identity, the invariant
+\(\chi^2=\epsilon_0^2(p^2+q^2)/4\), and the difference between a complex
+bilinear square and a positive observer-dependent Hermitian norm.
+The stress-energy sandwich is introduced with reversion, its vector
+character, its laboratory energy/flux components, and Lorentz
+self-adjointness. Applying it twice gives \(T^2=\chi^2\mathrm{Id}\).
+
+The chapter constructs
+\[
+w_{\rm rest}=
+\frac{(u+\chi)\gamma_0+(S^i/c)\gamma_i}
+{\sqrt{2\chi(u+\chi)}}
+\]
+for \(\chi>0\), proves that it is future unit timelike, and derives
+\(\mathbf v_{\rm rest}=\mathbf S/(u+\chi)\).
+The observer inequality \(u_w\ge\chi\), with equality exactly at zero
+flux, gives the proper energy density its minimum-energy meaning.
+Rest observers are not unique; boosts along the common field axis form
+a family. Projectors remain an optional reformulation after the direct
+physical construction.
+
+The central crossed-field example \(\mathbf E=2A\hat x,\ c\mathbf B=A\hat y\)
+has \(v_E=4c/5\), \(v_{\rm rest}=c/2\), and
+\(\mathbf E'=\sqrt3A\hat x',\ \mathbf B'=0\).
+The factorization \(F=A\gamma_1(2\gamma_0+\gamma_3)\) gives the rest
+field directly. Pure electric and null traveling fields provide the two
+contrasts. A nonzero null field has positive energy for every timelike
+observer, while \(u_\beta=u(1-\beta)/(1+\beta)\) approaches the unattained
+infimum zero as \(\beta\to1^-\). A field zero instead makes the velocity
+ratios undefined. Local flux, local rest, a regional common observer,
+global radiation and signal velocity are distinguished explicitly.
+
+The [six complete solutions](../text/solutions/02-field-geometry-solutions.md)
+test prediction, derivation, translation, counterexample, assumptions and
+transfer. The pure-electric solution proves
+\(u_w=u[1+2(\alpha_2^2+\alpha_3^2)]\), identifying the full rest-observer
+family and its energy minimum without an external spectral theorem.
+The [convention sheet](../text/conventions.md) now includes dimensionless
+observers, the stress map and both velocity definitions.
+
+The focused [verification script](check_chapter2_core.py) reuses the
+chapter-1 blade product. The root reproduction passed nine groups and
+76 exact multivector identities, comparing all 16 Clifford coefficients
+per equality. General fields and observer components remain symbolic;
+constraint residuals are explicit rather than replaced by numerical
+samples. Separate read-only mathematical and teaching reviews of the
+actual chapter and all six solutions passed. The
+[verification record](verification-chapter2-20261213.txt) preserves the
+command, output, scope and documentary checks.
+
+Primary references were checked: Dressel, Bliokh and Nori §7.5.1 for the
+stress-energy sandwich; Ferrando and Sáez, *On the Bel radiative
+gravitational fields*, §2, for the electromagnetic Rainich, rest-observer
+and energy-minimum results; Kaiser for the invariant energy and flux-ratio
+discussion; Johns for the distinction between flux ratio and a zero-flux
+boost. Metric and field normalizations are translated explicitly.
+These are established results developed for teaching, not a new priority
+claim or GA61 entry. Internal checks are not external peer review or
+experimental validation.
+
+Progress: two of five core chapters developed, twelve of thirty core
+exercise solutions complete. The six capstone answer checks remain
+complete. Chapter 3's product-rule and modulation narrative is next;
+the full core audit, assembly and versioned first edition remain pending.
+
 ## Recorded research results
 
 | ID | Result | Status / next check |
