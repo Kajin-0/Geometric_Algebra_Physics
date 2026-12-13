@@ -373,7 +373,7 @@ be distinguished. The core analysis ends here.
    on and off while keeping it source-free? Explain why changing the two
    constituent profiles separately is a different operation.
 6. Does preserving the field invariants suffice to preserve a Maxwell
-   solution? Compare active rotation with the passive frame description,
+   solution? Compare active rotation with a change of local representation,
    and explain whether either operation introduces spacetime curvature.
 
 ## Answer checks
@@ -391,7 +391,7 @@ be distinguished. The core analysis ends here.
 5. No, on a connected open domain under the stated smoothness assumption.
    Invertibility on the dense non-null set forces a constant multiplier.
    Independent profile changes are not generally a common multiplication.
-6. No. Equation (13) gives an explicit failure. A passive frame change
+6. No. Equation (13) gives an explicit failure. A change of local representation
    transforms the derivative and preserves the physical solution; its
    constructed connection has zero curvature. An active rotation changes
    the field, not the spacetime geometry.

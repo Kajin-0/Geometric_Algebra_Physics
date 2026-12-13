@@ -1,0 +1,118 @@
+{
+  "version": "1.0.0",
+  "date": "2026-12-13",
+  "source_base_commit": "5ac562c64f5ea841fdede5ae3502c82e434b42b6",
+  "required_units": 13,
+  "chapters": 5,
+  "core_solutions": 30,
+  "capstone_answer_checks": 6,
+  "source_required_words": 26133,
+  "assembled_whitespace_words": 26619,
+  "headings": 163,
+  "internal_link_occurrences": 63,
+  "rewritten_source_relative_links": 68,
+  "rewritten_internal_links": 63,
+  "manuscript": "Geometric_Algebra_and_Electromagnetism_v1.0.0.md",
+  "manuscript_sha256": "a8efa9b1213b73da98cc57c3b1e5330481cda406f06ff3bab95adbe6229a433e",
+  "sources": {
+    "text/00-reading-map.md": {
+      "unit": "reading",
+      "kind": "orientation",
+      "source_sha256": "933a9191284761ae3641fd32c5871f60d5c579b4e644f7394dfbbb743f8fe7f7",
+      "required_excerpt_sha256": "933a9191284761ae3641fd32c5871f60d5c579b4e644f7394dfbbb743f8fe7f7",
+      "required_excerpt_words": 1457
+    },
+    "text/01-one-field.md": {
+      "unit": "ch1",
+      "kind": "chapter",
+      "source_sha256": "8705ee46773ffb5275aba7169e590c9471edfbcad942c99a8565bbc489b5d869",
+      "required_excerpt_sha256": "8705ee46773ffb5275aba7169e590c9471edfbcad942c99a8565bbc489b5d869",
+      "required_excerpt_words": 2796
+    },
+    "text/02-field-geometry.md": {
+      "unit": "ch2",
+      "kind": "chapter",
+      "source_sha256": "86017a7419cd026ce16075da3ecda5a5f7e52ce78fed19830f839596abfc416d",
+      "required_excerpt_sha256": "6f8fc352049d3adc78643fe00fb2e36abc79174dd7e6681f0ec756d23c836dfd",
+      "required_excerpt_words": 3396
+    },
+    "text/03-modulation.md": {
+      "unit": "ch3",
+      "kind": "chapter",
+      "source_sha256": "61cfe080aec4b32acfdb72d47239cff2d84e1301377596f2634bfa2a57d81a8d",
+      "required_excerpt_sha256": "0c8845e4c4c6e8215ce541f8d57f68b158405ca73d8b89df040e8dd72dea877d",
+      "required_excerpt_words": 2748
+    },
+    "text/04-superposition.md": {
+      "unit": "ch4",
+      "kind": "chapter",
+      "source_sha256": "e71f2f0d5e6e80d3fcb545bb3079306694e0072871b9093321c1511e417a54b2",
+      "required_excerpt_sha256": "945a6f82d9041c2f6d98a644ed662330d57bf2a9ef1119b8ab1607474285ba2f",
+      "required_excerpt_words": 3002
+    },
+    "text/05-rotating-fields.md": {
+      "unit": "ch5",
+      "kind": "chapter",
+      "source_sha256": "6f84b15e7f9ecd96f254481a2ef7ce2ae6f5ef2a59785a9b715e97cc698436a6",
+      "required_excerpt_sha256": "975a235e92f763ed39ef140d1edf6e19d387637c631fbfe9bf7ca6e4b5cd84f7",
+      "required_excerpt_words": 3124
+    },
+    "text/field-laboratory.md": {
+      "unit": "laboratory",
+      "kind": "capstone",
+      "source_sha256": "e500bedb4cb7bf26671eeec3c7222ff056e92f9a36f02f81d143a9c00d486ad4",
+      "required_excerpt_sha256": "e500bedb4cb7bf26671eeec3c7222ff056e92f9a36f02f81d143a9c00d486ad4",
+      "required_excerpt_words": 1635
+    },
+    "text/conventions.md": {
+      "unit": "conventions",
+      "kind": "reference",
+      "source_sha256": "c64645c01cbbe8cba4c40724b24052f7da4d248749f56a3e423f4954a937d47a",
+      "required_excerpt_sha256": "c64645c01cbbe8cba4c40724b24052f7da4d248749f56a3e423f4954a937d47a",
+      "required_excerpt_words": 1293
+    },
+    "text/solutions/01-one-field-solutions.md": {
+      "unit": "solutions1",
+      "kind": "solutions",
+      "source_sha256": "5638049021143eaabbba761edfc7e6b63e17615a0035177058e0e6ee6f93fbac",
+      "required_excerpt_sha256": "5638049021143eaabbba761edfc7e6b63e17615a0035177058e0e6ee6f93fbac",
+      "required_excerpt_words": 1278
+    },
+    "text/solutions/02-field-geometry-solutions.md": {
+      "unit": "solutions2",
+      "kind": "solutions",
+      "source_sha256": "e2c7ebf1cffa3518e110b5a2f1c909a412364df8e9f05a6e4b7878d721aa4b45",
+      "required_excerpt_sha256": "e2c7ebf1cffa3518e110b5a2f1c909a412364df8e9f05a6e4b7878d721aa4b45",
+      "required_excerpt_words": 1312
+    },
+    "text/solutions/03-modulation-solutions.md": {
+      "unit": "solutions3",
+      "kind": "solutions",
+      "source_sha256": "bf489f2bac129d37dcdc1b99fb545f0c5b614ae1b210e962102aa6a168012e8f",
+      "required_excerpt_sha256": "bf489f2bac129d37dcdc1b99fb545f0c5b614ae1b210e962102aa6a168012e8f",
+      "required_excerpt_words": 1336
+    },
+    "text/solutions/04-superposition-solutions.md": {
+      "unit": "solutions4",
+      "kind": "solutions",
+      "source_sha256": "e6f12e3081108ee7d22b084204155acab90fdada3bd131a4c008dc08682fa062",
+      "required_excerpt_sha256": "e6f12e3081108ee7d22b084204155acab90fdada3bd131a4c008dc08682fa062",
+      "required_excerpt_words": 1337
+    },
+    "text/solutions/05-rotating-fields-solutions.md": {
+      "unit": "solutions5",
+      "kind": "solutions",
+      "source_sha256": "de6235e556434bdb37462a13eafe3701a127c8c408d814184cc3c46a891348c0",
+      "required_excerpt_sha256": "de6235e556434bdb37462a13eafe3701a127c8c408d814184cc3c46a891348c0",
+      "required_excerpt_words": 1419
+    }
+  },
+  "assembly_inputs": {
+    "edition/core-route.json": "ea8a3b4508309ae220597f9fc58b32d0770fe122d8e0a8d5ba8fafc0d5a1e835",
+    "edition/preface.md": "bdc173d871a72b1bc13d157a86a9739340f7522a8abaf0c550ea18c046373b17",
+    "edition/pdf-preamble.tex": "ceeb3f4f72dd6b2e77c9d193f3de99f2522bff22772127527015ea0c49fc4aa4",
+    "research/build_core_edition.py": "a430d9784222ac77e8ac4472440f173a9d7c2ecabfc37427e822afe6fdea0be3",
+    "research/plot_chapter4_geometry.py": "e93e134fa6f97ed9fe5b44d755dca8c15aae7622c598b0d31af41d9b2bbaee4a",
+    "text/figures/04-crossing-fields.svg": "b64715d004b73763d6c3e0ee7181b70c5b33d5eca3ccdec49a9c5e3b8ed1b4dc"
+  }
+}

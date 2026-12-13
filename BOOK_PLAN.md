@@ -1,11 +1,11 @@
 # First edition: scope, learning goals, and completion
 
-**Editorial decision — 2026-12-13.**
+**First edition v1.0.0 — completed 2026-12-13.**
 
-The current deliverable is a finite, concept-driven introduction to geometric
-algebra through electromagnetism. Discovery checkpoints 1–11 supply its
-source material. The active work is now to select, explain, connect and
-finish that material.
+The completed first edition is a finite, concept-driven introduction to
+geometric algebra through electromagnetism. Discovery checkpoints 1–11
+supply its source material. This plan records the learning goals, bounded
+scope and satisfied completion gates for version 1.0.0.
 
 ## The end goal
 
@@ -29,7 +29,7 @@ The core ends at a complete field analysis using those five chapters.
 Later material investigations are optional application studies. They are
 not prerequisites for completing the book.
 
-This is the completion target for the current campaign. A major new result
+This was the completion target for the now-closed first-edition campaign. A major new result
 is not required to finish it. Deeper reasoning is welcome when it improves
 an explanation, proof or example within this scope.
 
@@ -50,10 +50,10 @@ edition. New numbered core chapters are not part of the current work.
 
 ## Core development and optional branches
 
-The developed teaching drafts follow the sequence physical question →
+The completed core chapters follow the sequence physical question →
 mathematical operation → interpretable consequence. The table records
 which prerequisites and examples were expanded in the core, and which
-advanced investigations remain optional. The final audit checks that
+advanced investigations remain optional. The final audit confirmed that
 this separation works across the complete reading route.
 
 | Chapter | Developed in the core | Kept as a clearly optional extension |
@@ -69,7 +69,7 @@ core route. Stable source paths and the ledger preserve the investigation.
 
 ## The teaching pattern
 
-Each core chapter will have:
+Each core chapter has:
 
 1. One guiding physical question, with a prediction before the calculation.
 2. Only the prerequisites needed for that question, introduced before use.
@@ -120,26 +120,26 @@ the default reading sequence or an indefinitely extending series.
 
 The first edition is complete when all of the following are true:
 
-- [ ] The entrance and five chapters use one convention sheet consistently:
+- [x] The entrance and five chapters use one convention sheet consistently:
       \(c\), metric signature, pseudoscalar, source normalization and
       observer split.
-- [ ] Every core derivation is self-contained at the intended entry level.
+- [x] Every core derivation is self-contained at the intended entry level.
       No unintroduced SVD, exterior-calculus, GR or inverse-problem theorem
       is needed to follow the next core step.
 - [x] Each chapter has its central worked example, two limiting comparisons,
       and six exercises with solutions: 30 core exercises.
 - [x] The six capstone questions have checked solutions and test
       interpretation as well as manipulation.
-- [ ] Every promoted claim has a written proof and a focused sign, units,
+- [x] Every promoted claim has a written proof and a focused sign, units,
       degeneracy and scope review. Claims that cannot pass are corrected,
       qualified or kept in an optional research note.
 - [x] Every GA01–GA60 entry has a destination and evidence status.
       Research novelty is not a condition of inclusion.
-- [ ] The core works as one assembled manuscript, with verified links,
+- [x] The core works as one assembled manuscript, with verified links,
       notation, definitions and cross-chapter dependencies.
-- [ ] A final reading audit checks the learning outcomes against the
+- [x] A final reading audit checks the learning outcomes against the
       worked examples and answer key.
-- [ ] The manuscript and source are saved as a versioned first edition;
+- [x] The manuscript and source are saved as a versioned first edition;
       the current completion campaign then closes.
 
 The editorial target is roughly **20,000–30,000 words for the complete core
@@ -156,46 +156,56 @@ Optional studies and proof archives do not enlarge the core budget.
 | Focused audit | Review promoted core proofs and capstone; correct signs, units, missing prerequisites and overclaims | Every core claim supported or removed from the required route |
 | Assembly and closure | Produce the single manuscript, check navigation and learning outcomes, version the release | Definition of done satisfied; first edition closed |
 
-After structure there are three completion passes. Earlier next-experiment
-directions are parked. A new trail enters this edition only if it resolves
+After structure the three completion passes have all been completed.
+Earlier next-experiment directions remain parked. A new trail enters this edition only if it resolves
 a concrete error or missing prerequisite in an existing lesson; otherwise
 it belongs to a possible later project.
 
 ## Current status
 
-Structural consolidation and **all five core teaching drafts** are
-implemented. The **30 core exercise solutions** are complete, alongside
-six separate capstone answer checks. Chapter 5 closes the development
-sequence with the rotor half-angle, the spatial twist's Faraday residual,
-the time-rotating electric field's current, a precise change-of-representation
-convention, and complete connection/curvature derivations.
-A constant noncommuting connection separates nonzero curvature from
-mere frame variation and shows why one vanishing probe response is
-insufficient to establish flatness.
+**Version 1.0.0 is complete. The first-edition campaign is closed.**
 
-The shared [convention sheet](text/conventions.md) includes the rotor,
-full commutator, connection signs, transformed reciprocal basis and
-coordinate conventions. Chapter-level mathematical and teaching checks
-are complete. Their presence does not replace the final cross-chapter
-consistency and learning audit.
+The [assembled manuscript](edition/Geometric_Algebra_and_Electromagnetism_v1.0.0.md)
+contains the reader entrance, five required chapter routes, worked
+capstone, convention reference and all thirty core solutions.
+The six capstone questions retain their answer checks.
+The [edition guide](edition/README.md) documents the source map and
+reproducible Markdown/PDF build.
 
-| Unit | Development status | Complete exercise solutions |
+Three internal full-core reviews checked foundations, field transformations,
+and the complete learning/capstone sequence. They found no material
+mathematical blocker. The capstone's two remaining uses of "passive frame"
+were changed to "change of local representation" to match chapter 5.
+The [core audit](research/core-audit-20261213.md) records the inspected
+scope and coverage of the learning outcomes.
+
+An independent assembly check compared all 1,783 parsed mathematical
+expressions, including 528 display equations, against the selected
+source excerpts. All matched in order and content. The 163 heading IDs
+are unique, all 63 internal links resolve, and the thirty prompts,
+thirty solutions and six capstone checks are retained.
+The [edition verification record](research/verification-edition-20261213.txt)
+records document preservation, typesetting and reading-copy checks.
+These are internal reviews and reproducible checks, not external peer
+review or experimental validation.
+
+| Unit | Release status | Complete solutions |
 |---|---|---|
-| Entrance and convention sheet | Implemented; final reading audit pending | Not applicable |
-| Chapter 1 | Developed draft; focused mathematical and teaching checks complete | [6 of 6](text/solutions/01-one-field-solutions.md) |
-| Chapter 2 | Developed draft; focused mathematical and teaching checks complete | [6 of 6](text/solutions/02-field-geometry-solutions.md) |
-| Chapter 3 | Developed draft; focused mathematical and teaching checks complete | [6 of 6](text/solutions/03-modulation-solutions.md) |
-| Chapter 4 | Developed draft; focused mathematical and teaching checks complete | [6 of 6](text/solutions/04-superposition-solutions.md) |
-| Chapter 5 | Developed draft; focused mathematical and teaching checks complete | [6 of 6](text/solutions/05-rotating-fields-solutions.md) |
-| Closing field laboratory | Worked capstone; internal mathematical review complete | 6 of 6 closing answer checks |
+| Entrance and convention reference | Included and reviewed | Not applicable |
+| Chapter 1 | Included and reviewed | 6 of 6 |
+| Chapter 2 | Included and reviewed | 6 of 6 |
+| Chapter 3 | Included and reviewed | 6 of 6 |
+| Chapter 4 | Included and reviewed | 6 of 6 |
+| Chapter 5 | Included and reviewed | 6 of 6 |
+| Closing field laboratory | Included and reviewed | 6 of 6 answer checks |
 
-The active pass is now **focused audit**. Review the entrance,
-convention sheet, five required chapter routes, 30 solutions and
-capstone as one dependency chain. Resolve concrete sign, units,
-degeneracy, prerequisite and scope issues; do not reopen optional
-research to enlarge the core.
+The required source excerpts contain 26,133 whitespace-separated words
+after the terminology correction. The assembled file, including its
+short preface and navigation markup, contains 26,619. This is within the
+scope guide; no expansion was needed.
 
-After that audit, assemble the single manuscript, check navigation and
-learning outcomes, and save a versioned first edition. Those are the
-two remaining passes. Core development is complete; the first-edition
-release and closure are still pending.
+The optional source archives remain available and retain their existing
+proof/priority status. Their outstanding research questions are not
+unfinished requirements of this edition. Further work should address
+a concrete erratum or a newly stated project goal, rather than continue
+the completion campaign indefinitely.

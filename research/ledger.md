@@ -2,16 +2,17 @@
 
 ## Status — 2026-12-13
 
-**Current phase: first-edition focused audit.** The discovery sequence is
-paused after eleven checkpoints. The active endpoint is the five-chapter
-core, reader entrance and closing capstone defined in
-[BOOK_PLAN.md](../BOOK_PLAN.md). The earlier next-experiment list is parked;
-continuation follows the finite editorial passes.
+**First edition v1.0.0 is complete; the completion campaign is closed.**
+The five-chapter core, reader entrance, convention reference, closing
+capstone and all thirty worked solutions meet the finite endpoint in
+[BOOK_PLAN.md](../BOOK_PLAN.md). The [assembled edition](../edition/README.md)
+collects the reviewed course and documents its reproducible PDF build.
 
-All five core teaching drafts and all 30 core exercise solutions are now
-developed. The next work is the focused cross-chapter audit, followed by
-assembly, learning-outcome checks and versioned release. The first edition
-is not yet closed.
+The full-core audit, mathematical-content comparison, navigation and visual
+checks are complete. E7 below records their scope and the final reading
+copy. The discovery sequence remains paused after eleven checkpoints;
+earlier next-experiment directions are parked. A future erratum or new
+edition must have a concrete purpose rather than extending this campaign.
 
 This is a research notebook supporting a textbook, not a claim of publication priority. Eleven checkpoints have been consolidated. The latest checkpoint extends the sixth-jump variance certificate to a full positive resonance moment hierarchy: sharp finite derivative orders, an exterior-volume count certificate, finite-time model reduction, robust spectral localization and response envelopes. A passive unbounded lognormal continuum supplies an all-derivatives counterexample even from rest. Four scripts check the exact algebra and high-precision examples; separate model cross-audits checked the principal proofs. Common damping, scalar nongyroscopic response, positive strengths, control constraints, initial-state scope and data norms are explicit. Earlier unreviewed results retain their stated status. No numerical claims from earlier chat messages are relied on unless rerun here.
 
@@ -442,6 +443,55 @@ The core-development pass is complete. The active work moves to focused
 full-core audit, then assembly and versioned first-edition closure.
 This is E6, not GA61 or a new discovery checkpoint. The finite edition
 is not yet released.
+
+## Editorial completion E7 — full-core audit and first edition
+
+The finite first edition is complete as version **1.0.0**. The
+[single manuscript](../edition/Geometric_Algebra_and_Electromagnetism_v1.0.0.md)
+follows the required route through five chapters, then the worked field
+laboratory, convention reference and thirty solutions. Six capstone
+questions retain their answer checks. The optional studies and all
+GA01–GA60 records remain available with their existing evidence status.
+
+Three separate internal reviews checked foundations, transformations,
+and the complete learning/capstone sequence. They found no material
+mathematical blocker. The only source correction changes two capstone
+uses of “passive frame” to “change of local representation,” matching
+chapter 5's explicitly defined map. Its equations were already correct.
+The [core audit](core-audit-20261213.md) records the coverage and limits.
+
+An independent assembly check compared **1,783 parsed mathematical
+expressions, including 528 display equations**, with the selected source
+excerpts. Their order and contents agree exactly. The assembled manuscript
+has **163 unique heading IDs** and **63 resolving internal link occurrences**.
+It contains **26,619 whitespace-separated words**, including preface and
+navigation markup; the required source excerpts contain **26,133**.
+The edition remains inside the planned 20,000–30,000-word scope.
+
+The reading PDF is **103 pages**, with vector equations, the existing
+crossing-field figure, a linked contents page and the complete answer key.
+All **163 internal PDF link annotations** and **96 outline entries**
+resolve to valid pages. The final build reports no overfull boxes,
+missing characters or undefined references. Visual review covered all
+pages in contact sheets and selected pages at full resolution; a short
+introductory spill page was removed by local paragraph spacing and the
+affected pages were re-inspected. No mathematical content changed.
+
+The [edition guide](../edition/README.md),
+[route declaration](../edition/core-route.json),
+[builder](build_core_edition.py), and
+[manifest](../edition/build-manifest.json) make the selection and assembly
+explicit. The [verification record](verification-edition-20261213.txt)
+records mathematical preservation, navigation, PDF checksums and the
+release boundary. The earlier 433 exact chapter identities in 48 groups,
+plus fifteen capstone identities, remain historical verification evidence;
+those suites were not rerun during this continuous reading audit.
+
+The nine definition-of-done items in BOOK_PLAN.md are satisfied.
+README, the concept map and editorial instructions now record closure.
+These are internal mathematical, editorial and document checks, not
+external peer review or experimental validation. E7 is completion of a
+teaching edition, not GA61, a new physical prediction or a priority claim.
 
 ## Recorded research results
 

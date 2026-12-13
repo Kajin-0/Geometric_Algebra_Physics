@@ -6,44 +6,42 @@ Why do conservation and waves come from the same equation? What does
 squaring a field tell us about radiation and energy flow? Which changes
 preserve a solution? Why does a rotating description introduce a connection?
 
-This developing text answers those questions through geometric algebra,
+This text answers those questions through geometric algebra,
 with ordinary electromagnetism as the physical context. It is intended for
 upper-level undergraduates and graduate students. The entry point assumes
 vector calculus and elementary electromagnetism; the algebra is introduced
 as it becomes useful.
 
-## A finite first edition
+## First edition complete - version 1.0.0
 
-The current goal is **five complete core chapters, a short reader entrance,
-and one worked closing capstone**, with checked derivations, examples and
-exercise solutions. The endpoint is a reader who can analyze a field using
-the five operations below and explain both the conclusions and their
-assumptions.
+The first edition is a complete, bounded course: **five core chapters,
+one reader entrance, a convention reference, a worked closing capstone,
+and thirty complete exercise solutions**. The capstone adds six closing
+questions with answer checks.
 
-The discovery sequence is paused for conceptual consolidation and completion.
-The detailed scope, remaining passes and definition of done are in
-[BOOK_PLAN.md](BOOK_PLAN.md). The five core chapters and complete core answer key are developed drafts.
-The cross-chapter audit, assembled manuscript and versioned release remain
-to be finished.
+Read the [single assembled manuscript](edition/Geometric_Algebra_and_Electromagnetism_v1.0.0.md).
+It follows the required conceptual route and collects the answer key
+after the capstone. The [edition guide](edition/README.md) explains its
+source map and reproducible PDF build. The
+[build manifest](edition/build-manifest.json) records source and manuscript
+hashes.
 
-Chapters 1–5 are now developed teaching drafts. They build the Maxwell
-translation, field invariants and energy geometry, test local modulation,
-analyze superposition, and distinguish active field changes from a change
-of local representation. Chapter 5 introduces the rotor half-angle, derives
-the connection by the product rule, and contrasts pure-frame zero
-curvature with an independently specified nonflat connection.
-
-Each chapter has six complete solutions:
+The final [core audit](research/core-audit-20261213.md) checks the
+mathematical conventions, physical scope, prerequisite chain and learning
+outcomes. The [edition verification record](research/verification-edition-20261213.txt)
+checks assembly, equations, navigation and the reading PDF.
+All 30 core solutions are included:
 [chapter 1](text/solutions/01-one-field-solutions.md),
 [chapter 2](text/solutions/02-field-geometry-solutions.md),
 [chapter 3](text/solutions/03-modulation-solutions.md),
 [chapter 4](text/solutions/04-superposition-solutions.md), and
 [chapter 5](text/solutions/05-rotating-fields-solutions.md).
-The [shared convention sheet](text/conventions.md) fixes the algebra,
-SI factors, rotor signs and connection convention.
-The core answer key contains **30 of 30 solutions**, in addition to the
-six closing capstone answer checks. The next pass is the **focused audit
-of the complete core**, followed by assembly and closure.
+
+**The first-edition completion campaign is closed.** Optional investigations
+remain available with their existing evidence status. Future errata or a
+new edition can have a separately stated goal; they are not required to
+finish this course. [BOOK_PLAN.md](BOOK_PLAN.md) records the completed
+definition of done.
 
 ## Start here
 

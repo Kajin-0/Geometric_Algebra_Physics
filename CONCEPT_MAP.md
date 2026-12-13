@@ -39,15 +39,15 @@ are not prerequisites for understanding the basic idea.
 
 ## Destination of every recorded result
 
-“Core” means a candidate for the bounded teaching sequence; it does not
-upgrade proof status. “Extension” is optional material associated with a
+“Core” means inclusion in the bounded teaching sequence. The first-edition
+core has been reviewed; this does not upgrade optional research proof status. “Extension” is optional material associated with a
 core operation. “Application” is a thematic study entered after the core.
 The [ledger](research/ledger.md) remains authoritative for assumptions,
 proof status and checks.
 
 | Result IDs | Main concept | Destination and editorial treatment |
 |---|---|---|
-| GA01 | Grade separation, invariants, stress-energy and rest frames | Core chapters 1–2 developed with the component bridge, physical examples and twelve worked solutions; final cross-chapter audit pending |
+| GA01 | Grade separation, invariants, stress-energy and rest frames | Core chapters 1–2 complete with the component bridge, physical examples and twelve worked solutions; cross-chapter audit passed |
 | GA02 | Local modulation and compatibility | Core chapter 3 developed with the full product rule, inverse/kernel contrast, source checks and six worked solutions; candidate-field compatibility remains optional |
 | GA03 | Nearly null modulation sensitivity | Chapter 3 extension; physical interpretation before singular-spectrum proof |
 | GA04 | Null twist and coupled amplitude/phase | Core chapter 3 includes a constant-null transverse cancellation example; varying-direction twist and general compatibility remain optional, with Frobenius and global prerequisites explicit |
@@ -110,7 +110,8 @@ outstanding GA07, GA09 and GA10 reviews do not block release while those
 theorems remain optional; they must be checked before promotion into the
 required route. GA04's local/global scope remains explicit.
 
-All five teaching drafts and 30 core solutions are developed. The next
-step is the focused cross-chapter audit, followed by manuscript assembly
-and versioned closure. The finite completion sequence is recorded in
-[BOOK_PLAN.md](BOOK_PLAN.md).
+All five core chapters, thirty solutions and the closing capstone are
+assembled and reviewed in [first edition v1.0.0](edition/README.md).
+The completion campaign is closed. [BOOK_PLAN.md](BOOK_PLAN.md) records
+the satisfied gates; the optional investigations retain their own evidence
+status and do not extend the required course.

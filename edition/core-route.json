@@ -1,0 +1,90 @@
+{
+  "version": "1.0.0",
+  "date": "2026-12-13",
+  "title": "Geometric Algebra and Electromagnetism",
+  "subtitle": "Learning physics by choosing an operation on the field",
+  "repository": "https://github.com/Kajin-0/Geometric_Algebra_Physics",
+  "source_base_commit": "5ac562c64f5ea841fdede5ae3502c82e434b42b6",
+  "units": [
+    {
+      "id": "reading",
+      "path": "text/00-reading-map.md",
+      "kind": "orientation"
+    },
+    {
+      "id": "ch1",
+      "path": "text/01-one-field.md",
+      "kind": "chapter"
+    },
+    {
+      "id": "ch2",
+      "path": "text/02-field-geometry.md",
+      "kind": "chapter",
+      "omit": [
+        [
+          "### Optional algebraic reformulation: projectors",
+          "## 2.4 A field seen by two different observers"
+        ]
+      ]
+    },
+    {
+      "id": "ch3",
+      "path": "text/03-modulation.md",
+      "kind": "chapter",
+      "stop": "## Optional: can a multiplier repair a candidate field?"
+    },
+    {
+      "id": "ch4",
+      "path": "text/04-superposition.md",
+      "kind": "chapter",
+      "omit": [
+        [
+          "## 4.3 Three radiation fields: a triangle in the invariant plane",
+          "## 4.4 When do fields commute?"
+        ]
+      ],
+      "stop": "### Optional extension to §4.5: angular residual and finite energy"
+    },
+    {
+      "id": "ch5",
+      "path": "text/05-rotating-fields.md",
+      "kind": "chapter",
+      "stop": "## Optional technical note: noncoordinate frames"
+    },
+    {
+      "id": "laboratory",
+      "path": "text/field-laboratory.md",
+      "kind": "capstone"
+    },
+    {
+      "id": "conventions",
+      "path": "text/conventions.md",
+      "kind": "reference"
+    },
+    {
+      "id": "solutions1",
+      "path": "text/solutions/01-one-field-solutions.md",
+      "kind": "solutions"
+    },
+    {
+      "id": "solutions2",
+      "path": "text/solutions/02-field-geometry-solutions.md",
+      "kind": "solutions"
+    },
+    {
+      "id": "solutions3",
+      "path": "text/solutions/03-modulation-solutions.md",
+      "kind": "solutions"
+    },
+    {
+      "id": "solutions4",
+      "path": "text/solutions/04-superposition-solutions.md",
+      "kind": "solutions"
+    },
+    {
+      "id": "solutions5",
+      "path": "text/solutions/05-rotating-fields-solutions.md",
+      "kind": "solutions"
+    }
+  ]
+}

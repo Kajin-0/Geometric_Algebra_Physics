@@ -1,0 +1,129 @@
+FIRST EDITION v1.0.0 — ASSEMBLY AND READING-COPY VERIFICATION
+Date: 2026-12-13
+Repository: Kajin-0/Geometric_Algebra_Physics
+Source base commit: 5ac562c64f5ea841fdede5ae3502c82e434b42b6
+Source base tree: f0dfd4c1486c72641806bfa426079e1f8bdb6343
+
+PURPOSE AND SCOPE
+Close the finite five-chapter edition in BOOK_PLAN.md after a continuous
+mathematical/learning review, source-preserving assembly and reading-PDF
+inspection. No new research checkpoint or physical novelty is claimed.
+The separate core-audit-20261213.md records the proof and teaching review.
+
+SOURCE CORRECTION
+In text/field-laboratory.md, closing question 6 and answer check 6 now
+say "change of local representation" instead of "passive frame" language.
+The displayed formulas were already correct. These two replacements
+align the capstone with chapter 5's stated representation convention.
+No other baseline physics, solution, convention, figure or optional-source
+file was changed during this final pass.
+
+ASSEMBLY
+Command at repository root:
+  python research/build_core_edition.py
+
+The builder reads edition/core-route.json and fails on missing or
+ambiguous selection markers, broken source links or internal anchors.
+It normalizes math delimiters in the assembled copy; source files remain
+untouched. Reading directions and solution-unit titles are adapted for
+the collected edition. Optional results remain in their original files.
+
+Required source units: 13
+Required source excerpt words (whitespace count): 26,133
+Assembled words, including preface/navigation markup: 26,619
+Core chapters: 5
+Core exercise prompts: 30
+Complete core solutions: 30
+Capstone closing questions and answer checks: 6 each
+Unique assembled heading IDs: 163
+Internal Markdown link occurrences: 63; all resolve
+
+An independent internal assembly review parsed each selected source
+excerpt and the collected manuscript with Pandoc 3.1.11.1. It compared
+the ordered mathematical AST nodes, preserving expression payloads and
+inline/display kind rather than merely counting dollar delimiters.
+  Mathematical expressions: 1,783; exact ordered comparison PASS
+  Display expressions: 528
+  Parser warnings: 0
+  Stranded math delimiters / LaTeX fragments outside math nodes: none found
+  Thirty prompts, thirty solutions and six capstone checks: retained
+  Optional-branch exclusions and required later sections: correct
+  Existing crossing-field figure: included
+
+The final typesetting adjustments did not change the assembled Markdown
+hash or its mathematical payload.
+
+Manuscript:
+  edition/Geometric_Algebra_and_Electromagnetism_v1.0.0.md
+SHA256:
+  a8efa9b1213b73da98cc57c3b1e5330481cda406f06ff3bab95adbe6229a433e
+The manifest records full source, required-excerpt and assembly-input
+SHA256 hashes. A repeated Markdown assembly reproduced the same
+manuscript and manifest bytes.
+
+PDF BUILD
+Reproduction command, with output/work directories chosen by the caller:
+  python research/build_core_edition.py \
+    --pdf output/pdf/Geometric_Algebra_and_Electromagnetism_v1.0.0.pdf \
+    --work-dir /absolute/build/directory --pdf-engine tectonic
+
+Actual final build used the same arguments with output under the task's
+output/pdf directory and intermediates under tmp/pdfs/ga-em-v1.
+Pandoc: 3.1.11.1
+Engine: Tectonic 0.17.0; automatic reference convergence
+Page size: US Letter, 612 x 792 points
+Pages: 103
+Bytes: 437,572
+PDF SHA256:
+  f75760c8dc92dc0cd366681fa9112ba2d8505282a62734bb7880ace844714e40
+Overfull boxes: 0
+Missing-character warnings: 0
+Undefined-reference warnings: 0
+Equations: vector/text glyphs
+Figure: vector PDF rebuilt from research/plot_chapter4_geometry.py
+
+PDF NAVIGATION AND VISUAL CHECKS
+PyMuPDF resolved every named internal link against the PDF destination
+dictionary and checked the destination page against the annotation.
+  Internal named link annotations: 163; valid 163
+  External URI link annotations: 26
+  Outline entries: 96; valid page destinations 96
+  Named destinations in final PDF: 342
+  Text blocks outside the paper boundary: 0
+External links retain their source URLs; network liveness of every
+bibliographic URL was not retested as part of the PDF check.
+
+Two internal reviewers visually inspected contact sheets covering the
+entire initial 104-page rendering and full-resolution selections for
+equations, tables, the crossing-field figure, conventions and solutions.
+No material clipping, overlapping content or broken mathematical glyphs
+was reported. One introductory spill page was identified and corrected
+by reducing paragraph spacing only within "Reading the field".
+The final 103-page rendering was re-inspected on PDF pages 2 and 6–10;
+the introduction now ends on page 9 and chapter 1 starts on page 10.
+The root also viewed the cover, the final Maxwell-grade page 15 and
+the final crossing-field figure page 46 at full resolution.
+The mathematical Markdown was unchanged by both the paragraph-spacing
+adjustment and the inline-comma line-break opportunities used in LaTeX.
+
+PRESERVATION AND COMPLETION
+Baseline: 89 tracked source files; all initially matched the remote
+Git blob SHA1 hashes. Final edition: 98 tracked files, with nine additions.
+Six existing files changed: README.md, BOOK_PLAN.md, CONCEPT_MAP.md,
+AGENTS.md, research/ledger.md and text/field-laboratory.md.
+The other 83 baseline files remain byte-identical, including the five
+chapter files, all solutions, conventions and optional studies.
+The new entries are the edition source/configuration/build records,
+the builder, the core audit and this verification record.
+Relative local document links were checked against existing files or
+directories, and all nine definition-of-done items are marked complete.
+
+The preceding chapter checks already recorded 433 exact identities in
+48 groups, plus 15 separate capstone identities. They are historical
+evidence; this full-core reading/assembly pass did not rerun those suites.
+All reviews and checks described here are internal. They do not constitute
+external peer review, experimental validation or a research priority claim.
+
+Version 1.0.0 closes the first-edition completion campaign. Optional
+investigations retain their previous status and are not unfinished core
+requirements. Future corrections or editions need a concrete new goal.

@@ -2,17 +2,18 @@
 
 This is a standalone textbook and exploratory research project for upper-level undergraduate and graduate students. Do not merge it into Gedanken. The main text must be human-readable, conceptually motivated and mathematically self-contained at its intended level.
 
-The current deliverable is the finite first edition specified in BOOK_PLAN.md:
-five core chapters, a reader entrance, and one closing capstone, with optional
-application studies. The discovery sequence is paused while the text is
-consolidated. Use deep reasoning to improve the selected explanations and
-proofs; the first edition's scope remains fixed.
+First edition v1.0.0 is complete and its finite completion campaign is closed.
+BOOK_PLAN.md records the satisfied gates: five core chapters, a reader entrance,
+convention reference, closing capstone and thirty worked solutions, with optional
+application studies kept separate. Preserve the versioned edition and its
+source/assembly evidence. Use deep reasoning for concrete corrections or a
+newly stated goal; do not enlarge the completed edition automatically.
 
-When asked to proceed, continue the next unfinished completion pass in
-BOOK_PLAN.md. Do not automatically open another research checkpoint.
-New work belongs in the core only when it resolves a concrete error,
-missing prerequisite or necessary example in the agreed learning sequence.
-Other trails go to the parked research list for possible later work.
+For subsequent requests, consult the completed status in BOOK_PLAN.md and the
+user's current goal. Do not reopen a discovery or completion campaign merely
+because optional source notes contain next-experiment directions. Corrections
+should identify a concrete error or missing prerequisite. A new edition or
+research investigation should have a newly stated scope and endpoint.
 
 Organize teaching by conceptual dependence, not the order of discovery.
 Preserve existing source paths and proofs when changing their reading
