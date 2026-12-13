@@ -1,0 +1,5 @@
+# Quantum research and teaching ledger
+
+Q1 (2026-12-13): spinor dictionary, global phase quotient, triple-projector orientation, projected connection curvature. See [note](q1-state-phase-geometry.md) and [script](check_q1.py). Established geometric mechanisms; no new physical law asserted.
+
+Q2 (2026-12-13): chapter 1 developed with six solutions. Exact Bloch-ball positivity, dephasing as projection, purity loss = 2 trace-distance squared for complete single-axis dephasing, probability-fiber diameter, nonunique ensemble and spread identity. These are standard qubit ingredients and elementary specializations; originality not established. The written proof covers arbitrary unit axes; the symbolic dephasing checks use the z axis and general real Bloch vectors. Equal-prior discrimination assumes ideal calibrated measurements. No student study or independent external review. Executed python check_q2.py: PASS: 30 exact symbolic identities. Chapter 2 next; do not expand the seven-chapter scope.
