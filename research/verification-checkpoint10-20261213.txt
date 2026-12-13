@@ -1,0 +1,160 @@
+Checkpoint 10 verification — 2026-12-13
+Base repository commit: de6374001fa81a3248cc0c0b646c72a197ece466
+Python: 3.12.16; SymPy: 1.14.0; NumPy: 2.3.5
+Exact symbolic certificates and constructed examples; no experimental validation.
+
+COMMAND: python research/check_memory_time_reconstruction.py
+Exit: 0; elapsed seconds: 15.206
+{
+  "status": "all memory-time reconstruction checks passed",
+  "differentiated_gyroscopic_term": "Omega cross V_prime",
+  "two_data_set_determinant": "det(A6) = -det(M3), exact",
+  "gyroscopic_cross_inverse": "exact",
+  "known_current_drive": "R(t) = t^3 e1 + t e2",
+  "weak_window_count_in_example": 2,
+  "weak_design_determinant": "606043/240945152000000",
+  "weak_design_sigma_min": 0.0016565379066808459,
+  "weak_design_sigma_max": 0.2664071379818053,
+  "weak_design_condition_number": 160.82163704638495,
+  "parameters_recovered": [
+    "1",
+    "2",
+    "1",
+    "1",
+    "2",
+    "3"
+  ],
+  "unknown_initial_polarization_recovered": [
+    "535/8",
+    "-341/4",
+    "137/4"
+  ],
+  "polynomial_uniqueness_formula": "exact, both missing-axis branches tested",
+  "minimal_polynomial_degree_for_uniform_guarantee": 3,
+  "lower_degree_obstruction": "generic exact quadratic, linear, and constant indistinguishable families",
+  "state_elimination_and_recovery": "exact",
+  "noise_design_factor": "3*|delta_u|^2 + |delta_v|^2",
+  "scope": "finite-state, homogeneous uniform current model; full-trajectory theorem is analytic"
+}
+
+
+COMMAND: python research/check_memory_frequency_reconstruction.py
+Exit: 0; elapsed seconds: 8.716
+{
+  "status": "all frequency-memory reconstruction checks passed",
+  "model": "a,b,gamma,epsilon_inf > 0; Omega real; known epsilon_inf",
+  "minimal_frequency_records": 2,
+  "controlled_design": "distinct positive frequencies, nonparallel real D directions",
+  "single_frequency_geometry": {
+    "polarization_rank_linear": 4,
+    "polarization_rank_circular": 4,
+    "polarization_rank_nondegenerate_ellipse": 5,
+    "frobenius_optimal_axis_ratio": "3/sqrt(2)",
+    "frobenius_optimal_condition_number": 2.857738033247041,
+    "sharp_sigma_min": "||P||/sqrt(11)",
+    "optimal_raw_polarization_norm": "sqrt(11)",
+    "optimal_raw_sigma_min": 1.0,
+    "noise_norm": 0.001,
+    "attained_inverse_matrix_error": 0.001
+  },
+  "exact_controlled_cases": [
+    {
+      "case": "isotropic",
+      "exact_rank": 6,
+      "six_row_minor": "-26244/8560357",
+      "minor_rows_zero_based": [
+        0,
+        1,
+        2,
+        3,
+        7,
+        8
+      ],
+      "sigma_min_in_displayed_scaled_units": 0.4931969619160718,
+      "condition_number_in_displayed_scaled_units": 4.267975304046893,
+      "exact_parameters_recovered": true
+    },
+    {
+      "case": "bias_along_first_drive",
+      "exact_rank": 6,
+      "six_row_minor": "-455625/262675517",
+      "minor_rows_zero_based": [
+        0,
+        1,
+        2,
+        3,
+        7,
+        8
+      ],
+      "sigma_min_in_displayed_scaled_units": 0.6513360681559712,
+      "condition_number_in_displayed_scaled_units": 3.0350048889194134,
+      "exact_parameters_recovered": true
+    },
+    {
+      "case": "current_resonance_at_second_tone",
+      "exact_rank": 6,
+      "six_row_minor": "-53829107239479750000/140970608187090671778529",
+      "minor_rows_zero_based": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        9
+      ],
+      "sigma_min_in_displayed_scaled_units": 0.6313728352677552,
+      "condition_number_in_displayed_scaled_units": 5.988336533093856,
+      "exact_parameters_recovered": true
+    },
+    {
+      "case": "general_bias",
+      "exact_rank": 6,
+      "six_row_minor": "1528816028157495000000000/1269197035625171335836703133",
+      "minor_rows_zero_based": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "sigma_min_in_displayed_scaled_units": 0.7723883549111199,
+      "condition_number_in_displayed_scaled_units": 2.8183870293013444,
+      "exact_parameters_recovered": true
+    }
+  ],
+  "one_frequency_scale_ambiguity": "exact symbolic identity",
+  "parallel_tone_failure_rank": 5,
+  "fixed_elliptical_drive_counterexample": "exact linear internal polarization",
+  "same_frequency_two_direction_rank": 5,
+  "scope": "ideal homogeneous periodic-box bulk-current control and steady phasor readout"
+}
+
+
+COMMAND: python research/check_memory_scope.py
+Exit: 0; elapsed seconds: 5.414
+PASS: state reconstruction and differentiated-law sufficiency
+PASS: gyroscopic norm and exact material-energy identity
+PASS: modified-energy identities and uniform-rate coefficient
+PASS: finite-time propagator trace / determinant exponent
+PASS: unknown-background full-tensor reconstruction
+PASS: one-frequency passive scaling ambiguity
+PASS: passive delay counterfamily and finite-record agreement
+
+
+COMMAND: python research/check_memory_impulses.py
+Exit: 0; elapsed seconds: 8.760
+PASS 1: arbitrary-vector regular jump recurrence through order four
+PASS 2: unknown pre-impulse state cancels exactly
+PASS 3: generic one-impulse inverse and all seven example coefficients
+PASS 4: two-direction reconstruction and Frobenius conditioning spectra
+PASS 5: twelve-coefficient inverse for noncommuting anisotropic background
+PASS 6: invariant-subspace counterexamples for direction minimality
+PASS 7: symbolic sixth-jump variance from independent transfer expansion
+PASS 8: identical first five jumps, differing sixth jump, positive variance
+All 8 exact verification groups passed.
+
+
+Focused cross-audits by separate model agents: cubic uniqueness and degree lower bound; weak signs and rank; two-tone global rank; inverse-tensor ellipse metric; modified-energy estimate; impulse inverse and anisotropic matrix order; sixth-jump variance. All passed after stated presentation corrections.
+These are internal checks, not external peer review.
+Final main-chapter read-only audit passed. Clarifications incorporated: known background and curl-H data before state elimination; known background in frequency reconstruction; least-squares estimator and norm conventions; normalized polynomial coefficients; fixed-shape weight qualification. No mathematical formula changed.

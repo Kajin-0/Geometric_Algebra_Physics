@@ -2,7 +2,7 @@
 
 ## Status — 2026-12-13
 
-This is a research notebook supporting a textbook, not a claim of publication priority. Nine checkpoints from the exploratory discussions have been consolidated. The latest temporal inversion, resource frontier, work geometry, vacuum-class hyperbolicity and passive-memory counterexamples received separate model derivations and focused cross-audits. Five new scripts reproduce the finite algebra, exact examples and stated numerical metrics. The initial-state control is explicitly conditional; exact affine existence is distinguished from well-posed evolution and apparatus preparation. Earlier unreviewed results retain their stated status. No numerical claims from earlier chat messages are relied on unless rerun here.
+This is a research notebook supporting a textbook, not a claim of publication priority. Ten checkpoints have been consolidated. The latest checkpoint identifies a specified passive Lorentz memory law with unknown initial state using fixed polynomial current, calibrated impulse differences, or two steady tones. Matching direction, frequency and polynomial-degree obstructions accompany the constructive results. Four scripts verify the finite identities and examples; separate model cross-audits checked the principal proofs. The new sixth-jump variance certificate exposes the model-order limit of early-time reconstruction. Controls, data norms and finite-model assumptions are explicit. Earlier unreviewed results retain their stated status. No numerical claims from earlier chat messages are relied on unless rerun here.
 
 The undergraduate/graduate reading level is an entry point, not a research ceiling. Advanced trails are pursued on their merits and organized into readable chapters and complete proof notes.
 
@@ -47,6 +47,17 @@ The undergraduate/graduate reading level is an entry point, not a research ceili
 | GA37 | A passive Debye state can produce nonzero current while the field and every derivative vanish near the event | Exact first-jet example with z(0)=p/4; smooth earlier pulse strengthens to all derivative orders; field node does not reset internal polarization |
 | GA38 | Opposite gyroscopic biases in passive causal materials remain indistinguishable by all full-phasor-node first-jet measurements across a frequency sweep | Explicit damped oscillator energy identity and pure transpose-skew susceptibility difference at every real nonzero frequency; no global scattering-equivalence claim |
 | GA39 | Arbitrary local first-jet data at one frequency retain a 31-complex-dimensional constitutive limit when complex material gradients are unrestricted | Exact K/B nuisance transformation; explicit right inverse realizes every 4×6 gradient nuisance; real instantaneous-gradient case and independent gradient information are excluded |
+| GA40 | The differentiated Lorentz input-output law removes hidden polarization; the original law reconstructs its unique constant when a>0 | Exact state-observability and sufficiency proof; a=0 and calibration-offset exceptions preserved |
+| GA41 | Two nonparallel fixed current impulses identify all seven scalar-background gyroscopic Lorentz coefficients without reset; one generically suffices | Regular derivative jumps through order four; one-axis all-history counterexample; optimal two-direction Frobenius condition number sqrt(2), three orthogonal directions give one |
+| GA42 | Three independent fixed impulses recover twelve coefficients with an unknown SPD instantaneous background | Noncommuting matrix-order inverse checked; plane-invariant counterexample proves the uniform direction lower bound; no parameter-independent conditioning bound |
+| GA43 | One prescribed cubic current t^3 e1+t e2 identifies all six known-background coefficients and state on any open interval; polynomial degree three is minimal for a uniform guarantee | Full analytic trajectory, arbitrary initial memory, ideal uniform bulk current; quadratic/linear/constant counterfamilies satisfy original Maxwell and material equations |
+| GA44 | Two vector data sets have exact determinant criterion det A=−det M; at most four adaptive weak windows identify the cubic trajectory | Endpoint-zero integration uses measured E and known current only; explicit measured-design perturbation bound; arbitrary preselected windows and uniformly short noisy records excluded |
+| GA45 | Two real nonparallel current tones at distinct positive frequencies identify all six coefficients for every strictly damped model | Global rank-six proof for 12-by-6 regression; one-frequency positive scale gauge proves frequency minimality; steady data require transient control, not an exact finite-time reset |
+| GA46 | A single-frequency polarization response identifies five inverse-tensor combinations iff its ellipse is neither linear nor circular | Sharp fixed-realized-polarization Frobenius optimum A/B=3/sqrt(2), kappa=7/sqrt(6), sigma_min=norm(P)/sqrt(11); incident polarization does not guarantee internal geometry |
+| GA47 | The sixth regular derivative jump measures positive resonance-stiffness variance; all jumps through five can mimic one oscillator | Finite positive nongyroscopic Lorentz mixtures with common damping; exact high-frequency expansion and state-space example; equal active resonances are observationally one resonance |
+| GA48 | Waiting at clamped E=0 cannot reset a nonzero finite Lorentz state exactly; bounded material classes admit an explicit energy-decay certificate | Invertible propagator determinant exp(−3 gamma T); quantified stiffness/damping/bias bounds and initial-energy requirement for absolute tolerance |
+| GA49 | Causal passive delay families agree on every input over an arbitrary finite horizon yet differ afterwards | Explicit positive storage identity; zero-prehistory counterexample; applies outside the finite Lorentz class |
+| GA50 | A complete gyrotropic dielectric tensor at one frequency can calibrate unknown scalar background via epsilon_inf=s−h^2/t | Requires nonzero bias and full tensor; complex square; near-zero-bias ill-conditioning and remaining oscillator scale ambiguity retained |
 
 ## Verification
 
@@ -138,6 +149,48 @@ The primary verification commands are the five new scripts named in the notes. E
 
 The interpretation was refined during the pass. A single temporal frequency can suffice for a real instantaneous zero crossing; a full phasor node cannot. The one-added-profile result presumes unrestricted spatial rank-31 information, not six measurements made under a skewon-free prior. Real instantaneous all-history passivity already removes skewons, while passive temporal memory permits complex skew frequency responses. Even arbitrarily small real hidden perturbations in the vacuum spatial-equivalence class fail weak hyperbolicity on the measured time slice, despite possessing special exact affine solutions.
 
+### Checkpoint 10 verification
+
+The main narrative is [chapter 10](../text/10-reading-material-memory.md).
+Four complete notes cover [finite records](memory-time-reconstruction.md),
+[controlled impulses](memory-impulse-reconstruction.md),
+[frequency geometry](memory-frequency-reconstruction.md), and
+[state, reset and scope](memory-identifiability-scope.md). Exact verification
+outputs and runtime versions are preserved in
+[verification-checkpoint10-20261213.txt](verification-checkpoint10-20261213.txt).
+
+The principal analytic proofs were cross-checked by separate model agents.
+The impulse matrix order for anisotropic backgrounds, variance recurrence,
+cubic uniqueness and degree lower bound, weak-data signs, two-tone global
+rank, optimal ellipse metric and modified-energy estimate all passed those
+focused checks. These are internal model audits, not external peer review.
+One vector/scalar notation correction and one endpoint-weight condition were
+corrected before saving. Differentiation of the gyro term was explicitly
+checked: the current equation contains Omega cross V-prime.
+
+| Verification | Evidence |
+|---|---|
+| Impulse memory cancellation | Symbolic arbitrary-state recurrence through order four; generic seven-coefficient inverse; exact numerical example |
+| Direction geometry | Exact Frobenius Gram spectra; axial and plane-invariant lower-bound constructions |
+| Anisotropic background | Exact twelve-coefficient reconstruction with noncommuting SPD epsilon and Gamma |
+| Resonance variance | Symbolic expansion through inverse-Laplace order seven; independent state matrices give H6=−19 versus −35 with identical jumps through five |
+| Finite-record reconstruction | Exact six-by-six determinant identity, weak integral signs, state reconstruction and cubic coefficient extraction |
+| Polynomial degree lower bound | Symbolic quadratic, linear and constant indistinguishable families, including original constitutive and Maxwell equations |
+| Weak-window example | Exact determinant 606043/240945152000000; sigma_min=0.00165653790668; kappa=160.821637046; explicitly unoptimized |
+| Fixed two-tone examples | Four rational exact inverses covering isotropic, axial-bias, resonance and general cases; displayed dimensionless kappa approximately 4.267975, 3.035005, 5.988337, 2.818387 |
+| Ellipse optimum | Symbolic singular polynomial; Frobenius optimum sigma_min=norm(P)/sqrt(11), kappa=7/sqrt(6) |
+| Scope | State residual, Drude exception, zero-input energy, modified-energy derivative, background calibration and positive delay storage verified |
+
+The uniform control class is a homogeneous bulk-current Maxwell mode with
+internal vector-field measurement. Polynomial records assume known scalar
+background; calibrated impulses can determine it. The steady two-tone method
+requires strict damping, while the finite-record and impulse identities allow
+zero damping. The count of frequency records, impulse directions and integral
+windows refers to different observables. Exact identifiability is kept
+separate from a usable noise margin. The general weak-identification method,
+positive moment theory and state realization have established precedents;
+the specialized inverses and minimality statements retain unverified priority.
+
 ### Interpretation corrected and limitations preserved
 
 Chapter 5's two-probe algebra is correct, but its complete transport responses require additional geometric data. The text now states this before the conditioning formulas. It does not claim that two light beams reconstruct a metric from ordinary Maxwell boundary propagation.
@@ -197,9 +250,21 @@ Verified primary precedents for checkpoint 9:
 
 The constitutive work and propagation mechanisms are established in broader settings. The one-profile inverse, exact temporal resource frontier, norm optima, combined vacuum-class inverse corollary and counterexamples are retained with their full assumptions and unverified priority. This is a constructive and conceptual advance, not an S5/S6 originality claim.
 
+Verified primary precedents for checkpoint 10:
+
+- M. Shinbrot, [On the Analysis of Linear and Nonlinear Dynamical Systems from Transient-Response Data](https://digital.library.unt.edu/ark:/67531/metadc57235/m2/1/high_res_d/19930084000.pdf), NACA TN 3288 (1954), pp. 7–9 and 13–16. Direct precedent for multiplying by method functions, integrating by parts and eliminating initial/final endpoint terms.
+- A. E. Pearson and F. C. Lee, [Parameter Identification of Linear Differential Systems via Fourier Based Modulating Functions](https://ntrl.ntis.gov/NTRL/dashboard/searchResults/titleDetail/ADA170169.xhtml), Control–Theory and Advanced Technology 1(4), 239–266 (1985). Authors' abstract explicitly treats finite records without unknown initial/boundary-condition estimation.
+- T.-J. Stieltjes, [Recherches sur les fractions continues](https://www.numdam.org/item/AFST_1894_1_8_4_J1_0.pdf), Annales de la Faculté des sciences de Toulouse 8(4), J1–J122 (1894), sections 8 and 24. Positive-pole/moment and Hankel positivity framework for the resonance-mixture continuation.
+- B. L. Ho and R. E. Kalman, [Effective construction of linear state-variable models from input/output functions](https://ntrs.nasa.gov/citations/19670049337) (1966), DOI 10.1524/auto.1966.14.112.545. Primary record describes minimal realization from Markov parameters; this record alone is not treated as a detailed proof comparison.
+
+No S5/S6 novelty assessment follows from the present work. The concrete
+advance is a closed control-and-identification problem with exact lower
+bounds and a new model-order question, presented with reproducible algebra
+and unverified publication priority.
+
 ## Next experiments
 
-1. Specify a passive finite-state memory class and determine which reset, state observation, nonnodal profile or calibrated excitation information distinguishes its parameters. Use the opposite-bias gyro pair and the all-orders Debye obstruction as mandatory counterexamples. A frequency sweep of only full phasor nodes does not resolve the exhibited bias ambiguity.
+1. Extend the sixth-jump variance certificate to a positive finite resonance mixture: obtain the exact moment-to-jump recursion, minimal data for distinct resonance count/frequencies/strengths, and a stability bound that displays close-resonance and small-strength failures. Compare directly with Stieltjes moment theory, Prony reconstruction and minimal realization before assessing novelty. Preserve the common-damping and positivity assumptions until explicitly relaxed.
 2. Test whether the spatial-kernel/hyperbolicity connection extends to a specified anisotropic positive-energy reference. Do not extrapolate the vacuum sum-of-squares proof to all skewons or all time foliations. Relate any surviving ambiguity to a stable causal dispersive completion.
 3. Quantify the nine-voltage inhomogeneous neighborhood or a finite-electrode implementation. Include interior sensor access, charge calibration and boundary-pattern errors. The exact homogeneous sphere result does not supply these apparatus constants.
 4. Develop the axion-gradient consistency test: quantify source, coefficient-derivative and mixed-field errors in dp and loop integrals. Compare local reconstruction with interface measurements relative to a calibrated reference.
