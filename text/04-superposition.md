@@ -1,5 +1,11 @@
 # 4. Combining fields
 
+**Core route.** Read §§4.1–4.2, §4.4 and the elementary sandwich identity
+at the start of §4.5. The three-field triangle, angular/Fourier obstruction
+and universal classification are optional extensions. The worked
+[field laboratory](field-laboratory.md) supplies a concrete two-wave example.
+Continue to [Rotating a field](05-rotating-fields.md).
+
 Maxwell's equations are linear, but their solutions carry nonlinear geometric relationships. What happens when we multiply, rather than add, two electromagnetic fields?
 
 ## 4.1 Two crossing radiation fields
@@ -32,6 +38,8 @@ where \(\delta=\theta_2-\theta_1\) in the chosen polarization bases. Then \(v_E/
 For equal intensities and \(\delta=\pi\), the total energy density equals \(\chi>0\) for every nonzero crossing angle. Thus the net local Poynting vector vanishes, even for a very small angle. No individual photon has been stopped; interference changes the total field and its stress-energy. The local result does not imply global zero energy flux or a stationary pulse.
 
 ## 4.3 Three radiation fields: a triangle in the invariant plane
+
+**Optional extension.** The core route resumes at §4.4.
 
 For three null fields, the square of their sum is the sum of three mutual anticommutators. Define
 
@@ -93,3 +101,4 @@ Linearity tells us superposition works; this theorem shows that there are no uni
 - Why does a simultaneous rotation of field and coordinates evade the obstruction in Section 4.5?
 
 The last question leads toward rotors, connections and covariance.
+

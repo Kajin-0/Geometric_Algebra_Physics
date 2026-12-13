@@ -1,5 +1,7 @@
 # 7. What must we measure to learn the medium?
 
+**Optional application study: what measurements reveal about matter.** Start with §§7.1–7.2 for the field/material distinction and the product-rule advantage of a node. The later reconstruction counts and sensitivity bounds require additional inverse-problem machinery. See the [concept map](../CONCEPT_MAP.md) for the route.
+
 Suppose a material changes an electromagnetic field. How much of its response can we learn from the field, its local variation, and the electric charge and current producing it?
 
 Chapter 6 found an ambiguity by asking which constitutive laws preserve every vacuum solution. We now change the experiment: supply calibrated electric sources and measure the field locally. A useful sequence of operations follows. Evaluate a product rule at a zero of the field. Find the kernel of the resulting measurement map. Mix field profiles to remove redundant constraints. Finally, use the pseudoscalar electromagnetic invariant to recover a coefficient gradient that the zero-field measurements cannot see.

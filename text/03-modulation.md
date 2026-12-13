@@ -1,5 +1,11 @@
 # 3. Changing a field
 
+**Core route.** The central lesson is §3.1's product rule, non-null rigidity
+and null traveling-profile freedom. The candidate-field compatibility test
+and §§3.2–3.4 are optional extensions. Continue to
+[Combining fields](04-superposition.md) when you can explain why an inverse
+and a kernel permit different kinds of modulation.
+
 If an electromagnetic field is a solution, can its amplitude or polarization be changed locally without introducing sources? This question reveals an unexpected connection between energy flow, algebraic singularity and the geometry of radiation.
 
 ## 3.1 Duality and local modulation
@@ -19,6 +25,8 @@ is a vacuum solution for any smooth real \(A,\theta\). Arbitrary traveling-wave 
 A related compatibility test starts with a smooth invertible candidate bivector \(G\), not necessarily a Maxwell solution. Write \((\partial G)G^{-1}=V+WI\), where \(V,W\) are vectors. There exist real \(\alpha,\theta\) with \(Ge^{\alpha+I\theta}\) source-free precisely when \(V=-\partial\alpha,\ W=-\partial\theta\). On a simply connected open region this is equivalent to \(\partial\wedge V=\partial\wedge W=0\). This is a differential compatibility criterion, with connections to Rainich reconstruction.
 
 ## 3.2 How rigid is a nearly null field?
+
+**Optional extension.** This quantifies the preceding core distinction.
 
 The binary distinction above suggests a quantitative question. Write \(\mathbf Z=\mathbf E+ic\mathbf B\) and let \(h\) be a smooth complex multiplier. For a source-free base field,
 
@@ -87,3 +95,4 @@ Equality uses the first transverse Dirichlet eigenfunction times the fundamental
 - Recover the null modulation condition directly for \(\mathbf Z=\hat x+i\hat y\).
 - Compare the residual for a slowly modulated field with \(v_E=0\) and \(v_E=0.99c\).
 - Explain why nonzero twist prohibits independent real amplitude modulation, but does not by itself prohibit coupled complex modulation.
+

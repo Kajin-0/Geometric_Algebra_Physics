@@ -1,5 +1,7 @@
 # 6. What can light reveal about spacetime?
 
+**Optional application study: light, scale and geometry.** Start with §§6.1–6.5 for the conceptual role of invariance. The energy and constitutive classifications are advanced branches. The five-chapter core closes with the [field laboratory](field-laboratory.md); this study is selected through the [concept map](../CONCEPT_MAP.md).
+
 Can we learn the whole geometry of spacetime by sending light through it? If we could control every incident waveform and polarization and measure the complete outgoing electromagnetic field, what would remain unknown?
 
 The answer separates three kinds of information: the information contained in Maxwell propagation, the information supplied by clocks and geometric transport, and the information supplied by gravitational dynamics. Following that distinction takes us from one elementary scaling calculation to an inverse problem and an energy-condition rigidity theorem.

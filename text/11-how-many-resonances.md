@@ -1,5 +1,7 @@
 # 11. How many resonances can a field reveal?
 
+**Optional application study: finite descriptions and limits of local information.** Section 2 gives the geometric closure idea. The reconstruction, noise, quadrature and continuum sections are advanced branches with distinct data models. See the [concept map](../CONCEPT_MAP.md); they are not required to complete the core.
+
 The preceding chapter showed how an electric-field derivative can expose
 something missing from a proposed material model. A positive mixture of
 Lorentz resonances can imitate one oscillator through five regular

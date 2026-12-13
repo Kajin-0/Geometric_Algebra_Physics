@@ -1,5 +1,7 @@
 # 10. How can we read a material's memory?
 
+**Optional application study: material memory.** Start with §§10.1–10.2 for positive energy, hidden state, and what differentiation removes. The impulse, polynomial-current and frequency protocols are advanced applications. See the [concept map](../CONCEPT_MAP.md).
+
 The previous chapter ended with a difficulty: setting the electromagnetic
 field to zero does not set a material's internal state to zero. A polarized
 medium can continue to supply current after the applied field disappears.

@@ -1,5 +1,7 @@
 # 9. What can a field's zero crossing reveal?
 
+**Optional application study: time, work and material state.** Conceptual entries are §§9.2–9.3 (derivative geometry), §9.6 (work), and §9.8 (memory). The full reading assumes the earlier constitutive-inference model. See the [concept map](../CONCEPT_MAP.md) for prerequisites.
+
 Spatial field patterns can leave parts of a material response invisible.
 Does observing the field change in time reveal what those patterns miss?
 The answer depends on the geometry of that change and on what we assume

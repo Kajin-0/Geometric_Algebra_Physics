@@ -1,5 +1,10 @@
 # 5. Rotating a field: discovering connections and curvature
 
+**Core route.** Read §§5.1–5.3 for the product rule, frame connection and
+curvature. Sections 5.4–5.5 are optional applications requiring calibrated
+transport responses. Finish the core with the
+[field laboratory](field-laboratory.md), which revisits all five chapters.
+
 If the electromagnetic field is a geometric plane element, why not rotate it at every point? This experiment exposes the difference between changing a physical field and changing the frame used to describe it. It also introduces the covariant derivative without requiring general relativity in advance.
 
 ## 5.1 Rotate, then differentiate
@@ -47,6 +52,10 @@ Indeed, the terms differentiating \(X\) cancel; the double commutator reduces by
 A nonzero connection is therefore not evidence of curvature. In curved spacetime one uses a metric-compatible spin connection and appropriate tetrad; for the torsion-free Levi-Civita choice this curvature represents the Riemann curvature. An arbitrary bivector connection is not automatically a gravitational field.
 
 ## 5.4 Can an electromagnetic field detect geometric curvature?
+
+The core route can now continue to the [field laboratory](field-laboratory.md).
+The remaining sections ask an additional measurement question and are not
+needed for that closing analysis.
 
 Consider one coordinate pair \(\mu,\nu\), and abbreviate \(K=K_{\mu\nu}\). The algebraic response of a bivector probe \(F\) to the curvature is \([K,F]\), the commutator of covariant derivatives. This can also describe the leading change under infinitesimal loop transport, up to the loop's sign convention and oriented area. It is not the ordinary Maxwell residual.
 

@@ -1,5 +1,9 @@
 # 1. One field, one equation
 
+**Core route.** Begin with the [reading map](00-reading-map.md), then read
+§§1.1–1.3. The goal is to explain why grade separation yields both
+conservation and propagation. Continue to [Squaring a field](02-field-geometry.md).
+
 Why do electric and magnetic fields mix when we change our state of motion? A useful answer begins not with four differential equations, but with the geometric object those equations describe.
 
 ## 1.1 Multiplication with geometry

@@ -1,0 +1,68 @@
+Editorial consolidation E1 — 2026-12-13
+Base commit: 9deba7bfdee18749ca10093a37001b8f53c1bd8e
+Python 3.12.16; SymPy 1.14.0
+Purpose: verify the worked capstone; no new research claims or broad test expansion.
+All 15 symbolic identities reduced exactly to zero.
+
+Independent internal reviews:
+- Conceptual-sequence reviewer: retain five-chapter core; repair entry-level gaps.
+- Inventory reviewer: later conceptual entries and advanced destinations mapped.
+- Capstone reviewer: Maxwell, invariants, energy, modulation and frame scope checked.
+- Rotation correction retained: active rotation of both fields can violate Faraday,
+  so its full residual must not be described as ordinary electric current.
+- Final actual-file capstone audit: PASS; null/zero, rest speed, active/passive
+  rotation and compensated Debye clamp scopes checked.
+- Final structure/reader-map audit: PASS after qualifying the non-null rest
+  observer and replacing generic radiation/nullity wording in guiding questions.
+
+Exact identity results:
+electric standing-wave sum: 0
+magnetic standing-wave sum: 0
+Faraday equation: 0
+Ampere equation: 0
+scalar field invariant: 0
+energy density: 0
+Poynting vector: 0
+proper-energy square: 0
+local energy balance: 0
+component wave equation: 0
+rest boost at pi/8: 0
+energy speed at pi/8: 0
+active-rotation Faraday x: 0
+active-rotation Faraday y: 0
+Debye work identity: 0
+
+Reproduction source (run with SymPy imported as s):
+
+z,t,c,k,E0,eps=s.symbols('z t c k E0 eps', positive=True, real=True)
+a=k*z; b=c*k*t
+Ap=E0*s.cos(a-b); Am=E0*s.cos(a+b)
+Ex=Ap+Am; By=(Ap-Am)/c
+u=eps*(Ex**2+c**2*By**2)/2
+Sz=eps*c**2*Ex*By
+ud=eps*E0**2*(1+s.cos(2*a)*s.cos(2*b))
+sd=eps*c*E0**2*s.sin(2*a)*s.sin(2*b)
+checks={
+ 'electric standing-wave sum':Ex-2*E0*s.cos(a)*s.cos(b),
+ 'magnetic standing-wave sum':c*By-2*E0*s.sin(a)*s.sin(b),
+ 'Faraday equation':s.diff(By,t)+s.diff(Ex,z),
+ 'Ampere equation':s.diff(Ex,t)+c**2*s.diff(By,z),
+ 'scalar field invariant':Ex**2-c**2*By**2-2*E0**2*(s.cos(2*a)+s.cos(2*b)),
+ 'energy density':u-ud,
+ 'Poynting vector':Sz-sd,
+ 'proper-energy square':ud**2-sd**2/c**2-eps**2*E0**4*(s.cos(2*a)+s.cos(2*b))**2,
+ 'local energy balance':s.diff(ud,t)+s.diff(sd,z),
+ 'component wave equation':s.diff(Ex,t,2)/c**2-s.diff(Ex,z,2),
+ 'rest boost at pi/8':(1-1/s.sqrt(2))/(1+1/s.sqrt(2))-(3-2*s.sqrt(2)),
+ 'energy speed at pi/8':(1-s.Rational(1,2))/(1+s.Rational(1,2))-s.Rational(1,3)
+}
+th=s.Function('theta')(t)
+Erx=Ex*s.cos(th); Ery=Ex*s.sin(th)
+Brx=-By*s.sin(th); Bry=By*s.cos(th)
+checks['active-rotation Faraday x']=s.diff(Brx,t)-s.diff(Ery,z)+s.diff(th,t)*Bry
+checks['active-rotation Faraday y']=s.diff(Bry,t)+s.diff(Erx,z)-s.diff(th,t)*Brx
+P,V,tau,alpha=s.symbols('P V tau alpha', real=True)
+checks['Debye work identity']=((tau*V+P)/alpha)*V-(P/alpha)*V-tau*V**2/alpha
+results={name:s.simplify(s.trigsimp(value)) for name,value in checks.items()}
+assert all(value==0 for value in results.values()),results
+

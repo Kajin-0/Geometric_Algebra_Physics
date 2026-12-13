@@ -2,9 +2,51 @@
 
 ## Status — 2026-12-13
 
+**Current phase: first-edition consolidation.** The discovery sequence is
+paused after eleven checkpoints. The active endpoint is the five-chapter
+core, reader entrance and closing capstone defined in
+[BOOK_PLAN.md](../BOOK_PLAN.md). The earlier next-experiment list is parked;
+continuation follows the finite editorial passes.
+
 This is a research notebook supporting a textbook, not a claim of publication priority. Eleven checkpoints have been consolidated. The latest checkpoint extends the sixth-jump variance certificate to a full positive resonance moment hierarchy: sharp finite derivative orders, an exterior-volume count certificate, finite-time model reduction, robust spectral localization and response envelopes. A passive unbounded lognormal continuum supplies an all-derivatives counterexample even from rest. Four scripts check the exact algebra and high-precision examples; separate model cross-audits checked the principal proofs. Common damping, scalar nongyroscopic response, positive strengths, control constraints, initial-state scope and data norms are explicit. Earlier unreviewed results retain their stated status. No numerical claims from earlier chat messages are relied on unless rerun here.
 
-The undergraduate/graduate reading level is an entry point, not a research ceiling. Advanced trails are pursued on their merits and organized into readable chapters and complete proof notes.
+The undergraduate/graduate reading level is an entry point, not a limit on
+reasoning depth. The first edition now has a fixed scope. Advanced results
+remain available through optional studies and complete proof notes.
+
+## Editorial consolidation E1
+
+The project is organized around physical questions and geometric operations,
+using chapters 1–5 as the core. [CONCEPT_MAP.md](../CONCEPT_MAP.md) assigns
+all GA01–GA60 entries to a core lesson, optional extension or application.
+Existing chapter numbers 6–11 remain stable source identifiers; they are
+no longer the default required continuation.
+
+The consolidation adds [Reading the field](../text/00-reading-map.md), a
+conceptual entrance clarifying observer splits, simple/null/invertible
+fields, bilinear versus Hermitian products, and different meanings of
+energy velocity. The closing [field laboratory](../text/field-laboratory.md)
+reuses two counterpropagating waves to connect Maxwell constraints,
+invariants, rest frames, modulation and local frames. A passive Debye coda
+extracts the material-state lesson without requiring reconstruction theory.
+
+Two independent editorial reviews identified the main prerequisite gaps:
+the explicit Maxwell grade expansion, elementary bivector examples, the
+observer split, bilinear versus Hermitian products, and rotor half-angles.
+These are the priority of the next core-development pass.
+The capstone's physics and scope received a separate internal audit;
+root reproduction reduced all 15 checked symbolic identities exactly to
+zero. The commands and outputs are recorded in
+[verification-editorial-20261213.txt](verification-editorial-20261213.txt).
+The active-rotation example explicitly retains its magnetic Maxwell
+residual; it is not represented as an ordinary electric current alone.
+
+This is an editorial consolidation, not GA61 or a new novelty claim.
+Structural organization and a worked capstone are complete. The chapter
+expansions, 30 core exercise solutions and assembled first edition remain
+unfinished, with three bounded completion passes in BOOK_PLAN.md.
+
+## Recorded research results
 
 | ID | Result | Status / next check |
 |---|---|---|
@@ -330,7 +372,11 @@ data prediction and a passive all-orders local obstruction. Classical
 mechanisms are credited; priority for the explicit physical specializations
 and constants remains unverified.
 
-## Next experiments
+## Parked research directions
+
+These remain a record of promising possibilities. They are not the active
+work queue for the first edition. Resume only as a separately scoped later
+investigation or where a specific core error requires one.
 
 1. Replace high derivative estimation with a concrete finite-bandwidth, bounded-current measurement protocol for the positive response certificates. Determine which weighted time integrals provide certified finite-moment or direct Laplace intervals, including truncation, sensor noise and unknown initial memory. Use the present all-derivatives counterexample to select an observable that adds information, and preserve common damping until a separate unequal-damping or matrix-valued extension is proved.
 2. Test whether the spatial-kernel/hyperbolicity connection extends to a specified anisotropic positive-energy reference. Do not extrapolate the vacuum sum-of-squares proof to all skewons or all time foliations. Relate any surviving ambiguity to a stable causal dispersive completion.

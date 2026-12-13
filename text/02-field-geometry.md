@@ -1,5 +1,10 @@
 # 2. Squaring a field
 
+**Core route.** Read §§2.1–2.2 and the physical rest-frame construction in
+§2.3; the projector algebra supplies a deeper derivation. Keep nullity,
+positive energy and local observer choice distinct. Continue to
+[Changing a field](03-modulation.md).
+
 A pure light wave transports energy at \(c\), whereas the static field of a capacitor does not. Is there a single algebraic operation that distinguishes these behaviors, without assuming a plane wave or an electrostatic geometry?
 
 ## 2.1 The square of the electromagnetic bivector
@@ -61,3 +66,4 @@ If \(v_E=0.8c\), the corresponding boost is \(0.5c\). If the field is nonzero an
 - Why does a null field have no rest frame even though its proper energy density vanishes?
 
 These identities are established physics. The important discovery method is to ask what squaring an object reveals and what happens when its square vanishes.
+

@@ -1,5 +1,7 @@
 # 8. Design fields without knowing the material
 
+**Optional application study: designing material measurements.** Start with §§8.1–8.3 for the exact sphere example and the distinction between material shape and scale. Optimization and inhomogeneous reconstruction are advanced branches. See the [concept map](../CONCEPT_MAP.md).
+
 Chapter 7 asked which local electromagnetic data determine a constitutive law.
 The answer depended on field profiles that the measurements actually realize.
 We now reverse the order: specify the sources and boundary controls first,
