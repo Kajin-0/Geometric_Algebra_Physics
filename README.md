@@ -1,0 +1,27 @@
+# Geometric Algebra and Electromagnetism
+
+**A concept-driven introduction to discovering physics through geometric algebra.**
+
+What can we learn from Maxwell's equations by treating the electromagnetic field as a geometric object rather than as two separate three-dimensional vectors?
+
+This developing text is intended for upper-level undergraduates and graduate students in physics and engineering. Familiarity with elementary electromagnetism and vector calculus is helpful; geometric algebra is developed as needed. The aim is not to replace mathematical rigor with notation, but to make the mathematical operations that reveal physical meaning more natural.
+
+## Reading path
+
+1. [One field, one equation](text/01-one-field.md) — the geometric product, spacetime bivectors, conservation and waves.
+2. [Squaring a field](text/02-field-geometry.md) — invariants, nullity, energy flow, and electromagnetic rest frames.
+3. [Changing a field](text/03-modulation.md) — duality, exact modulation, local rigidity, twist and confinement.
+4. [Combining fields](text/04-superposition.md) — crossing radiation, interference, mutual invariants and nonlinear composition.
+5. Rotating the field and its geometry — planned: rotors, connections, and covariance.
+
+The first four chapters are working drafts. Read them in order or follow a physical question of interest.
+
+## Method
+
+Begin with a physical equation, perform a mathematically natural operation, inspect its algebraic consequences, and interpret what they require or prohibit physically. Ask what happens when the relevant object is singular, when an operation is reversed, or when its parameters vary in spacetime. Work through concrete examples before generalizing.
+
+Known results are valuable when their derivations reveal structure. Novel results are welcome but not required. The text distinguishes established physics, derived results whose priority remains open, and conjectures. No result is promoted solely because of novelty or a subjective significance score.
+
+See [research ledger](research/ledger.md) for assumptions, proof status, outstanding checks and future directions. See [AGENTS.md](AGENTS.md) for editorial and research standards.
+
+This is a standalone project, not part of another research campaign. No external numerical validation or independent peer review is implied by the present draft.
