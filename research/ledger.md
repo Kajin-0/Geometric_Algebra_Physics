@@ -2,7 +2,7 @@
 
 ## Status — 2026-12-13
 
-This is a research notebook supporting a textbook, not a claim of publication priority. Six checkpoints from the exploratory discussions have been consolidated. The latest connection, conformal and constitutive calculations have received separate model derivation checks; this is not external peer review. Earlier unreviewed results retain their stated status. No numerical claims from earlier chat messages are relied on unless rerun here.
+This is a research notebook supporting a textbook, not a claim of publication priority. Seven checkpoints from the exploratory discussions have been consolidated. The latest source-calibrated reconstruction, stability, axion-gradient and boundary-identity calculations have received separate model derivation checks, with exact symbolic certificates for the finite local algebra; this is not external peer review. Earlier unreviewed results retain their stated status. No numerical claims from earlier chat messages are relied on unless rerun here.
 
 The undergraduate/graduate reading level is an entry point, not a research ceiling. Advanced trails are pursued on their merits and organized into readable chapters and complete proof notes.
 
@@ -26,10 +26,16 @@ The undergraduate/graduate reading level is an entry point, not a research ceili
 | GA16 | C1 nonlinear derivative-free constitutive laws preserving all vacuum fields are affine with constant axion/admittance and a closed offset | Elementary specialization of known local cohomology; full proof using plane-wave first jets and C1 field-space integration |
 | GA17 | Twelve polarized first-jet tests: rank 34 of 36 and sharp constitutive stability coefficient 4−2√2 | Exact symbolic kernel/characteristic-polynomial verification; root independently assembled the block matrix; observer-coordinate normalization explicit |
 | GA18 | Four positive-strength null probes are necessary and sufficient for isotropic ideal curvature response | Derived application of established spherical-design geometry; tetrahedron attains condition number 1; transport-data scope retained |
+| GA19 | Source-calibrated constitutive reconstruction from nodal fields: 35 of 36 parameters; twelve separable or nine general closed jets are sufficient and minimal | Exact kernels and integer 35-by-35 minors; explicit nine-jet construction using three-for-four mixing; conditional on actual interior fields, derivatives and calibrated currents |
+| GA20 | Fifteen-profile sourced design has optimal common static squared weight 2√2, condition number √(4+3√2), and sharp inverse coefficient 1/√(4−2√2) | Full symbolic Gram polynomial; optimum is within the declared one-parameter family and observer normalization, not universal apparatus optimality |
+| GA21 | Real-time full field nodes exactly cancel material-gradient terms; source, node and jet errors obey an explicit least-squares bound | Product-rule proof; alternation norm exactly √3; explicit counterexample rules out approximate-node guarantees without a coefficient-gradient bound |
+| GA22 | One mixed field recovers the remaining axion four-gradient iff F wedge F is nonzero; balanced parallel E and cB give condition number one | Exact determinant, inverse and full singular spectrum; requires derivatives of recovered trace-free law; regional internal-data uniqueness up to one constant on connected regions |
+| GA23 | Full fixed-frequency phasor nodes give only spatial jets: rank 31 and a five-dimensional invisible family for unrestricted K | Exact 56-by-36 design from all fourteen closed spatial-jet basis elements; wedge-self-adjoint restriction reduces that kernel to scalar identity |
+| GA24 | Spacetime adjoint Green identity and boundary-collar diffeomorphism invariance expose the local-to-boundary gap | Established mechanisms; explicit source signs, initial/final caps and fixed-source qualifications; no unrestricted boundary reconstruction theorem |
 
 ## Verification
 
-On 2026-12-13 a NumPy calculation using default_rng(124) checked 10,000 general electromagnetic fields and 10,000 pairs of null fields in normalized units. The normalized squared singular value discrepancy was 3.775e-15 maximum absolute error; the crossing-angle discrepancy divided by the sum of individual energy densities was 9.291e-16. Reproduce using [checks.py](checks.py). These are consistency checks, not proofs. The two-probe curvature spectrum was additionally checked on 10,000 general complex-vector pairs using default_rng(125); maximum eigenvalue discrepancy divided by a+b was 1.646e-15. Reproducible in checks.py. Other results have not yet been independently or numerically certified.
+On 2026-12-13 a NumPy calculation using default_rng(124) checked 10,000 general electromagnetic fields and 10,000 pairs of null fields in normalized units. The normalized squared singular value discrepancy was 3.775e-15 maximum absolute error; the crossing-angle discrepancy divided by the sum of individual energy densities was 9.291e-16. Reproduce using [checks.py](checks.py). These are consistency checks, not proofs. The two-probe curvature spectrum was additionally checked on 10,000 general complex-vector pairs using default_rng(125); maximum eigenvalue discrepancy divided by a+b was 1.646e-15. Reproducible in checks.py. Additional verification is recorded by checkpoint below; results without such a record retain their earlier status.
 
 ### Checkpoint 6 verification
 
@@ -49,6 +55,26 @@ All four scripts were executed successfully in the root workspace. Full output a
 | Previous three numerical suites | Rerun; previous discrepancies reproduced |
 
 Scripts: [conformal geometry](check_conformal_geometry.py), [constitutive rigidity](check_constitutive_rigidity.py), [probe design](check_probe_design.py). The exact symbolic tests and separate implementations support the derivations. They do not establish publication priority, full physical realizability, or external peer review.
+
+### Checkpoint 7 verification
+
+The main text is [chapter 7](../text/07-calibrating-the-medium.md), with three complete companion notes: [source tomography](source-tomography.md), [nodal stability and axion gradients](nodal-stability-and-axion-gradient.md), and [boundary versus local data](boundary-versus-local-data.md). Separate model reviewers checked the three proof areas, and then checked the corresponding main-text sections. The root workspace executed both new scripts successfully. Full outputs and dependency versions are in [verification-checkpoint7-20261213.txt](verification-checkpoint7-20261213.txt).
+
+| Verification | Evidence |
+|---|---|
+| Minimal twelve separable source/jet data sets | Exact rank 35; integer minor 32768; σmin = 0.3167313660562803; quotient condition number 8.938921715806615 |
+| Minimal nine general closed source/jet data sets | Exact rank 35; integer minor 131072; three grouping determinants 2, 2, −2; σmin = 0.17769760098223764; condition number 27.48362876050045 |
+| Stable fifteen-profile design | Complete symbolic characteristic polynomial for arbitrary static weight w; at w = 2√2, σmin = 1.0823922002923938 and condition number 2.8709999455101505 |
+| Sharp current-error amplification | Norm 0.001 of current error produces reconstruction error 0.0009238795325105953; theoretical bound 0.0009238795325112873 |
+| Full first-jet alternation | Exact Alt Altᵀ = 3I; full closed-jet dimension 20 |
+| Spatial-only node obstruction | Closed spatial-jet dimension 14; complete observation rank 31; exact five-dimensional kernel; intersection with wedge-self-adjoint class is one-dimensional |
+| Axion-gradient map | Exact determinant −(e·b)²; left and right inverse checks; Gram polynomial [λ²−Sλ+(e·b)²]² |
+| Limiting backgrounds | Pure electric map rank 2; balanced parallel electric/magnetic map has four equal singular values |
+| Approximate-node limitation | Explicit symbolic source Mδ at zero constitutive value and zero field derivatives |
+
+Scripts: [check_source_tomography.py](check_source_tomography.py) and [check_nodal_stability.py](check_nodal_stability.py). The minimality claims count pointwise current readouts with measured first jets, for the unrestricted real local linear law. They do not count boundary illuminations, field samples used to estimate derivatives, or the separately centered preparations needed to scan a region.
+
+The fifteen-profile constants require the specified realized design and normalization. Measured designs require their own singular values. Nodal data alone leave an arbitrary scalar function, not merely a constant; reducing it to a global constant requires the additional nondegenerate-field data and neighboring constitutive calibration. An instantaneous real-time node is not a full phasor node, and the cancellation is not established for dispersive memory.
 
 ### Interpretation corrected and limitations preserved
 
@@ -82,13 +108,25 @@ Verified primary sources for checkpoint 6:
 
 No S5/S6 originality claim follows from these precedents or from the new numerical checks. The finite-probe spectral certificate and the quantitative contrast estimates are preserved for their explicit proofs, interpretability and possible further use, with priority unresolved.
 
+Verified primary sources for checkpoint 7:
+
+- Yu. N. Obukhov and F. W. Hehl, [Measuring a piecewise constant axion field in classical electrodynamics](https://arxiv.org/abs/physics/0504172), Physics Letters A 341, 357–365 (2005). Direct precedent for constant bulk-axion invisibility and interface sensitivity to axion differences.
+- C. Guo and G. Bal, [Reconstruction of complex-valued tensors in the Maxwell system from knowledge of internal magnetic fields](https://arxiv.org/abs/1308.5872), Inverse Problems and Imaging 8(4), 1033–1051 (2014). A distinct restricted internal-data problem, with rank hypotheses and a two-derivative loss.
+- V. Pohjola, [On quantitative Runge approximation for the time harmonic Maxwell equations](https://arxiv.org/abs/2105.15058), Theorems 1.1–1.2. Approximation of same-medium local solutions, quantitative costs and conditional Cauchy stability under explicit positive-definite Lipschitz coefficient hypotheses.
+- S. Holman and V. Torega, [Boundary Recovery of Anisotropic Electromagnetic Parameters for the Time Harmonic Maxwell's Equations](https://arxiv.org/abs/2303.06688), DOI 10.1007/s12220-023-01499-0. Boundary recovery and boundary-fixing diffeomorphism nonuniqueness.
+- F. W. Hehl, Y. Itin and Yu. N. Obukhov, [On Kottler's path](https://arxiv.org/abs/1607.06159), section 9.4. Wedge-self-adjoint/skewon-free structure is distinct from ordinary port reciprocity.
+
+The exact nine/twelve/fifteen constructions are recorded as derived finite-dimensional results with unresolved priority. No new force law, axion particle, experimentally realized apparatus, general inverse-boundary theorem, or S5/S6 breakthrough is claimed. Their immediate value is a constructive and falsifiable statement about which local data determine which material properties, with exact failures as well as successful inversions.
+
 ## Next experiments
 
-1. From local first-jet tests to accessible data: determine which controlled boundary experiments can stably constrain the constitutive equivalence class. Separate local algebra, PDE controllability, measurement norms, bandwidth and geometric uncertainty.
-2. Extend conformal-energy stability to backgrounds with controlled nonzero null curvature. Retain the weighted background-curvature and endpoint terms; identify which assumptions remove the conformal ambiguity and which merely bound it.
-3. Return to the open quantitative twist question. Explore bracket generation for real modulation with weighted horizontal Poincaré estimates. Do not assume that such bounds apply to complex Maxwell multipliers: Cauchy–Riemann kernels can obstruct coercivity.
-4. Extend the mutual-invariant approach to four or more fields, where pairwise phase sums are constrained and triangle/polygon closure alone is not sufficient.
-5. Investigate derivative, dispersive and nonlinear constitutive response after accounting for exact-form ambiguities. A specified measurement protocol is needed before claiming physical identifiability.
+1. Choose a concrete constitutive class and a physically specified internal-source/field-sampling system. Establish control of actual nodal jets or replace them with a realizable design. Propagate bandwidth, finite-difference, node and source calibration errors through the measured matrix; do not infer control from target rank.
+2. Pursue restricted spatial/phasor data after the rank-31 obstruction: in a wedge-self-adjoint class only the scalar identity remains invisible. Determine minimal finite designs and their conditioning for that reduced parameter space, keeping port reciprocity distinct.
+3. Develop the axion-gradient consistency test: quantify how source, recovered-coefficient derivative and mixed-field errors affect dp and loop integrals. Compare local reconstruction with interface measurements relative to a calibrated reference medium.
+4. Extend conformal-energy stability to backgrounds with controlled nonzero null curvature. Retain the weighted background-curvature and endpoint terms; identify which assumptions remove the conformal ambiguity and which merely bound it.
+5. Return to the open quantitative twist question. Explore bracket generation for real modulation with weighted horizontal Poincaré estimates. Do not assume that such bounds apply to complex Maxwell multipliers: Cauchy–Riemann kernels can obstruct coercivity.
+6. Extend the mutual-invariant approach to four or more fields, where pairwise phase sums are constrained and triangle/polygon closure alone is not sufficient.
+7. Investigate derivative, dispersive and nonlinear constitutive response after accounting for exact-form ambiguities. Re-derive the data model before using instantaneous nodal cancellations.
 
 ## Editorial gates
 

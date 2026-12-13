@@ -16,8 +16,11 @@ The reading path begins accessibly and follows promising consequences into advan
 4. [Combining fields](text/04-superposition.md) — crossing radiation, interference, mutual invariants and nonlinear composition.
 5. [Rotating a field](text/05-rotating-fields.md) — covariant differentiation, curvature, and electromagnetic probe observability.
 6. [What can light reveal about spacetime?](text/06-what-light-can-reveal.md) — conformal ambiguity, gravitational energy constraints, and constitutive rigidity.
+7. [What must we measure to learn the medium?](text/07-calibrating-the-medium.md) — field nodes, minimal source-calibrated reconstruction, error bounds, and the measurable meaning of the pseudoscalar invariant.
 
-The first six chapters are working drafts. Read them in order or follow a physical question of interest. Advanced companion notes develop [conformal energy rigidity](research/conformal-energy-rigidity.md), [constitutive classification and a finite stability bound](research/constitutive-rigidity.md), and [ideal radiation-probe design](research/chapter5-audit-and-probe-design.md).
+The first seven chapters are working drafts. Read them in order or follow a physical question of interest. Advanced companion notes develop [conformal energy rigidity](research/conformal-energy-rigidity.md), [constitutive classification and a finite stability bound](research/constitutive-rigidity.md), and [ideal radiation-probe design](research/chapter5-audit-and-probe-design.md).
+
+Chapter 7 is supported by complete notes on [finite source-calibrated tomography](research/source-tomography.md), [nodal stability and axion-gradient recovery](research/nodal-stability-and-axion-gradient.md), and [the distinction between local and boundary data](research/boundary-versus-local-data.md). Nine general closed field jets are sufficient and minimal for the stated 35-parameter local data problem; a fifteen-profile construction gives a better-conditioned alternative. These are conditional internal-data results, with field-control and measurement assumptions stated explicitly.
 
 ## Method
 
