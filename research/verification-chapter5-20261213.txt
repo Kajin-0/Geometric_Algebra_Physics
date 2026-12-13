@@ -1,0 +1,113 @@
+Chapter 5 core development E6 — verification record
+Date: 2026-12-13
+Base commit: eec31b5053a6a65054b5ed2aac7990b59726be51
+Base tree: 3440d90113e318e63da7d843a44240c64833d742
+
+Scope
+-----
+Develop the fifth and last planned core teaching draft and six complete
+solutions. Preserve the original optional curvature-probe archive.
+The development milestone does not complete the full-core audit,
+assembled manuscript, or versioned first-edition release.
+
+Root reproduction
+-----------------
+Working directory: repository root
+Command: python -u research/check_chapter5_core.py
+Exit code: 0
+
+Chapter 5 exact symbolic verification
+Python 3.12.16; SymPy 1.14.0
+Convention: Cl(1,3), x^0=c*t, full commutator, D=d-[W,.], A=-W
+PASS 01: rotor orientation, half-angle, reversion, double cover, and Lorentz norm
+PASS 02: local product rule and covariant derivative on an arbitrary multivector
+PASS 03: reciprocal frame compatibility and full Maxwell-operator covariance
+PASS 04: spatial twist: fixed invariants and zero electric sources but nonzero Faraday residual
+PASS 05: temporal rotation: SI current, vanishing magnetic residual, and zero electric work
+PASS 06: general connection product rule and curvature on arbitrary multivectors
+PASS 07: noncommuting two-angle rotor: Maurer-Cartan sign, flatness, and second derivatives
+PASS 08: independent nonflat connection and a field with a blind curvature response
+PASS: 74 exact identities in 8 groups; no numerical sampling.
+Scope: local Clifford/calculus identities; representation changes and active physical changes remain distinct.
+
+The verification uses exact symbolic coefficients in Cl(1,3), including
+an arbitrary 16-component multivector, general bivector connection
+functions in one commuting coordinate pair, and a noncommuting two-angle
+rotor whose nonzero Maurer-Cartan terms cancel. The script reuses the
+existing chapter-1 blade-product helpers. Equality checks compare all
+16 coefficients; the count is 74 identities, not 74 sampled field points.
+
+An exact exponential simplification fallback handles equivalent
+trigonometric/hyperbolic half-angle expressions. No numerical tolerance
+or sampled direction is used. The root reproduced the finished script
+once; earlier chapter scripts were not unnecessarily rerun.
+
+Internal reviews
+----------------
+1. Mathematical author review: rotor signs, full-commutator factors,
+   reciprocal-frame contraction, SI current and time coordinate,
+   pure-gauge cancellation, independent nonflat connection, and blind
+   curvature response. PASS; focused script created and author-run.
+2. Separate read-only conceptual/scope review of the actual final core
+   and six solutions: representation map, passive inverse convention,
+   observer/basis transformations, fixed laboratory residual, local/global
+   flatness scope, and gravitational interpretation. PASS; no material issues.
+3. Separate read-only teaching/answer-key review of the actual final
+   core and six solutions: prerequisite order, complete prompt coverage,
+   signs and units, physical interpretations, and bounded capstone route.
+   PASS; no material issues.
+
+These are internal mathematical/editorial checks. They are not external
+peer review, a general global existence theorem, experimental validation,
+or a novelty/priority determination. Optional probe-spectrum and design
+theorems were neither changed nor re-audited.
+
+Primary-source comparison
+-------------------------
+Dressel, Bliokh and Nori, Physics Reports 589 (2015), section 3.7 and
+equation (3.55): rotor orientation and double-sided half-angle action.
+https://justindressel.com/papers/PhysRep.589.1.pdf
+
+Lasenby, Doran and Gull, Philosophical Transactions A 356 (1998),
+sections 3.2 and 4, equations (3.22)-(3.32) and (4.1)-(4.3):
+rotation-connection product rule and curvature commutator.
+https://arxiv.org/abs/gr-qc/0405033
+
+Full versus half commutators and connection signs are translated
+explicitly; source conventions are not silently imported.
+
+Document and preservation checks
+--------------------------------
+PASS: seven changed Markdown files contain no unexpected control
+characters and have balanced inline/display math delimiters.
+PASS: 138 relative Markdown link targets resolve.
+PASS: chapter 5 has exactly six numbered core exercise prompts and
+six corresponding solution sections; its exercise anchor resolves.
+PASS: five solution files contain six complete sections each (30 total).
+PASS: original sections 5.4 onward are byte-for-byte unchanged, and
+the original noncoordinate-frame paragraph is preserved verbatim.
+PASS: all 86 baseline repository blobs were compared. Six are changed
+as intended; 80 remain byte-identical. Three new files bring the planned
+repository tree to 89 tracked files.
+The developed chapter-5 core has 3,124 whitespace-separated words;
+its six solutions have 1,419. Equations affect this mechanical measure.
+
+The first preservation comparison found an extra terminal newline in
+the temporary baseline fixture created by the patch tool. The fixture
+was corrected only after its trimmed bytes matched the baseline Git blob
+SHA exactly. No optional chapter source was changed by that correction.
+The complete document check then passed.
+
+Files in this milestone
+-----------------------
+Modified: README.md, BOOK_PLAN.md, CONCEPT_MAP.md, text/conventions.md,
+text/05-rotating-fields.md, research/ledger.md.
+Added: text/solutions/05-rotating-fields-solutions.md,
+research/check_chapter5_core.py, research/verification-chapter5-20261213.txt.
+
+Completion boundary
+-------------------
+Five of five core chapters and 30 of 30 core solutions are developed.
+The active next pass is the focused full-core audit. Assembly, final
+learning-outcome review and a versioned first-edition release remain.
+No new GA result number or optional research campaign was opened.

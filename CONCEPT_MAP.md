@@ -57,7 +57,7 @@ proof status and checks.
 | GA08 | Commuting fields and sandwich maps | Core chapter 4 derives smooth proportionality, non-null involution, null nilpotence and the fixed-coordinate Maxwell counterexample; assumptions and units explicit |
 | GA09 | Sandwich angular residual and finite-energy obstruction | A concrete half-turn counterexample is checked in the chapter-4 core; exact angular and Fourier/global claims remain optional and retain their prior audit status |
 | GA10 | Universal pointwise nonlinear rigidity | Chapter 4 extension; not a prerequisite for superposition |
-| GA11 | Rotor connection and curvature | Core chapter 5; rotors and half-angle first |
+| GA11 | Rotor connection and curvature | Core chapter 5 developed: rotor half-angle, active spatial/time contrasts, representation convention, connection and curvature product rules, nonflat constant connection and six worked solutions |
 | GA12, GA18 | Ideal curvature probes and isotropic designs | Chapter 5 extension; calibrated transport data are extra observables |
 | GA13 | Conformal Maxwell invariance | Application: light, scale and geometry |
 | GA14–GA15 | Conformal energy constraints and bounds | Advanced geometry study, with curvature and energy-condition prerequisites |
@@ -90,6 +90,9 @@ the archive, and no advanced branch is required to finish the five chapters.
 | Common multiplier versus independent constituent changes | Rigidity of \(hF\) does not prohibit reshaping separate solutions before superposition |
 | Pointwise algebraic preservation versus Maxwell preservation | A null square or unchanged stress-energy map does not determine the derivative residual |
 | Rotated components versus a rotated spatial field | A physical spatial rotation also transforms the field's argument; a fixed-coordinate sandwich alone need not preserve Maxwell |
+| Active field versus local representative | The representation convention transforms field, observer, source, reciprocal basis and derivative together; a new field in the old laboratory uses the original Maxwell derivative |
+| Connection versus curvature | Pure-rotor derivative and commutator terms cancel; independent constant noncommuting coefficients can have nonzero curvature |
+| Curvature versus one field's response | A field commuting with a nonzero curvature generator gives zero commutator response |
 | Energy velocity versus rest-frame boost | \(\lvert\mathbf S\rvert/u\) and \(\mathbf S/(u+\chi)\) answer different questions |
 | Instantaneous zero versus full phasor zero | A temporal zero crossing need not eliminate the time derivative |
 | Spacetime versus internal-state or feature-space wedge | The operation generalizes, but its physical space and metric have changed |
@@ -107,5 +110,7 @@ outstanding GA07, GA09 and GA10 reviews do not block release while those
 theorems remain optional; they must be checked before promotion into the
 required route. GA04's local/global scope remains explicit.
 
-The next step is chapter development. The finite completion sequence is
-recorded in [BOOK_PLAN.md](BOOK_PLAN.md).
+All five teaching drafts and 30 core solutions are developed. The next
+step is the focused cross-chapter audit, followed by manuscript assembly
+and versioned closure. The finite completion sequence is recorded in
+[BOOK_PLAN.md](BOOK_PLAN.md).

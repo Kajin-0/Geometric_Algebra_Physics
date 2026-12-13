@@ -42,26 +42,27 @@ an explanation, proof or example within this scope.
 | 2. [Squaring a field](text/02-field-geometry.md) | Can algebra distinguish lightlike local energy flow from a field with a local rest frame? | Square, inverse, stress-energy sandwich | Compute both invariants; distinguish simple, null and invertible fields; interpret energy speed and the rest-frame boost |
 | 3. [Changing a field](text/03-modulation.md) | Why can a traveling wave have an arbitrary profile while other local changes require sources? | Product rule, duality, kernel versus inverse | Derive non-null modulation rigidity and the null traveling-profile exception; state their local and global scope |
 | 4. [Combining fields](text/04-superposition.md) | How can light fields combine into a field with zero local energy flux? | Sum, anticommutator, commutator, sandwich | Analyze two crossing fields; separate interference in energy from invariant geometry; explain why an algebraic field transformation need not preserve Maxwell's equation |
-| 5. [Rotating a field](text/05-rotating-fields.md) | What changes when the frame itself changes from point to point? | Rotor, product rule, covariant derivative, derivative commutator | Derive the connection correction; distinguish active and passive changes; explain zero curvature for a pure frame rotation |
+| 5. [Rotating a field](text/05-rotating-fields.md) | What changes when the frame itself changes from point to point? | Rotor, product rule, covariant derivative, derivative commutator | Derive the connection correction; distinguish active changes from a change of local representation; explain pure-frame zero curvature and an independent nonflat connection |
 | Closing [field laboratory](text/field-laboratory.md) | Can the five operations explain one field from start to finish? | Select and combine the tools | Analyze the standing-wave example and its variations; identify the material-state assumption that changes a field-only argument |
 
 The chapter titles and this conceptual endpoint are fixed for the first
 edition. New numbered core chapters are not part of the current work.
 
-## What needs to change inside the existing chapters?
+## Core development and optional branches
 
-The existing chapters are source drafts. Their best feature is the sequence
-physical question → mathematical operation → interpretable consequence.
-Some proofs currently skip steps that a new GA reader needs. Some advanced
-sections interrupt that sequence.
+The developed teaching drafts follow the sequence physical question →
+mathematical operation → interpretable consequence. The table records
+which prerequisites and examples were expanded in the core, and which
+advanced investigations remain optional. The final audit checks that
+this separation works across the complete reading route.
 
-| Chapter | Expand in the core | Keep as a clearly optional extension |
+| Chapter | Developed in the core | Kept as a clearly optional extension |
 |---|---|---|
 | 1 | Oriented-area multiplication; explicit basis examples; relative spatial vectors as spacetime bivectors; the full grade-to-components Maxwell expansion; source normalization | Representation-dependent spectral calculations |
 | 2 | Pure electric field and one plane wave as contrasting examples; energy identity; stress-energy map and the nonunique rest observer | Operator/spectral refinements beyond the worked rest-frame construction |
 | 3 | Constant duality versus a local change; product rule with every factor; null kernel example; changing one wave versus multiplying a composite field | Candidate-field compatibility; §3.2 full singular spectrum; §§3.3–3.4 twist, general coupled modulation and aperture bounds |
 | 4 | Two-field worked examples; bilinear versus Hermitian products; local versus global flux; elementary sandwich identity | §4.3 triangle theorem; Fourier obstruction in §4.5; §4.6 universal pointwise classification |
-| 5 | A plane-rotation rotor and half-angle before a local rotor; an actively rotated field's source; connection and curvature product-rule derivations | §§5.4–5.5 calibrated probes, singular spectra and tetrahedral designs; noncoordinate-frame technical details |
+| 5 | A plane-rotation rotor and half-angle before a local rotor; spatial and temporal active-field residuals; complete representation and curvature product rules; a noncommuting constant connection | §§5.4–5.5 calibrated probes, singular spectra and tetrahedral designs; noncoordinate-frame technical details |
 
 No existing proof or result is discarded merely because it moves off the
 core route. Stable source paths and the ledger preserve the investigation.
@@ -125,7 +126,7 @@ The first edition is complete when all of the following are true:
 - [ ] Every core derivation is self-contained at the intended entry level.
       No unintroduced SVD, exterior-calculus, GR or inverse-problem theorem
       is needed to follow the next core step.
-- [ ] Each chapter has its central worked example, two limiting comparisons,
+- [x] Each chapter has its central worked example, two limiting comparisons,
       and six exercises with solutions: 30 core exercises.
 - [x] The six capstone questions have checked solutions and test
       interpretation as well as manipulation.
@@ -162,19 +163,21 @@ it belongs to a possible later project.
 
 ## Current status
 
-The structural consolidation and worked capstone are implemented.
-Chapters 1–4 are developed teaching drafts. They progress from the
-geometric product and Maxwell translation to field invariants and rest
-observers, then modulation and the geometry of superposition.
-Chapter 4 now distinguishes bilinear invariant products from Hermitian
-energy products, works through a crossing-field cancellation with a
-geometric figure, and compares co-propagating and unequal opposite waves.
-The commutator and sandwich identities lead to an explicit counterexample:
-rotating field components alone can preserve invariants while violating
-Maxwell; rotating the spatial argument as well repairs the wave.
-Each developed chapter has six complete solutions.
-The shared [convention sheet](text/conventions.md) includes the product
-and map conventions; the final cross-chapter consistency audit remains.
+Structural consolidation and **all five core teaching drafts** are
+implemented. The **30 core exercise solutions** are complete, alongside
+six separate capstone answer checks. Chapter 5 closes the development
+sequence with the rotor half-angle, the spatial twist's Faraday residual,
+the time-rotating electric field's current, a precise change-of-representation
+convention, and complete connection/curvature derivations.
+A constant noncommuting connection separates nonzero curvature from
+mere frame variation and shows why one vanishing probe response is
+insufficient to establish flatness.
+
+The shared [convention sheet](text/conventions.md) includes the rotor,
+full commutator, connection signs, transformed reciprocal basis and
+coordinate conventions. Chapter-level mathematical and teaching checks
+are complete. Their presence does not replace the final cross-chapter
+consistency and learning audit.
 
 | Unit | Development status | Complete exercise solutions |
 |---|---|---|
@@ -183,13 +186,16 @@ and map conventions; the final cross-chapter consistency audit remains.
 | Chapter 2 | Developed draft; focused mathematical and teaching checks complete | [6 of 6](text/solutions/02-field-geometry-solutions.md) |
 | Chapter 3 | Developed draft; focused mathematical and teaching checks complete | [6 of 6](text/solutions/03-modulation-solutions.md) |
 | Chapter 4 | Developed draft; focused mathematical and teaching checks complete | [6 of 6](text/solutions/04-superposition-solutions.md) |
-| Chapter 5 | Source draft; next to develop | 0 of 6 in the planned answer key |
+| Chapter 5 | Developed draft; focused mathematical and teaching checks complete | [6 of 6](text/solutions/05-rotating-fields-solutions.md) |
 | Closing field laboratory | Worked capstone; internal mathematical review complete | 6 of 6 closing answer checks |
 
-The active pass remains **core development**. The next unit is chapter 5:
-introduce a plane-rotation rotor and its half-angle, distinguish an active
-field change from a change of frame, and derive the connection and
-curvature statements with every derivative contribution explicit.
-The core answer key stands at **24 of 30**.
-The full five-chapter audit, assembled manuscript and versioned first
-edition remain unfinished.
+The active pass is now **focused audit**. Review the entrance,
+convention sheet, five required chapter routes, 30 solutions and
+capstone as one dependency chain. Resolve concrete sign, units,
+degeneracy, prerequisite and scope issues; do not reopen optional
+research to enlarge the core.
+
+After that audit, assemble the single manuscript, check navigation and
+learning outcomes, and save a versioned first edition. Those are the
+two remaining passes. Core development is complete; the first-edition
+release and closure are still pending.

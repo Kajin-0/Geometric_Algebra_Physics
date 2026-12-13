@@ -22,22 +22,28 @@ assumptions.
 
 The discovery sequence is paused for conceptual consolidation and completion.
 The detailed scope, remaining passes and definition of done are in
-[BOOK_PLAN.md](BOOK_PLAN.md). The current sources are drafts; the fully
-expanded manuscript and complete core answer key are still to be finished.
+[BOOK_PLAN.md](BOOK_PLAN.md). The five core chapters and complete core answer key are developed drafts.
+The cross-chapter audit, assembled manuscript and versioned release remain
+to be finished.
 
-Chapters 1–4 are now developed teaching drafts. They build the Maxwell
+Chapters 1–5 are now developed teaching drafts. They build the Maxwell
 translation, field invariants and energy geometry, test local modulation,
-and analyze the mutual geometry and energy of superposed fields.
-Chapter 4 separates bilinear from Hermitian overlaps, explains zero local
-flux through a worked crossing example, and tests a sandwich transformation
-against Maxwell. Each chapter has six complete solutions:
+analyze superposition, and distinguish active field changes from a change
+of local representation. Chapter 5 introduces the rotor half-angle, derives
+the connection by the product rule, and contrasts pure-frame zero
+curvature with an independently specified nonflat connection.
+
+Each chapter has six complete solutions:
 [chapter 1](text/solutions/01-one-field-solutions.md),
 [chapter 2](text/solutions/02-field-geometry-solutions.md),
-[chapter 3](text/solutions/03-modulation-solutions.md), and
-[chapter 4](text/solutions/04-superposition-solutions.md).
-The [shared convention sheet](text/conventions.md) fixes the algebra and
-SI factors. Chapter 5 is next in the core-development pass; the core
-answer key now contains 24 of the planned 30 solutions.
+[chapter 3](text/solutions/03-modulation-solutions.md),
+[chapter 4](text/solutions/04-superposition-solutions.md), and
+[chapter 5](text/solutions/05-rotating-fields-solutions.md).
+The [shared convention sheet](text/conventions.md) fixes the algebra,
+SI factors, rotor signs and connection convention.
+The core answer key contains **30 of 30 solutions**, in addition to the
+six closing capstone answer checks. The next pass is the **focused audit
+of the complete core**, followed by assembly and closure.
 
 ## Start here
 

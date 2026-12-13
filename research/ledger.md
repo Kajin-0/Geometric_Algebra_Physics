@@ -2,11 +2,16 @@
 
 ## Status — 2026-12-13
 
-**Current phase: first-edition core development.** The discovery sequence is
+**Current phase: first-edition focused audit.** The discovery sequence is
 paused after eleven checkpoints. The active endpoint is the five-chapter
 core, reader entrance and closing capstone defined in
 [BOOK_PLAN.md](../BOOK_PLAN.md). The earlier next-experiment list is parked;
 continuation follows the finite editorial passes.
+
+All five core teaching drafts and all 30 core exercise solutions are now
+developed. The next work is the focused cross-chapter audit, followed by
+assembly, learning-outcome checks and versioned release. The first edition
+is not yet closed.
 
 This is a research notebook supporting a textbook, not a claim of publication priority. Eleven checkpoints have been consolidated. The latest checkpoint extends the sixth-jump variance certificate to a full positive resonance moment hierarchy: sharp finite derivative orders, an exterior-volume count certificate, finite-time model reduction, robust spectral localization and response envelopes. A passive unbounded lognormal continuum supplies an all-derivatives counterexample even from rest. Four scripts check the exact algebra and high-precision examples; separate model cross-audits checked the principal proofs. Common damping, scalar nongyroscopic response, positive strengths, control constraints, initial-state scope and data norms are explicit. Earlier unreviewed results retain their stated status. No numerical claims from earlier chat messages are relied on unless rerun here.
 
@@ -344,6 +349,100 @@ answer checks retained. Chapter 5 is next; the full audit, assembly and
 versioned first-edition release remain pending. This is E5, not GA61
 or a reopening of the discovery campaign.
 
+## Editorial development E6 — chapter 5
+
+[Rotating a field](../text/05-rotating-fields.md) is now a developed
+teaching draft. The rotor
+\(R=e^{-\theta I\sigma_3/2}\) is introduced through an explicit plane
+multiplication, fixing the sign and deriving the half-angle.
+The \(2\pi\) sign change is distinguished from the unchanged classical
+sandwich action. Rotor and duality rotations are compared on the same
+pure electric field, and the chapter-4 half-turn is identified on
+bivectors without extending that equality to spacetime vectors.
+
+The central spatial-twist example has
+\(\mathbf E=E_0(\cos\kappa z\,\hat x+\sin\kappa z\,\hat y)\),
+\(\mathbf B=0\). It preserves \(p,q,u,\mathbf S\) pointwise but has
+\(\nabla\times\mathbf E=-\kappa\mathbf E\).
+Its electric-source sector vanishes; the pure trivector Maxwell residual
+cannot be repaired by ordinary electric charge or current for the fixed
+field pair. The temporal contrast instead requires
+\(\mathbf j=-\epsilon_0\partial_t\mathbf E\), with zero charge,
+magnetic residual and local electric work. Its uniform, infinite-energy
+idealization and unspecified matter dynamics are explicit.
+
+The product rule is derived with all three terms, including
+\(\partial_\mu\widetilde R\). Evenness together with reverse-oddness
+establishes that \(W_\mu=(\partial_\mu R)\widetilde R\) is a bivector.
+The representation map transforms field, observer, source and reciprocal
+basis consistently. It differs from passive coefficient re-expansion,
+which uses the inverse convention. Fixed laboratory derivatives and
+coordinate labels remain distinct from the represented Clifford factors.
+
+The core proves
+
+$
+D_\mu=\partial_\mu-[W_\mu,\cdot],\qquad
+D_\mu\Gamma^\nu=0,\qquad
+\Gamma^\mu D_\mu F'=R(\partial F)\widetilde R,
+$
+
+and then derives the curvature formula by expanding both derivative
+orders. For \(A_\mu=-W_\mu\), the derivative and commutator terms
+cancel by the right Maurer–Cartan identity. Nonzero connection is
+therefore not evidence of curvature. Smoothness, commuting coordinate
+derivatives and the absence of an unrestricted global converse are
+stated explicitly.
+
+An independent constant connection
+\(A_x=\kappa I\sigma_1/2,\ A_y=\kappa I\sigma_2/2\) supplies the
+second contrast. It has
+\(K_{xy}=-\kappa^2I\sigma_3/2\ne0\);
+its response on \(E_0\sigma_1\) is
+\(\kappa^2E_0\sigma_2\), whereas its response on
+\(E_0\sigma_3\) vanishes. This separates constant coefficients from
+flatness and one probe's blindness from zero curvature. The prescribed
+connection is additional input, not a derivation of gravity or a claimed
+covariant Maxwell solution for the test bivector.
+
+The [six complete solutions](../text/solutions/05-rotating-fields-solutions.md)
+match prediction, derivation, translation, counterexample, assumption
+check and transfer. The [convention sheet](../text/conventions.md) now
+records rotor orientation, the complete representation map, full
+commutator and connection signs, \(x^0=ct\) factors and curvature units.
+The original noncoordinate-frame paragraph and §§5.4–5.6 with their
+research exercises and references are preserved; the optional probe
+theorems receive no new promotion or audit status.
+
+Root reproduction of [check_chapter5_core.py](check_chapter5_core.py)
+passed **74 exact identities in eight groups**, comparing all 16 Clifford
+coefficients per equality without numerical sampling.
+The general product and curvature identities use arbitrary function
+coefficients. A noncommuting two-angle rotor checks cancellation of
+nonzero derivative and commutator contributions, and a varying test
+bivector checks the second-derivative covariance.
+The harness uses exact exponential simplification when trigonometric
+simplification alone leaves equivalent half-angle forms unequal.
+The [verification record](verification-chapter5-20261213.txt) records
+the reproduction, scope and documentary checks.
+
+Separate read-only conceptual/scope and teaching/answer-key reviews of
+the actual final core and all six solutions passed without material
+corrections. These are internal reviews, not external peer review or
+experimental validation.
+
+Primary references were checked directly:
+
+- Dressel, Bliokh and Nori, [Spacetime algebra as a powerful tool for electromagnetism](https://justindressel.com/papers/PhysRep.589.1.pdf), *Physics Reports* 589, 1–71 (2015), §3.7, especially equation (3.55), for rotor orientation and the two-sided half-angle action.
+- Lasenby, Doran and Gull, [Gravity, gauge theories and geometric algebra](https://arxiv.org/abs/gr-qc/0405033), *Philosophical Transactions of the Royal Society A* 356, 487–582 (1998), §§3.2 and 4, especially equations (3.22)–(3.32) and (4.1)–(4.3), for local rotation connections and derivative commutators. Their connection and half-commutator conventions are translated to the signs and full bracket used here.
+
+Progress: **five of five** core chapters developed, **thirty of thirty**
+core solutions complete, and six separate capstone answer checks retained.
+The core-development pass is complete. The active work moves to focused
+full-core audit, then assembly and versioned first-edition closure.
+This is E6, not GA61 or a new discovery checkpoint. The finite edition
+is not yet released.
+
 ## Recorded research results
 
 | ID | Result | Status / next check |
@@ -358,7 +457,7 @@ or a reopening of the discovery campaign.
 | GA08 | Commuting vacuum fields; null and non-null sandwich maps | Core proofs and explicit differential counterexample checked in E5; known ingredients and stated scope |
 | GA09 | Constant non-null sandwich angular residual and finite-energy obstruction | Elementary half-turn counterexample checked in E5; general angular/Fourier extension remains optional with independent audit needed |
 | GA10 | Universal finite-input pointwise algebraic rigidity | Derived; compare generalized symmetry classification; independent audit needed |
-| GA11 | Local rotor product rule, covariant derivative and pure-gauge curvature | Established; chapter 5 distinguishes frame changes from active physical rotations |
+| GA11 | Local rotor product rule, covariant derivative and pure-gauge curvature | Established; chapter-5 core and six solutions checked in E6, with explicit active/representation convention, spatial/time residuals and independent nonflat connection |
 | GA12 | Two-probe curvature observability and exact singular spectrum | Separate model proof and full-Gram audit passed; scope clarified: complete calibrated transport responses are assumed, not supplied by Maxwell propagation |
 | GA13 | Four-dimensional Hodge invariance and exact conformal Maxwell boundary ambiguity | Established mechanism; fixed two-form/current-three-form convention; boundary metrics match in a neighborhood |
 | GA14 | Compact conformal deformation of flat spacetime requires negative averaged null curvature and, under Einstein, negative averaged null energy | Established precedents in Folkestad–Hernández-Cuenca and Ishibashi–Maeda–Mefford; explicit four-dimensional derivation and affine-weight audit |
