@@ -1,0 +1,123 @@
+Checkpoint 8 verification — 2026-12-13
+
+Scope: controlled homogeneous electrostatics, finite measurement algebra, virtual-node elimination, and exact counterexamples. The inhomogeneous extension is proved by elliptic regularity/continuity; no numerical PDE simulation or physical apparatus validation is claimed.
+
+Runtime:
+{"python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]", "numpy": "2.3.5", "sympy": "1.14.0"}
+
+Command: python research/check_controlled_electrostatics.py
+Exit code: 0
+Exact forward solution: boundary correction, Poisson sign, and automatic center node verified
+One-scalar potential/field readouts and exact error transfers: verified
+Six fixed simplex controls: exact normalized Gram 6 Id; normalized condition number 1
+Measured-Hessian Gram and physical inverse differential: exact identity checks passed
+Physical squared singular values: four 1s plus exact quadratic roots
+Six-control reconstruction of a dense SPD tensor: exact recovery
+Uniform condition bound: exact algebra; every endpoint-eigenvalue tensor attains sqrt(M/m)
+Finite measurement-error identity: exact symbolic check passed
+All controlled electrostatic checks passed.
+
+Command: python research/check_skewon_free_spatial.py
+Exit code: 0
+{
+  "wedge_self_adjoint_dimension": 21,
+  "observable_dimension": 20,
+  "minimum_general_real_spatial_jets": {
+    "count": 6,
+    "rank": 20,
+    "minor": 8,
+    "sigma_min": 0.4370160244488208,
+    "sigma_max": 1.6997730904827255,
+    "quotient_condition_number": 3.8894983144531965
+  },
+  "minimum_separable_real_spatial_jets": {
+    "count": 7,
+    "rank": 20,
+    "minor": -32,
+    "sigma_min": 0.27705359493842957,
+    "sigma_max": 2.883439508470164,
+    "quotient_condition_number": 10.407515228636392
+  },
+  "full_spatial_unrestricted_rank": 31,
+  "invisible_pure_skewon_dimensions": 4,
+  "six_probe_gram_polynomial_verified": true,
+  "phasor_potential_and_quadrature_identity_verified": true,
+  "minimum_complex_preparations_for_real_K_with_both_quadratures": 3,
+  "sharp_noise_constant": 2.288245611270737,
+  "noise_saturation": {
+    "current_noise_norm": 0.001,
+    "reconstruction_error": 0.002288245611270741,
+    "bound": 0.002288245611270737
+  }
+}
+
+Command: python research/check_virtual_nodes.py
+Exit code: 0
+{
+  "raw_profiles": 15,
+  "field_value_rank": 6,
+  "nuisance_parameter_rank": 24,
+  "joint_matrix_shape": [
+    60,
+    60
+  ],
+  "exact_joint_rank": 59,
+  "exact_virtual_rank": 35,
+  "exact_nuisance_cancellation": true,
+  "arbitrary_material_derivative_nuisance_rank": 24,
+  "nonconstant_material_cancellation_error": 1.2815744444133687e-15,
+  "measured_virtual_sigma_min": 0.16943339447008174,
+  "perturbed_reconstruction_error": 4.560505316735602e-05,
+  "perturbation_bound": 0.001423231529214938,
+  "value_noise_norm": 9.492572718063665e-06,
+  "actual_design_error": 7.842674806011605e-06,
+  "sufficient_design_error": 3.118434833124899e-05
+}
+
+Command: python research/check_controlled_data_audit.py
+Exit code: 0
+{
+  "material_counterexample": {
+    "arbitrary_smooth_f_divergence": [
+      0,
+      0,
+      0
+    ],
+    "boundary_assumption": "support(f) lies strictly inside the sample",
+    "consequence": "epsilon_0*I_3 + tau*T has the same three linear-potential solutions and boundary displacement fluxes as epsilon_0*I_3",
+    "explicit_bump_T_at_origin": "-4*exp(-1)*I_3",
+    "positivity_condition": "abs(tau)*sup_x ||T(x)||_op < epsilon_0"
+  },
+  "method": "exact symbolic algebra; no numerical PDE simulation",
+  "quartic_exceptional_anisotropy": {
+    "ell": "3*(t - 1)**2/(3*t**2 + 24*t + 8)",
+    "exceptional_t": "3 + sqrt(11)",
+    "exceptional_u_xy": 0,
+    "excluded_claim": "boundary displacement flux need not be equal",
+    "family_eigenvalues": [
+      "1-eta",
+      "1+eta",
+      "3 + sqrt(11)"
+    ],
+    "h": "-3*(t - 1)*(4*t + 1)/(3*t**2 + 24*t + 8)",
+    "j": "3*(t - 1)*(t + 9)/(3*t**2 + 24*t + 8)",
+    "positive_definite_condition": "abs(eta)<1",
+    "shared_data": "entire internal potential and imposed boundary voltage",
+    "x2_y2_coefficient": "15*(t**2 - 6*t - 2)/(3*t**2 + 24*t + 8)"
+  },
+  "quartic_isotropic_design": {
+    "five_by_five_minor": "-1492992*a**10",
+    "kernel": "span(I_3)",
+    "laplacian": 0,
+    "rank": 5,
+    "sample_condition": "0<a<R/sqrt(2)",
+    "scope": "Exact at isotropy; rank persists near isotropy by continuous dependence of the constant-coefficient Dirichlet solution"
+  },
+  "status": "all exact checks passed",
+  "sympy_version": "1.14.0"
+}
+
+Separate model derivation and chapter audits passed. Incorporated refinements: q>0; zero magnetic background explicitly prepared; scalar potential readout uses fixed voltage reference; orthogonal projection in the global constrained-noise bound; fifteen-profile virtual theorem uses spacetime derivatives; coherent three-preparation count requires the constitutive matrix to be real at nonzero frequency; quartic Hessians span the trace-free space exactly at isotropy and an epsilon-orthogonal five-dimensional space nearby; coefficients frozen before differentiating virtual fields.
+
+Exact source controls are prescribed voltages and independently known uniform free charge. Internal data access is assumed. Six scalar readings suffice only for the homogeneous quadratic family; the inhomogeneous nine-preparation protocol requires field values and derivatives. A priori and measured norm conventions are explicit in the companion notes. Publication priority remains unresolved for particular finite constructions and constants, with direct primary precedents cited for polynomial inverse problems and nuisance elimination.
+

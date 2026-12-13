@@ -17,10 +17,13 @@ The reading path begins accessibly and follows promising consequences into advan
 5. [Rotating a field](text/05-rotating-fields.md) — covariant differentiation, curvature, and electromagnetic probe observability.
 6. [What can light reveal about spacetime?](text/06-what-light-can-reveal.md) — conformal ambiguity, gravitational energy constraints, and constitutive rigidity.
 7. [What must we measure to learn the medium?](text/07-calibrating-the-medium.md) — field nodes, minimal source-calibrated reconstruction, error bounds, and the measurable meaning of the pseudoscalar invariant.
+8. [Design fields without knowing the material](text/08-designing-the-measurement.md) — prescribed voltage and charge controls, six scalar dielectric readings, uniform conditioning, and virtual nodes for inhomogeneous materials.
 
-The first seven chapters are working drafts. Read them in order or follow a physical question of interest. Advanced companion notes develop [conformal energy rigidity](research/conformal-energy-rigidity.md), [constitutive classification and a finite stability bound](research/constitutive-rigidity.md), and [ideal radiation-probe design](research/chapter5-audit-and-probe-design.md).
+The first eight chapters are working drafts. Read them in order or follow a physical question of interest. Advanced companion notes develop [conformal energy rigidity](research/conformal-energy-rigidity.md), [constitutive classification and a finite stability bound](research/constitutive-rigidity.md), and [ideal radiation-probe design](research/chapter5-audit-and-probe-design.md).
 
 Chapter 7 is supported by complete notes on [finite source-calibrated tomography](research/source-tomography.md), [nodal stability and axion-gradient recovery](research/nodal-stability-and-axion-gradient.md), and [the distinction between local and boundary data](research/boundary-versus-local-data.md). Nine general closed field jets are sufficient and minimal for the stated 35-parameter local data problem; a fifteen-profile construction gives a better-conditioned alternative. These are conditional internal-data results, with field-control and measurement assumptions stated explicitly.
+
+Chapter 8 specifies a concrete ideal control model: a dielectric sphere with prescribed quadratic boundary voltages and calibrated uniform charge. [Six scalar internal readings](research/controlled-electrostatic-tomography.md) determine any homogeneous symmetric positive definite permittivity, with a sharp worst-case conditioning choice from known material bounds. [Nine fixed-charge voltage preparations](research/controlled-data-audit.md) extend the method to sufficiently small smooth inhomogeneities using measured internal fields. Further notes cover [virtual Maxwell nodes](research/virtual-nodal-data.md) and [restricted spatial constitutive reconstruction](research/skewon-free-spatial-tomography.md).
 
 ## Method
 

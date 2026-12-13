@@ -2,7 +2,7 @@
 
 ## Status — 2026-12-13
 
-This is a research notebook supporting a textbook, not a claim of publication priority. Seven checkpoints from the exploratory discussions have been consolidated. The latest source-calibrated reconstruction, stability, axion-gradient and boundary-identity calculations have received separate model derivation checks, with exact symbolic certificates for the finite local algebra; this is not external peer review. Earlier unreviewed results retain their stated status. No numerical claims from earlier chat messages are relied on unless rerun here.
+This is a research notebook supporting a textbook, not a claim of publication priority. Eight checkpoints from the exploratory discussions have been consolidated. The latest controlled dielectric reconstruction, minimax conditioning, virtual-node elimination and restricted constitutive calculations have received separate model derivation checks, with exact symbolic certificates for the finite algebra. The inhomogeneous control extension is an analytic regularity/continuity argument, not an apparatus simulation or external peer review. Earlier unreviewed results retain their stated status. No numerical claims from earlier chat messages are relied on unless rerun here.
 
 The undergraduate/graduate reading level is an entry point, not a research ceiling. Advanced trails are pursued on their merits and organized into readable chapters and complete proof notes.
 
@@ -32,6 +32,13 @@ The undergraduate/graduate reading level is an entry point, not a research ceili
 | GA22 | One mixed field recovers the remaining axion four-gradient iff F wedge F is nonzero; balanced parallel E and cB give condition number one | Exact determinant, inverse and full singular spectrum; requires derivatives of recovered trace-free law; regional internal-data uniqueness up to one constant on connected regions |
 | GA23 | Full fixed-frequency phasor nodes give only spatial jets: rank 31 and a five-dimensional invisible family for unrestricted K | Exact 56-by-36 design from all fourteen closed spatial-jet basis elements; wedge-self-adjoint restriction reduces that kernel to scalar identity |
 | GA24 | Spacetime adjoint Green identity and boundary-collar diffeomorphism invariance expose the local-to-boundary gap | Established mechanisms; explicit source signs, initial/final caps and fixed-source qualifications; no unrestricted boundary reconstruction theorem |
+| GA25 | Six prescribed quadratic voltage patterns and calibrated uniform free charge reconstruct any homogeneous SPD permittivity in a ball from six scalar internal readings | Exact forward solution and uniqueness; central potential or fixed off-center field component suffices; six is minimal within the quadratic/uniform-charge control family |
+| GA26 | Fixed-charge simplex controls: normalized Gram 6I and material-independent minimax physical condition bound √(M/m) at ρ/q=√(3mM) | Exact spectrum and endpoint lower bound; uniform smallest singular value √6q/√(M/m); physical inverse and normalized parameter conditioning distinguished; finite constrained-data error bound |
+| GA27 | Virtual full-field nodes eliminate unrestricted constitutive-gradient nuisance; raw pointwise real data count m≥r+9 when field-value rank is r | Established nullspace-elimination strategy; exact Maxwell specialization: 15 raw profiles at r=6, joint rank 59 and virtual rank 35; general spacetime derivatives required |
+| GA28 | Nine actual fixed-charge voltage preparations reconstruct sufficiently small C1,α inhomogeneous perturbations of a constant SPD dielectric | Six quadratic controls plus three reference-voltage additions; frozen measured combinations cancel gradients; Schauder continuity preserves rank; coefficient-space radius not numerically quantified |
+| GA29 | Wedge-self-adjoint spatial constitutive reconstruction requires six general real profiles or seven separable real profiles; three coherent profiles suffice for a real matrix with both phase quadratures | Charge-channel lower bound defeats naive five-profile count; exact rank-20 certificates and Gram spectrum; complex unknown response requires six complex profiles |
+| GA30 | Every spatial nodal data set is blind to four pure skewon directions | Exact kernel intersection; successful restricted fit cannot certify wedge self-adjointness; independent constitutive evidence or temporal data needed |
+| GA31 | Measurement-count and coefficient-class counterexamples: three uniform-field/full-flux tests miss divergence-free inhomogeneity; one quartic field works near isotropy but fails at a specific SPD anisotropy | Explicit compactly supported tensor (Δf)I−Hess f; exact quartic degeneracy at diag(1,1,3+√11); preparation counts tied to measured observables |
 
 ## Verification
 
@@ -76,6 +83,30 @@ Scripts: [check_source_tomography.py](check_source_tomography.py) and [check_nod
 
 The fifteen-profile constants require the specified realized design and normalization. Measured designs require their own singular values. Nodal data alone leave an arbitrary scalar function, not merely a constant; reducing it to a global constant requires the additional nondegenerate-field data and neighboring constitutive calibration. An instantaneous real-time node is not a full phasor node, and the cancellation is not established for dispersive memory.
 
+### Checkpoint 8 verification
+
+The main narrative is [chapter 8](../text/08-designing-the-measurement.md). Complete notes cover [controlled dielectric reconstruction](controlled-electrostatic-tomography.md), [inhomogeneous control and counterexamples](controlled-data-audit.md), [virtual Maxwell nodes](virtual-nodal-data.md), and [wedge-self-adjoint spatial reconstruction](skewon-free-spatial-tomography.md). The source-control, inverse-conditioning and local-algebra derivations received separate model audits, followed by focused chapter reviews. Full script output and runtime versions are in [verification-checkpoint8-20261213.txt](verification-checkpoint8-20261213.txt).
+
+| Verification | Evidence |
+|---|---|
+| Prescribed dielectric-ball forward solution | Symbolic Poisson equation, boundary correction and automatic electric center node; zero magnetic background explicitly assumed for a full EM node |
+| Finite scalar readouts | Exact c=2φ(0)/R² and c=Q11+E1(he1)/h; exact measurement-error transfers |
+| Six fixed simplex voltage patterns | Explicit Helmert construction, Gram 6I, dense SPD tensor recovered exactly |
+| Physical tensor conditioning | Exact actual-Hessian Gram and inverse differential; four unit squared singular values and the remaining quadratic factor |
+| Uniform minimax bound | Exact eigenvalue inequality and all four endpoint-eigenvalue multiplicity cases give κ=√(M/m); isotropic endpoints prove minimax in the stated family |
+| Finite inverse errors | Exact nonlinear perturbation identity; convex admissible normalized set gives the stated global Lipschitz bound |
+| Restricted six real spatial profiles | Exact rank 20, minor 8, σmin=0.4370160244488208, κ=3.8894983144531965; full exact Gram polynomial |
+| Restricted seven separable profiles | Exact rank 20, minor −32, σmin=0.27705359493842957, κ=10.407515228636392 |
+| Phasor and symmetry scope | Exact closed nonzero-frequency potential construction; three-profile quadrature realification; four invisible pure-skewon directions |
+| Sharp restricted inverse constant | Noise norm 0.001 produces error 0.002288245611270741, agreeing with √(3+√5) times the noise norm to rounding |
+| Virtual-node general Maxwell design | Exact 60-by-60 joint rank 59, arbitrary nuisance rank 24, field-value rank 6, projected constitutive rank 35 |
+| Virtual cancellation with varying constitutive law | Numerical residual 1.2815744444133687e−15; perturbed reconstruction error 4.560505316735602e−5 below proved bound 0.001423231529214938 |
+| Preparation-count counterexamples | Exact divergence-free tensor identity, harmonic-quartic rank five at isotropy, anisotropic polynomial solution and exceptional off-diagonal blindness |
+
+Scripts: [controlled electrostatics](check_controlled_electrostatics.py), [controlled-data audit](check_controlled_data_audit.py), [restricted spatial algebra](check_skewon_free_spatial.py), and [virtual nodes](check_virtual_nodes.py). These certify the displayed finite algebra and polynomial examples. The near-homogeneous PDE extension is justified by a written C1,α-to-C2,α continuity proof; no numerical coefficient-space radius or laboratory validation is asserted.
+
+The apparatus model requires an independently known stable bulk free-charge distribution, patterned boundary potentials and internal measurement access. A single connected conducting shell does not realize the nonconstant boundary voltages. Six scalar readings suffice only in the homogeneous quadratic model; the nine-preparation extension needs internal fields and their derivatives. Counts of real profiles, coherent quadrature preparations and complex unknown response parameters are kept separate. The four skewon directions excluded by a prior cannot be ruled out by data that annihilate them.
+
 ### Interpretation corrected and limitations preserved
 
 Chapter 5's two-probe algebra is correct, but its complete transport responses require additional geometric data. The text now states this before the conditioning formulas. It does not claim that two light beams reconstruct a metric from ordinary Maxwell boundary propagation.
@@ -118,10 +149,18 @@ Verified primary sources for checkpoint 7:
 
 The exact nine/twelve/fifteen constructions are recorded as derived finite-dimensional results with unresolved priority. No new force law, axion particle, experimentally realized apparatus, general inverse-boundary theorem, or S5/S6 breakthrough is claimed. Their immediate value is a constructive and falsifiable statement about which local data determine which material properties, with exact failures as well as successful inversions.
 
+Verified primary precedents for checkpoint 8:
+
+- G. Bal and G. Uhlmann, [Reconstruction of coefficients in scalar second-order elliptic equations from knowledge of their solutions](https://arxiv.org/abs/1111.5051), Communications on Pure and Applied Mathematics 66 (2013), 1629–1652. Equations (12)–(14) directly precede virtual-node nuisance elimination; theorems 4.1–4.2 precede polynomial internal-field reconstruction and persistence near constant coefficients. No claim that those general methods originated here.
+- A. Dargys, [Constitutive relations for electromagnetic field in a form of 6×6 matrices derived from the geometric algebra](https://arxiv.org/abs/1609.04261) (2016). Direct GA constitutive-operator precedent, distinct from priority for the finite protocols.
+- The controlled-data audit additionally compares internal current-density and power-density inverse problems, whose observables and preparation counts differ from electric-field or potential data.
+
+The new checkpoint makes a previously conditional local-data proposal concrete for a specified ideal dielectric control model. Its exact sphere solution, simplex conditioning, finite counts and counterexamples are preserved as derived results with unresolved priority. The nearest broad inverse-problem mechanisms have clear prior art. No general hardware realization, unrestricted inhomogeneous recovery theorem, or S5/S6 originality claim follows.
+
 ## Next experiments
 
-1. Choose a concrete constitutive class and a physically specified internal-source/field-sampling system. Establish control of actual nodal jets or replace them with a realizable design. Propagate bandwidth, finite-difference, node and source calibration errors through the measured matrix; do not infer control from target rank.
-2. Pursue restricted spatial/phasor data after the rank-31 obstruction: in a wedge-self-adjoint class only the scalar identity remains invisible. Determine minimal finite designs and their conditioning for that reduced parameter space, keeping port reciprocity distinct.
+1. Quantify the nine-voltage inhomogeneous neighborhood by fixing ellipticity, geometry and regularity constants, or develop measured-rank certificates for a specified finite-electrode model. Include interior sensor access, charge calibration and boundary-pattern errors. The exact homogeneous sphere result does not supply these apparatus constants.
+2. Determine the smallest additional temporal measurements that can test the four skewon directions invisible to all spatial nodal data. Explore whether invariants of the temporal field derivative control that missing sensitivity, while preserving the distinction between testing a symmetry and assuming it.
 3. Develop the axion-gradient consistency test: quantify how source, recovered-coefficient derivative and mixed-field errors affect dp and loop integrals. Compare local reconstruction with interface measurements relative to a calibrated reference medium.
 4. Extend conformal-energy stability to backgrounds with controlled nonzero null curvature. Retain the weighted background-curvature and endpoint terms; identify which assumptions remove the conformal ambiguity and which merely bound it.
 5. Return to the open quantitative twist question. Explore bracket generation for real modulation with weighted horizontal Poincaré estimates. Do not assume that such bounds apply to complex Maxwell multipliers: Cauchy–Riemann kernels can obstruct coercivity.
