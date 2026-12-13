@@ -2,7 +2,7 @@
 
 ## Status — 2026-12-13
 
-This is a research notebook supporting a textbook, not a claim of publication priority. Eight checkpoints from the exploratory discussions have been consolidated. The latest controlled dielectric reconstruction, minimax conditioning, virtual-node elimination and restricted constitutive calculations have received separate model derivation checks, with exact symbolic certificates for the finite algebra. The inhomogeneous control extension is an analytic regularity/continuity argument, not an apparatus simulation or external peer review. Earlier unreviewed results retain their stated status. No numerical claims from earlier chat messages are relied on unless rerun here.
+This is a research notebook supporting a textbook, not a claim of publication priority. Nine checkpoints from the exploratory discussions have been consolidated. The latest temporal inversion, resource frontier, work geometry, vacuum-class hyperbolicity and passive-memory counterexamples received separate model derivations and focused cross-audits. Five new scripts reproduce the finite algebra, exact examples and stated numerical metrics. The initial-state control is explicitly conditional; exact affine existence is distinguished from well-posed evolution and apparatus preparation. Earlier unreviewed results retain their stated status. No numerical claims from earlier chat messages are relied on unless rerun here.
 
 The undergraduate/graduate reading level is an entry point, not a research ceiling. Advanced trails are pursued on their merits and organized into readable chapters and complete proof notes.
 
@@ -39,6 +39,14 @@ The undergraduate/graduate reading level is an entry point, not a research ceili
 | GA29 | Wedge-self-adjoint spatial constitutive reconstruction requires six general real profiles or seven separable real profiles; three coherent profiles suffice for a real matrix with both phase quadratures | Charge-channel lower bound defeats naive five-profile count; exact rank-20 certificates and Gram spectrum; complex unknown response requires six complex profiles |
 | GA30 | Every spatial nodal data set is blind to four pure skewon directions | Exact kernel intersection; successful restricted fit cannot certify wedge self-adjointness; independent constitutive evidence or temporal data needed |
 | GA31 | Measurement-count and coefficient-class counterexamples: three uniform-field/full-flux tests miss divergence-free inhomogeneity; one quartic field works near isotropy but fails at a specific SPD anisotropy | Explicit compactly supported tensor (Δf)I−Hess f; exact quartic degeneracy at diag(1,1,3+√11); preparation counts tied to measured observables |
+| GA32 | One added temporal profile recovers all four spatially hidden skewons iff (∂0F)∧(∂0F)≠0; two separable profiles are necessary and sufficient | Exact determinant −2(u·v)², inverse and rank-two degeneracy; global optimal κ=2/√3; sharp full-jet sensitivity J/√5, or J/√6 for source-free vacuum jets; prior spatial rank-31 calibration required |
+| GA33 | Exact temporal-profile resource frontier: Nmin=15,12,9 for at most T=1,2,≥3 temporal profiles; T=0 impossible | Channel bound N+3T≥18 plus N≥9; explicit integer designs and rank-35 minors 16,64,3072; local real instantaneous data model |
+| GA34 | Prescribed initial magnetic and excitation data give an informative temporal node near vacuum without using the unknown coefficients in their specification | b=d=−a×x/2, q=j=0; exact constant-K affine solution; ||K−S||≤0.1 gives u·v≥127|a|²/729; compact/variable evolution and internal-state preparation remain explicit assumptions |
+| GA35 | Skewon equals failure of instantaneous constitutive work to be an exact one-form; four hidden parameters are oriented work areas | Exact work-curvature norm ||Ω||F=2||Ksk||F and loop formulas; all-history instantaneous passivity criterion has direct Karlsson–Kristensson prior art; distinct from port reciprocity |
+| GA36 | Vacuum spatial response plus real instantaneous weakly hyperbolic evolution on the measured time slice leaves only the axion ambiguity | Combined transverse quartic (z²−1)²+(hz²+2rz)²; nonzero hidden parameters force complex speeds and exp(kΓτ) growth; pure subfamilies have direct Perlick/Obukhov–Hehl precedents |
+| GA37 | A passive Debye state can produce nonzero current while the field and every derivative vanish near the event | Exact first-jet example with z(0)=p/4; smooth earlier pulse strengthens to all derivative orders; field node does not reset internal polarization |
+| GA38 | Opposite gyroscopic biases in passive causal materials remain indistinguishable by all full-phasor-node first-jet measurements across a frequency sweep | Explicit damped oscillator energy identity and pure transpose-skew susceptibility difference at every real nonzero frequency; no global scattering-equivalence claim |
+| GA39 | Arbitrary local first-jet data at one frequency retain a 31-complex-dimensional constitutive limit when complex material gradients are unrestricted | Exact K/B nuisance transformation; explicit right inverse realizes every 4×6 gradient nuisance; real instantaneous-gradient case and independent gradient information are excluded |
 
 ## Verification
 
@@ -107,6 +115,29 @@ Scripts: [controlled electrostatics](check_controlled_electrostatics.py), [contr
 
 The apparatus model requires an independently known stable bulk free-charge distribution, patterned boundary potentials and internal measurement access. A single connected conducting shell does not realize the nonconstant boundary voltages. Six scalar readings suffice only in the homogeneous quadratic model; the nine-preparation extension needs internal fields and their derivatives. Counts of real profiles, coherent quadrature preparations and complex unknown response parameters are kept separate. The four skewon directions excluded by a prior cannot be ruled out by data that annihilate them.
 
+### Checkpoint 9 verification
+
+The main narrative is [chapter 9](../text/09-time-energy-and-memory.md). Five complete notes cover [temporal inversion](temporal-skewon-tomography.md), [temporal profile counts and complex-frequency nuisance](temporal-data-budget.md), [initial controls and memory](transient-control-and-memory.md), [work and passive gyroscopic response](skewon-physical-scope.md), and [vacuum spatial data with hyperbolicity](vacuum-spatial-hyperbolicity.md). Separate model reviewers cross-checked the central proofs and the main-text sections. All five scripts passed in the root workspace. Full outputs are in [verification-checkpoint9-20261213.txt](verification-checkpoint9-20261213.txt).
+
+| Verification | Evidence |
+|---|---|
+| Hidden transient source map | Exact q=−ℓ·v, j=ℓ×u−2rv, determinant −2(u·v)², explicit inverse, rank two on the nonzero singular set |
+| One-profile optimal conditioning | Exact Frobenius metric diag(6,2,2,2); σmin=1/√2, σmax=√(2/3), κ=2/√3=1.1547005383792515 |
+| Sharp noise saturation | Residual noise 0.001 gives constitutive error 0.00141421356237309, matching √2 times noise to rounding |
+| Full derivative budgets | Exact closed and vacuum-closed affine fields attain J/√5 and J/√6; spatial curl requirements included |
+| Two separable profiles versus one sum | Each map rank two, pair rank four; coherent sum has the same parameter Gram diag(4/3,1,1,1); exact monochromatic instantaneous-node construction |
+| Full reconstruction with limited temporal profiles | T=1,2,3 designs have total 15,12,9, rank 35, exact minors 16,64,3072; quotient κ=10.3796506832,25.9145567087,12.5311456175 for displayed amplitudes |
+| Fixed-frequency gradient ambiguity | Exact phasor source contribution Tν(r,ℓ)f; arbitrary 4×6 complex nuisance realized using two spatial coefficient derivatives |
+| Initial-data controls | Both divergences vanish under a radial cutoff; exact constant-K affine solution; δ=0.1 yields v error 2/9, u error 40/81 and dot-product margin 127/729 |
+| Work geometry | Exact curvature congruence and factor-two norm identity; three electric loop works 2πa²ℓi and mixed loop work −2πabr |
+| Passive material memory | Exact Debye state and energy identity; gyroscopic oscillator energy balance, opposite-bias susceptibility difference, and spatial phasor-node invisibility |
+| Vacuum-class evolution | Exact constrained and full symbols; two longitudinal zero roots separated; exceptional real roots/factorizations; scalar axion drops out |
+| Instability rate | Exact Γ formula agrees with eigenvalues: Γ(0.1,0)=0.1, Γ(0,0.1)=0.04968994017403845, Γ(0.1,0.2)=0.19230769230769232 |
+
+The primary verification commands are the five new scripts named in the notes. Exact ranks and polynomials establish the finite results; numerical singular values describe the declared observer norms and amplitudes. The all-orders Debye obstruction is an analytic positive-convolution argument. The hyperbolicity proof uses a sum of squares for every real parameter pair, not a scan. No laboratory realization, global inverse-boundary equivalence, alternative-foliation exclusion or external peer review is asserted.
+
+The interpretation was refined during the pass. A single temporal frequency can suffice for a real instantaneous zero crossing; a full phasor node cannot. The one-added-profile result presumes unrestricted spatial rank-31 information, not six measurements made under a skewon-free prior. Real instantaneous all-history passivity already removes skewons, while passive temporal memory permits complex skew frequency responses. Even arbitrarily small real hidden perturbations in the vacuum spatial-equivalence class fail weak hyperbolicity on the measured time slice, despite possessing special exact affine solutions.
+
 ### Interpretation corrected and limitations preserved
 
 Chapter 5's two-probe algebra is correct, but its complete transport responses require additional geometric data. The text now states this before the conditioning formulas. It does not claim that two light beams reconstruct a metric from ordinary Maxwell boundary propagation.
@@ -157,15 +188,24 @@ Verified primary precedents for checkpoint 8:
 
 The new checkpoint makes a previously conditional local-data proposal concrete for a specified ideal dielectric control model. Its exact sphere solution, simplex conditioning, finite counts and counterexamples are preserved as derived results with unresolved priority. The nearest broad inverse-problem mechanisms have clear prior art. No general hardware realization, unrestricted inhomogeneous recovery theorem, or S5/S6 originality claim follows.
 
+Verified primary precedents for checkpoint 9:
+
+- A. Karlsson and G. Kristensson, [Constitutive relations, dissipation and reciprocity for the Maxwell equations in the time domain](https://lup.lub.lu.se/search/files/6159690/624834.pdf), technical report TEAT-7005, revision 2 (1999), Theorem 4.1 and Appendix D. Direct instantaneous passivity restrictions; their reciprocity condition is a distinct statement.
+- V. Perlick, [On the hyperbolicity of Maxwell's equations with a local constitutive law](https://arxiv.org/abs/1011.2536), Journal of Mathematical Physics 52, 042903 (2011). Evolution and constraints; equations (103)–(104) directly contain the pure scalar-skew case after the stated constitutive conversion.
+- Yu. N. Obukhov and F. W. Hehl, [On possible skewon effects on light propagation](https://arxiv.org/abs/physics/0409155), Physical Review D 70, 125015 (2004). Equations (53)–(54) contain the scalar law, and equation (74) contains the pure electric-skew propagation obstruction.
+- N. L. Gibson, [A Polynomial Chaos Method for Dispersive Electromagnetics](https://sites.science.oregonstate.edu/~gibsonn/Papers/Journal/GibsonJ13.pdf), section 2.2. Standard Maxwell–Debye polarization model; the explicit zero-jet history and earlier-pulse counterexamples are independently derived here.
+
+The constitutive work and propagation mechanisms are established in broader settings. The one-profile inverse, exact temporal resource frontier, norm optima, combined vacuum-class inverse corollary and counterexamples are retained with their full assumptions and unverified priority. This is a constructive and conceptual advance, not an S5/S6 originality claim.
+
 ## Next experiments
 
-1. Quantify the nine-voltage inhomogeneous neighborhood by fixing ellipticity, geometry and regularity constants, or develop measured-rank certificates for a specified finite-electrode model. Include interior sensor access, charge calibration and boundary-pattern errors. The exact homogeneous sphere result does not supply these apparatus constants.
-2. Determine the smallest additional temporal measurements that can test the four skewon directions invisible to all spatial nodal data. Explore whether invariants of the temporal field derivative control that missing sensitivity, while preserving the distinction between testing a symmetry and assuming it.
-3. Develop the axion-gradient consistency test: quantify how source, recovered-coefficient derivative and mixed-field errors affect dp and loop integrals. Compare local reconstruction with interface measurements relative to a calibrated reference medium.
-4. Extend conformal-energy stability to backgrounds with controlled nonzero null curvature. Retain the weighted background-curvature and endpoint terms; identify which assumptions remove the conformal ambiguity and which merely bound it.
-5. Return to the open quantitative twist question. Explore bracket generation for real modulation with weighted horizontal Poincaré estimates. Do not assume that such bounds apply to complex Maxwell multipliers: Cauchy–Riemann kernels can obstruct coercivity.
-6. Extend the mutual-invariant approach to four or more fields, where pairwise phase sums are constrained and triangle/polygon closure alone is not sufficient.
-7. Investigate derivative, dispersive and nonlinear constitutive response after accounting for exact-form ambiguities. Re-derive the data model before using instantaneous nodal cancellations.
+1. Specify a passive finite-state memory class and determine which reset, state observation, nonnodal profile or calibrated excitation information distinguishes its parameters. Use the opposite-bias gyro pair and the all-orders Debye obstruction as mandatory counterexamples. A frequency sweep of only full phasor nodes does not resolve the exhibited bias ambiguity.
+2. Test whether the spatial-kernel/hyperbolicity connection extends to a specified anisotropic positive-energy reference. Do not extrapolate the vacuum sum-of-squares proof to all skewons or all time foliations. Relate any surviving ambiguity to a stable causal dispersive completion.
+3. Quantify the nine-voltage inhomogeneous neighborhood or a finite-electrode implementation. Include interior sensor access, charge calibration and boundary-pattern errors. The exact homogeneous sphere result does not supply these apparatus constants.
+4. Develop the axion-gradient consistency test: quantify source, coefficient-derivative and mixed-field errors in dp and loop integrals. Compare local reconstruction with interface measurements relative to a calibrated reference.
+5. Extend conformal-energy stability to backgrounds with controlled nonzero null curvature, retaining the weighted background-curvature and endpoint terms.
+6. Return to quantitative twist and mutual invariants for multiple fields. Preserve complex-multiplier kernel counterexamples and phase compatibility constraints.
+7. Investigate derivative and nonlinear response after accounting for exact-form ambiguities. Derive the actual data model before reusing instantaneous nodal cancellations.
 
 ## Editorial gates
 
