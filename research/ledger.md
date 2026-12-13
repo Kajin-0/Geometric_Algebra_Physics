@@ -2,7 +2,7 @@
 
 ## Status — 2026-12-13
 
-**Current phase: first-edition consolidation.** The discovery sequence is
+**Current phase: first-edition core development.** The discovery sequence is
 paused after eleven checkpoints. The active endpoint is the five-chapter
 core, reader entrance and closing capstone defined in
 [BOOK_PLAN.md](../BOOK_PLAN.md). The earlier next-experiment list is parked;
@@ -45,6 +45,57 @@ This is an editorial consolidation, not GA61 or a new novelty claim.
 Structural organization and a worked capstone are complete. The chapter
 expansions, 30 core exercise solutions and assembled first edition remain
 unfinished, with three bounded completion passes in BOOK_PLAN.md.
+
+## Editorial development E2 — chapter 1
+
+[One field, one equation](../text/01-one-field.md) is now a developed
+teaching draft. It introduces the geometric product through two explicit
+Euclidean calculations, builds the observer's relative algebra inside
+spacetime, and derives all four Maxwell equations with SI source factors.
+Spacetime grades and observer-relative grades are labeled separately.
+A general bivector is not assumed to be a single simple plane.
+
+The repeated-derivative argument includes the symmetry cancellation in
+\(\partial^2=\Box\), the continuity equation, and both sourced component
+wave equations. The central example checks an arbitrary transverse
+traveling profile in components and through the null factorization
+\(F_0=E_0\gamma_1(\gamma_0+\gamma_3)\). The left multiplication order is
+explained. A locally uniform electric field and a longitudinal traveling
+profile supply two contrasts; the latter has nonzero conserved sources
+even though its component wave equation is homogeneous.
+
+The [convention sheet](../text/conventions.md) fixes signature, reciprocal
+basis, pseudoscalar, reversion, relative grades, source normalization,
+SI units and the wave-operator sign. The
+[six worked solutions](../text/solutions/01-one-field-solutions.md) cover
+prediction, derivation, translation, counterexample, assumption check and
+transfer. They explicitly retain the distinction between a vector electric
+source and a trivector Maxwell residual, and the nonvarying-profile
+exception to polarization constraints.
+
+The mathematical checks are reproducible in
+[check_chapter1_core.py](check_chapter1_core.py); execution and review
+evidence is recorded in
+[verification-chapter1-20261213.txt](verification-chapter1-20261213.txt).
+The root reproduction passed 12 groups and 125 exact multivector
+identities, checking all 16 Clifford coefficients in each equality.
+The arbitrary-direction wave check is a symbolic residual identity, with
+unit and transverse constraints explicit; no directions are sampled.
+Separate internal reviews cover the signs and the teaching sequence.
+These checks are internal mathematical validation, not external peer
+review or experimental evidence.
+
+The primary reference is Dressel, Bliokh and Nori,
+[Spacetime algebra as a powerful tool for electromagnetism](https://justindressel.com/papers/PhysRep.589.1.pdf),
+Physics Reports 589, 1–71 (2015): sections 3.6, 5.1, 5.4 and 7.
+The reference's field normalization differs, so the chapter's SI factors
+are independently checked. These are established results presented as
+teaching material, with no new priority claim or GA61 entry.
+
+Progress: one of five core chapters developed; six of thirty core
+exercise solutions complete. The six capstone answer checks from E1
+remain complete. Next is chapter 2's field-square and energy narrative;
+the full core audit, assembly and versioned first edition remain pending.
 
 ## Recorded research results
 

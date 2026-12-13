@@ -127,12 +127,12 @@ The first edition is complete when all of the following are true:
       is needed to follow the next core step.
 - [ ] Each chapter has its central worked example, two limiting comparisons,
       and six exercises with solutions: 30 core exercises.
-- [ ] The six capstone questions have checked solutions and test
+- [x] The six capstone questions have checked solutions and test
       interpretation as well as manipulation.
 - [ ] Every promoted claim has a written proof and a focused sign, units,
       degeneracy and scope review. Claims that cannot pass are corrected,
       qualified or kept in an optional research note.
-- [ ] Every GA01–GA60 entry has a destination and evidence status.
+- [x] Every GA01–GA60 entry has a destination and evidence status.
       Research novelty is not a condition of inclusion.
 - [ ] The core works as one assembled manuscript, with verified links,
       notation, definitions and cross-chapter dependencies.
@@ -163,6 +163,24 @@ it belongs to a possible later project.
 ## Current status
 
 The structural consolidation and worked capstone are implemented.
-The chapter expansions, 30-exercise answer key and assembled first edition
-are not yet complete. The next active pass is **core development**, beginning
-with the geometric-product and Maxwell-component bridge in chapter 1.
+Chapter 1 is now a developed teaching draft, including the geometric
+product, observer split, full Maxwell expansion, continuity, sourced wave
+equations, a traveling-profile example, two contrasts and six complete
+solutions. The shared [convention sheet](text/conventions.md) is in place;
+the remaining chapters still need their cross-chapter consistency audit.
+
+| Unit | Development status | Complete exercise solutions |
+|---|---|---|
+| Entrance and convention sheet | Implemented; final reading audit pending | Not applicable |
+| Chapter 1 | Developed draft; focused mathematical and teaching checks complete | [6 of 6](text/solutions/01-one-field-solutions.md) |
+| Chapter 2 | Source draft; next to develop | 0 of 6 in the planned answer key |
+| Chapter 3 | Source draft; development pending | 0 of 6 in the planned answer key |
+| Chapter 4 | Source draft; development pending | 0 of 6 in the planned answer key |
+| Chapter 5 | Source draft; development pending | 0 of 6 in the planned answer key |
+| Closing field laboratory | Worked capstone; internal mathematical review complete | 6 of 6 closing answer checks |
+
+The active pass remains **core development**. The next unit is chapter 2:
+use the field square to distinguish a pure electric field from a traveling
+wave, then build the energy identity and local rest-frame interpretation.
+The core answer key stands at **6 of 30**. The full five-chapter audit,
+assembled manuscript and versioned first edition remain unfinished.

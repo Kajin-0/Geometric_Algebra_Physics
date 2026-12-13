@@ -18,6 +18,10 @@ Assume familiarity with vectors, derivatives, Maxwell's equations, and the
 basic idea of an inertial observer. Elementary special-relativistic language
 is helpful. Geometric algebra is introduced as needed.
 
+The [convention sheet](conventions.md) collects notation, signs and units.
+Use it as a reference while [chapter 1](01-one-field.md) builds the
+geometric product and the observer split step by step.
+
 Three questions should accompany every calculation:
 
 1. **What object is being manipulated?** A spacetime field, its components

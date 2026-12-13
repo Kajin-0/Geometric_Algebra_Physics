@@ -25,10 +25,17 @@ The detailed scope, remaining passes and definition of done are in
 [BOOK_PLAN.md](BOOK_PLAN.md). The current sources are drafts; the fully
 expanded manuscript and complete core answer key are still to be finished.
 
+Chapter 1 is now a developed teaching draft with its full Maxwell
+translation, worked traveling wave, two contrasts and
+[six complete solutions](text/solutions/01-one-field-solutions.md).
+The [shared convention sheet](text/conventions.md) fixes the algebra and
+SI factors. Chapters 2–5 are next in the core-development pass.
+
 ## Start here
 
 Read [Reading the field](text/00-reading-map.md) for the conceptual map,
-conventions and distinctions that recur throughout the book.
+conventions and distinctions that recur throughout the book. Keep the
+[convention sheet](text/conventions.md) available as a reference.
 
 | Core chapter | Physical question | Main operation |
 |---|---|---|

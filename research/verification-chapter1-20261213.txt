@@ -1,0 +1,72 @@
+Chapter 1 development verification — 2026-12-13
+Repository: Kajin-0/Geometric_Algebra_Physics
+Editorial milestone: E2; established-physics teaching revision
+
+Command, run from repository root:
+    python research/check_chapter1_core.py
+
+Root reproduction exit code: 0
+Reproducible script: research/check_chapter1_core.py
+
+Captured root execution output:
+-------------------------------
+Chapter 1 exact symbolic verification
+Python 3.12.16; SymPy 1.14.0
+Convention: Cl(1,3), x^0=ct, sigma_i=gamma_i gamma_0, F=E+I c B
+PASS 01: metric, relative basis, orientation, I, reversion, and Euclidean products
+PASS 02: full Maxwell expansion in all 16 coefficients and all four relative sectors
+PASS 03: observer derivative and normalized source signs, including SI factors
+PASS 04: derivative square is the scalar wave operator with commuting derivatives
+PASS 05: full derivative of J, continuity normalization, and both sourced wave equations
+PASS 06: real plane-profile chain rule, factor order, and null-characteristic identity
+PASS 07: +z null factorization, amplitude square, and arbitrary smooth light-wave profile
+PASS 08: constant electric-field contrast: vacuum Maxwell does not require a null field
+PASS 09: exercise 1: arbitrary uniform-time E requires j=-epsilon_0 dE/dt and conserves charge
+PASS 10: exercise 4: longitudinal wave has nonzero electric sources, continuity, and box F=0
+PASS 11: exercise 5: time-varying uniform B has a Faraday/trivector residual no electric J cancels
+PASS 12: exercise 6: arbitrary-direction wave residual is exactly proportional to n^2-1 and n dot e
+SUCCESS: 12 groups; 125 exact multivector identities; all 16 coefficients checked per identity.
+Directional-wave assumptions: n dot n=1 and n dot e=0; no sampled directions or floating-point tests.
+
+Scope and interpretation:
+- Minimal 16-component Clifford multiplication for signature +---.
+- Arbitrary symbolic field and profile functions, with commuting derivatives.
+- 12 groups; 125 multivector equalities, each checked in all 16 coefficients.
+- The 2000 coefficient slots include identically absent grades; they are not
+  2000 independent physical claims.
+- General-direction verification uses exact polynomial residual identities
+  with explicit unit-direction and transverse-polarization constraints.
+- No sampled numerical directions or floating-point pass tolerances.
+- SI factors are checked within the stated F and normalized-J conventions.
+- The tests verify algebra and calculus, not the empirical Maxwell premise.
+
+Internal written reviews:
+- A separate mathematical review checked the full Maxwell split, source
+  derivative, wave signs, SI normalization, relative grades and null factors.
+- A separate teaching review read the actual chapter and convention sheet.
+  It recommended distinguishing general bivectors from simple plane elements;
+  that clarification was implemented.
+- The infinite transverse plane has infinite total energy for a nonzero
+  smooth profile; examples are explicitly local or periodic idealizations.
+- The chapter explains why a constant bivector cannot generally commute
+  through the vector basis inside the spacetime derivative.
+- Root read and checked all six saved solutions, including the full
+  arbitrary-direction component and Clifford derivations.
+
+Document checks:
+- 105 relative link paths in the changed Markdown files resolve against
+  the repository tree plus the four new files.
+- Six numbered exercise headings match six numbered solution headings.
+- Display and inline math delimiters are balanced in the changed Markdown.
+- No unexpected control characters were found in the changed files.
+
+Primary precedent:
+Dressel, Bliokh and Nori, Physics Reports 589, 1–71 (2015).
+DOI: 10.1016/j.physrep.2015.06.001
+https://justindressel.com/papers/PhysRep.589.1.pdf
+Sections 3.6, 5.1, 5.4 and 7; field/source normalizations compared explicitly.
+
+These are internal mathematical and editorial checks. They do not constitute
+external peer review, experimental validation, or a research novelty claim.
+The five-chapter assembly and final cross-chapter audit remain pending.
+
