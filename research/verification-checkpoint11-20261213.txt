@@ -1,0 +1,259 @@
+Checkpoint 11: resonance count, approximation, and local-data limits
+Date (UTC): 2026-12-13T19:29:52.046770+00:00
+Base repository commit: 53c3c9418120751d6b2f3d41169d02abbdd28d8a
+Python: 3.12.16
+SymPy: 1.14.0; NumPy: 2.3.5; mpmath: 1.3.0
+
+Root reproduction of all four new scripts. Independent scripts ran concurrently.
+Symbolic/rational identities and high-precision examples verify the stated mathematics;
+these are not experimental validation or an external peer review.
+Full proofs and scope restrictions are in the companion Markdown notes.
+
+Internal proof cross-audits:
+- Geometry reviewer: sharp finite moment counts, implicit-function lower bounds,
+  lognormal moment identity, operator domains and passive realization: PASS.
+- Geometry reviewer: general finite-time reduction and root response envelopes: PASS.
+- Stability reviewer: spectral-localization and deterministic moment-error bounds: PASS.
+- Exact-inverse reviewer: explicit lognormal transform residue, sign and normalization: PASS.
+- Root: all four proof notes and consistency of model, time, spectral and noise scopes reviewed.
+- Final main-chapter mathematical audit: PASS; clarified mean-zero lognormal,
+  regular-current impulse surroundings, regular-driving energy balance, and
+  measured-residual condition in the noisy numerical illustration.
+
+Command: python research/check_resonance_moments.py
+Exit code: 0
+Elapsed wall seconds: 11.432020
+{
+  "status": "all resonance-moment checks passed",
+  "jump_to_moment_recursion": "exact through order 10, independent state generator",
+  "new_moment_entry": "m_k first enters H_(2k+2) with coefficient (-1)^(k+1)",
+  "odd_jump_information": "no new stiffness moment after damping calibration",
+  "three_resonance_inverse": {
+    "nodes": [
+      "1",
+      "4",
+      "9"
+    ],
+    "weights": [
+      "1",
+      "2",
+      "3"
+    ],
+    "hankel_determinant": "86400",
+    "annihilator": "(x - 9)*(x - 4)*(x - 1)",
+    "count_certificate": 0
+  },
+  "two_versus_three": {
+    "common_moments": [
+      "1",
+      "4",
+      "17",
+      "76"
+    ],
+    "fourth_moments": [
+      "353",
+      "356"
+    ],
+    "common_jumps_through_9": [
+      "1",
+      "0",
+      "-1",
+      "1",
+      "4",
+      "-9",
+      "-12",
+      "59",
+      "7",
+      "-325"
+    ],
+    "tenth_jumps": [
+      "277",
+      "274"
+    ],
+    "schur_residuals": [
+      "0",
+      "3"
+    ]
+  },
+  "known_two_lower_bound": {
+    "first_difference_order": 8,
+    "jump_difference": "3/2"
+  },
+  "chapter_two_versus_three": {
+    "common_moments": [
+      "1",
+      "5",
+      "41",
+      "365"
+    ],
+    "fourth_moments": [
+      "3281",
+      "3349"
+    ],
+    "tenth_jumps": [
+      "-499",
+      "-567"
+    ],
+    "schur_residuals": [
+      0,
+      68
+    ]
+  },
+  "confluent_jacobian": "exact b1*b2*(a2-a1)^4",
+  "positive_atom_insertion_tangent": [
+    "-5",
+    "-8",
+    "4",
+    "-16"
+  ],
+  "signed_measure_exception": "six signed atoms annihilate moments zero through four",
+  "lognormal_moment_identity": "exact for every nonnegative integer k",
+  "contour_transform_formula_max_abs_error": "1.9446923e-62",
+  "lognormal_transform_illustration": {
+    "sigma": 2,
+    "astar": 1,
+    "total_strength": 1,
+    "x": 1,
+    "rho_plus": 0.5,
+    "F_plus": "0.48452388603709986377583229325665635",
+    "rho_minus": -0.5,
+    "F_minus": "0.51547611396290013622416770674334365"
+  },
+  "scope": "symbolic checks support written finite-rank, IFT and Hilbert-space proofs; no experiment"
+}
+
+Command: python research/check_resonance_resolution.py
+Exit code: 0
+Elapsed wall seconds: 22.398760
+{
+  "status": "all resonance-resolution checks passed",
+  "exact_groups": 8,
+  "field_examples_are_consistency_checks": true,
+  "maxwell_rank_one_feedback": "exact",
+  "internal_wedge_squared": "weighted stiffness variance, exact",
+  "two_node_gaussian_example": {
+    "moments_0_through_3": [
+      1,
+      4,
+      17,
+      76
+    ],
+    "Delta_2": 3
+  },
+  "gaussian_jump_certificates": [
+    {
+      "r": 1,
+      "first_nonzero_derivative_order": 6,
+      "difference": -2
+    },
+    {
+      "r": 2,
+      "first_nonzero_derivative_order": 10,
+      "difference": -2
+    },
+    {
+      "r": 3,
+      "first_nonzero_derivative_order": 14,
+      "difference": -2
+    }
+  ],
+  "hermite_inverse": "exact 6-by-6 inverse",
+  "local_example": {
+    "moment_error": 1e-06,
+    "admissible_radius": 0.0001388888888888889,
+    "max_weight_error": 4.9997904153633815e-05,
+    "weight_bound": 0.0036,
+    "max_node_error": 1.531243204595391e-05,
+    "node_bound": 0.000864
+  },
+  "finite_time_examples": [
+    {
+      "r": 1,
+      "time": 0.1,
+      "absolute_error": 2.65359535247458e-09,
+      "proved_bound": 2.777777777777778e-09,
+      "error_over_bound": 0.9552943268908488
+    },
+    {
+      "r": 1,
+      "time": 0.5,
+      "absolute_error": 3.2601299312914645e-05,
+      "proved_bound": 4.340277777777778e-05,
+      "error_over_bound": 0.7511339361695534
+    },
+    {
+      "r": 1,
+      "time": 1.0,
+      "absolute_error": 0.001353934163639522,
+      "proved_bound": 0.002777777777777778,
+      "error_over_bound": 0.487416298910228
+    },
+    {
+      "r": 2,
+      "time": 0.1,
+      "absolute_error": 5.255940703804504e-17,
+      "proved_bound": 5.5114638447971784e-17,
+      "error_over_bound": 0.9536378812982892
+    },
+    {
+      "r": 2,
+      "time": 0.5,
+      "absolute_error": 4.077246768331522e-10,
+      "proved_bound": 5.382288910934744e-10,
+      "error_over_bound": 0.757530269333577
+    },
+    {
+      "r": 2,
+      "time": 1.0,
+      "absolute_error": 2.8562178798721643e-07,
+      "proved_bound": 5.511463844797178e-07,
+      "error_over_bound": 0.5182321721240054
+    },
+    {
+      "r": 3,
+      "time": 0.1,
+      "absolute_error": 2.1859823596284177e-25,
+      "proved_bound": 2.2941491195459448e-25,
+      "error_over_bound": 0.9528510335287467
+    },
+    {
+      "r": 3,
+      "time": 0.5,
+      "absolute_error": 1.0645433307310847e-15,
+      "proved_bound": 1.4002374997228668e-15,
+      "error_over_bound": 0.7602591210003858
+    },
+    {
+      "r": 3,
+      "time": 1.0,
+      "absolute_error": 1.221405162944607e-11,
+      "proved_bound": 2.294149119545945e-11,
+      "error_over_bound": 0.5324000748418419
+    }
+  ],
+  "scope": "positive common-damping model; zero-state or matched incremental field bound; compact spectrum"
+}
+
+Command: python research/check_resonance_geometry.py
+Exit code: 0
+Elapsed wall seconds: 6.934235
+PASS 1: weighted feature Gram identity, Vandermonde-volume sums and ranks
+PASS 2: exact squared-spacing collapse and linear weak-weight collapse
+PASS 3: determinant 216, normalized determinant 1, and exact support kernel
+PASS 4: orthogonal polynomial, Schur residual 36/53 and completed square
+PASS 5: attained 2% tail and Wasserstein-squared cost, with exact point checks
+PASS 6: exact deterministic moment-error allowance and coefficient amplification
+PASS 7: exact worst-case entrywise-to-operator-norm Hankel error factor
+METRICS: eta=0.02; noisy tail<=2.0064%; noisy W2<=0.14164744968
+
+Command: python research/check_resonance_envelopes.py
+Exit code: 0
+Elapsed wall seconds: 9.485337
+PASS 1: exact lower and support-floor upper square certificates
+PASS 2: mean/variance formulas, gap and positive Radau extremizer
+PASS 3: rational envelopes, nesting, rank-three exactness and projection
+PASS 4: deterministic moment-noise allowances and all interval corners
+PASS 5: fixed positive moments and unbounded static susceptibility
+PASS 6: normalized Maxwell Laplace-response interval
+All 6 exact envelope verification groups passed.
+

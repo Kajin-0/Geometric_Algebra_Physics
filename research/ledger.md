@@ -2,7 +2,7 @@
 
 ## Status — 2026-12-13
 
-This is a research notebook supporting a textbook, not a claim of publication priority. Ten checkpoints have been consolidated. The latest checkpoint identifies a specified passive Lorentz memory law with unknown initial state using fixed polynomial current, calibrated impulse differences, or two steady tones. Matching direction, frequency and polynomial-degree obstructions accompany the constructive results. Four scripts verify the finite identities and examples; separate model cross-audits checked the principal proofs. The new sixth-jump variance certificate exposes the model-order limit of early-time reconstruction. Controls, data norms and finite-model assumptions are explicit. Earlier unreviewed results retain their stated status. No numerical claims from earlier chat messages are relied on unless rerun here.
+This is a research notebook supporting a textbook, not a claim of publication priority. Eleven checkpoints have been consolidated. The latest checkpoint extends the sixth-jump variance certificate to a full positive resonance moment hierarchy: sharp finite derivative orders, an exterior-volume count certificate, finite-time model reduction, robust spectral localization and response envelopes. A passive unbounded lognormal continuum supplies an all-derivatives counterexample even from rest. Four scripts check the exact algebra and high-precision examples; separate model cross-audits checked the principal proofs. Common damping, scalar nongyroscopic response, positive strengths, control constraints, initial-state scope and data norms are explicit. Earlier unreviewed results retain their stated status. No numerical claims from earlier chat messages are relied on unless rerun here.
 
 The undergraduate/graduate reading level is an entry point, not a research ceiling. Advanced trails are pursued on their merits and organized into readable chapters and complete proof notes.
 
@@ -58,6 +58,16 @@ The undergraduate/graduate reading level is an entry point, not a research ceili
 | GA48 | Waiting at clamped E=0 cannot reset a nonzero finite Lorentz state exactly; bounded material classes admit an explicit energy-decay certificate | Invertible propagator determinant exp(−3 gamma T); quantified stiffness/damping/bias bounds and initial-energy requirement for absolute tolerance |
 | GA49 | Causal passive delay families agree on every input over an arbitrary finite horizon yet differ afterwards | Explicit positive storage identity; zero-prehistory counterexample; applies outside the finite Lorentz class |
 | GA50 | A complete gyrotropic dielectric tensor at one frequency can calibrate unknown scalar background via epsilon_inf=s−h^2/t | Requires nonzero bias and full tensor; complex square; near-zero-bias ill-conditioning and remaining oscillator scale ambiguity retained |
+| GA51 | Positive common-damping resonance moments enter regular field jumps triangularly; known r reconstructs at order 4r, while exact count certification requires 4r+2 | Exact recursion, generalized eigenvalue construction, confluent-Vandermonde Jacobian and implicit-function lower bounds; highest derivative prefixes, not sensor or sample counts |
+| GA52 | Delta_r is the next squared spectral-feature height; Delta_1/beta is the squared coupling of observed collective polarization into hidden internal directions | Exact Gram/wedge and Schur-complement identities; wedge belongs to internal spectral space, not spacetime; positivity makes zero Delta_r an exact finite-support certificate |
+| GA53 | A positive r-node Gaussian reduction obeys sup field error <= U Delta_r T^(4r+2)/(4r+2)!, with exact first unit-step coefficient −Delta_r | Full proof by Maxwell rank-one Jacobi shift, energy kernel bound and Hermite remainder; finite or compact positive spectra, common gamma >= 0, zero-state or matched incremental responses |
+| GA54 | Bounded field noise makes weak or close resonances uniformly uncountable without strength and spacing priors | Explicit sufficient ambiguity U Delta_r T^(4r+2)/(4r+2)! <= 2 eta; equal split Delta_1=beta delta^2; delta is half stiffness splitting; current-constrained exponent 4r+3 distinguished |
+| GA55 | Explicit Hermite-cardinal inverse and finite local moment neighborhood quantify strength and spacing sensitivity | Exact inverse differential and conservative finite continuation constants; fixed known count and dimensionless moments; no unjustified conversion from raw field noise |
+| GA56 | A polynomial residual certifies spectral-strength concentration and distance to an r-center aggregate despite unstable exact count | Exact tail <= eta/d^(2r), separated-center improvement and transport bounds; validated moment intervals handled by coefficient error sums; aggregate weights not independently inferred |
+| GA57 | Positive real-Laplace response has Gaussian lower and endpoint-Radau upper envelopes, with deterministic noisy polynomial certificates | Established quadrature mechanism; sharpness for each stated moment budget, support-floor and singular-rank qualifications explicit; not pointwise time or real-frequency complex ordering |
+| GA58 | Fixed total strength, mean and positive stiffness variance permit unbounded static susceptibility when no positive stiffness floor is known | Explicit strictly positive two-node family with the same jumps through seven; soft mode tends to zero; variance-zero exception retained |
+| GA59 | Positive common-damping Lorentz continua can have identical zero-state field derivatives to every order but different full causal responses | Classical lognormal moment-indeterminacy family, passive Hilbert-space realization, operator-domain proof and zero Taylor radius at gamma=0; requires unbounded support and does not imply equal finite-window traces |
+| GA60 | The lognormal family has an explicit nonzero positive-Laplace transform difference beyond every inverse-power asymptotic order | Contour/residue formula independently checked; three real quadratures agree to 1.95e−62 at 60-digit precision; a calibrated finite-Laplace datum identifies the family parameter; no originality claim for the classical mechanism |
 
 ## Verification
 
@@ -191,6 +201,49 @@ separate from a usable noise margin. The general weak-identification method,
 positive moment theory and state realization have established precedents;
 the specialized inverses and minimality statements retain unverified priority.
 
+### Checkpoint 11 verification
+
+The main narrative is [chapter 11](../text/11-how-many-resonances.md).
+Four companion notes give [exact reconstruction and the continuum obstruction](resonance-moment-reconstruction.md),
+[finite-time reduction and noise](resonance-resolution-and-noise.md),
+[spectral geometry and localization](resonance-geometry-and-prior-art.md), and
+[response envelopes](resonance-response-envelopes.md).
+All four scripts passed in a fresh root reproduction. Commands, runtime
+versions, full outputs and the internal audit record are in
+[verification-checkpoint11-20261213.txt](verification-checkpoint11-20261213.txt).
+
+| Verification | Evidence |
+|---|---|
+| Moment extraction | Formal inverse-series recursion agrees with independent exact Maxwell state generators; new moment m_k enters at derivative 2k+2 |
+| Exact reconstruction | Nodes 1,4,9 and strengths 1,2,3 recovered exactly; det M_3=86400 and Delta_3=0 |
+| Sharp count distinction | Equal weights at 1,9 and weights 32/81,17/81,32/81 at 1/2,5,19/2 share m_0 through m_3; Delta_2=0 versus 68; jumps through nine coincide, H_10=−499 versus −567 |
+| Model reduction | Exact symbolic leading mismatch at orders 6,10,14 for r=1,2,3; nine high-precision trajectories; at T=0.1 the error/bound ratios are about 0.955294, 0.953638, 0.952851 |
+| Local inverse conditioning | Exact confluent Jacobian and Hermite inverse; finite-neighborhood continuation proof; arbitrary moment noise is kept distinct from raw trace error |
+| Spectral localization | Seven exact check groups; attained two-center example has 2% tail, certified as at most 2.0064% when the measured residual is 0.02 and normalized moment errors are at most 1e−6 |
+| Response envelopes | Six exact rational/symbolic groups; nested Gaussian/Radau bounds, square-certificate errors, and the fixed-mean/variance static divergence |
+| All-order local ambiguity | Exact Gaussian moment cancellation and passive energy identity; operator-domain proof supplies all derivatives; no finite-support or analyticity assumption imported |
+| Explicit continuum response | At sigma=2 and beta=a_*=x=1, F_(1/2)=0.48452388603710 and F_(−1/2)=0.51547611396290; three contour-formula quadratures agree within 1.95e−62 |
+
+The exact moment counts, lower-bound families, operator-domain argument and
+passive continuum realization passed a separate model proof audit. The
+general finite-time theorem and root-derived response envelopes were
+cross-audited; the geometry/noise bounds received a reciprocal review.
+The closed lognormal transform was checked independently for contour
+orientation, sign, residue and dimensional normalization. A final main-text
+audit prompted explicit zero-mean lognormal, regular-current and regular-work
+assumptions, plus the measured-residual qualifier in the noise example.
+These are internal model audits, not external peer review or physical measurements.
+
+The scope distinctions are essential. Jump differences cancel arbitrary
+finite initial memory, while complete response bounds require zero-state or
+matched incremental trajectories. The reduction theorem is proved for finite
+or compact positive spectra, and is not silently extended to the unbounded
+lognormal example. Exact zero certificates are not stable upper mode counts.
+The Laplace envelopes concern positive real Laplace variables. The static
+counterexample shows why a stiffness floor cannot be inferred from passivity.
+The all-derivatives counterexample concerns a local Taylor jet, not identical
+time traces on an interval.
+
 ### Interpretation corrected and limitations preserved
 
 Chapter 5's two-probe algebra is correct, but its complete transport responses require additional geometric data. The text now states this before the conditioning formulas. It does not claim that two light beams reconstruct a metric from ordinary Maxwell boundary propagation.
@@ -262,9 +315,24 @@ advance is a closed control-and-identification problem with exact lower
 bounds and a new model-order question, presented with reproducible algebra
 and unverified publication priority.
 
+Verified primary precedents for checkpoint 11:
+
+- T.-J. Stieltjes, [Recherches sur les fractions continues](https://www.numdam.org/item/AFST_1894_1_8_4_J1_0.pdf) (1894), sections 8, 24 and 55. Positive-pole moments and Hankel positivity; section 55 directly supplies a positive-density moment-indeterminacy precedent.
+- R. E. Curto and L. A. Fialkow, [Recursiveness, Positivity, and Truncated Moment Problems](https://hjm.math.uzh.ch/v017n4/0603CURTO.pdf), Houston Journal of Mathematics 17(4), 603–635 (1991). Singular positive moment matrices and finite-support existence/uniqueness.
+- G. H. Golub and J. H. Welsch, [Calculation of Gauss Quadrature Rules](https://web.stanford.edu/class/cme335/spr11/S0025-5718-69-99647-1.pdf), Mathematics of Computation 23(106), 221–230 (1969). Jacobi eigenvalues and weights, polynomial exactness and quadrature remainder.
+- G. H. Golub and G. Meurant, [Matrices, moments and quadrature](https://www.gerard-meurant.fr/mmq_1993.pdf) (1994), Theorems 3.1–3.2 and 3.4. Direct Gaussian/Radau response-bound and matrix spectral-measure precedents.
+- D. Batenkov and Y. Yomdin, [On the Accuracy of Solving Confluent Prony Systems](https://dimabatenkov.info/pdf/batenkov2011accuracy.pdf), SIAM Journal on Applied Mathematics 73(1), 134–154 (2013). Inverse Prony and confluent Vandermonde conditioning. The companion note also compares Liu–Ammari's positive clustered-source results without importing their distinct Fourier measurement rates.
+
+No S5/S6 originality claim follows. The useful advance for this text is a
+complete bridge from a Maxwell-controlled field event to exact spectral
+counting, geometric closure, bounded-error effective dynamics, incomplete
+data prediction and a passive all-orders local obstruction. Classical
+mechanisms are credited; priority for the explicit physical specializations
+and constants remains unverified.
+
 ## Next experiments
 
-1. Extend the sixth-jump variance certificate to a positive finite resonance mixture: obtain the exact moment-to-jump recursion, minimal data for distinct resonance count/frequencies/strengths, and a stability bound that displays close-resonance and small-strength failures. Compare directly with Stieltjes moment theory, Prony reconstruction and minimal realization before assessing novelty. Preserve the common-damping and positivity assumptions until explicitly relaxed.
+1. Replace high derivative estimation with a concrete finite-bandwidth, bounded-current measurement protocol for the positive response certificates. Determine which weighted time integrals provide certified finite-moment or direct Laplace intervals, including truncation, sensor noise and unknown initial memory. Use the present all-derivatives counterexample to select an observable that adds information, and preserve common damping until a separate unequal-damping or matrix-valued extension is proved.
 2. Test whether the spatial-kernel/hyperbolicity connection extends to a specified anisotropic positive-energy reference. Do not extrapolate the vacuum sum-of-squares proof to all skewons or all time foliations. Relate any surviving ambiguity to a stable causal dispersive completion.
 3. Quantify the nine-voltage inhomogeneous neighborhood or a finite-electrode implementation. Include interior sensor access, charge calibration and boundary-pattern errors. The exact homogeneous sphere result does not supply these apparatus constants.
 4. Develop the axion-gradient consistency test: quantify source, coefficient-derivative and mixed-field errors in dp and loop integrals. Compare local reconstruction with interface measurements relative to a calibrated reference.
