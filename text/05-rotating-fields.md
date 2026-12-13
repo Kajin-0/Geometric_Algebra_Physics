@@ -26,6 +26,8 @@ $$\Gamma^\mu D_\mu F'=R(\partial F)\widetilde R=J'.$$
 
 This is a change of local representation, not a transformation of the spacetime coordinates. Both the field and the geometric objects used to express the derivative must be transformed. A local frame need not be a coordinate basis. A physical change of field at fixed laboratory coordinates is different.
 
+More precisely, \(\Gamma^\mu\) is the Clifford-valued principal symbol accompanying the unchanged coordinate derivatives \(\partial_\mu\). An arbitrary position-dependent Lorentz transformation is not a coordinate Jacobian. If derivatives along a noncoordinate frame \(e_a\) are introduced, the curvature operator is \([D_{e_a},D_{e_b}]-D_{[e_a,e_b]}\); a raw directional commutator also contains frame noncommutativity.
+
 For example, start with a constant electric field of magnitude \(E_0\) and zero magnetic field. Physically rotate the electric field at angular velocity \(\omega\):
 
 $$\mathbf E(t)=E_0(\cos\omega t\,\hat{\mathbf x}+\sin\omega t\,\hat{\mathbf y}),\qquad\mathbf B=0.$$
@@ -52,6 +54,8 @@ In the complex three-vector representation of chapter 1 the bivector commutator 
 
 Two nonzero probes \(F_1,F_2\) whose complex vectors are not proportional suffice: if both commutators vanish then \(K=0\). This tests one curvature bivector at a time, not all Riemann components with one physical loop.
 
+This is conditional reconstruction from complete geometric transport responses. Knowing the fields and their source-free Maxwell evolution does not by itself provide \([D_\mu,D_\nu]F_j\): the covariant derivatives depend on the connection. Independent transport measurements, calibrated directions and loop areas, or additional geometric data are needed. Consequently the two-probe result does not remove the conformal ambiguity of vacuum Maxwell theory, developed in [chapter 6](06-what-light-can-reveal.md).
+
 **Quantitative extension.** Use the observer's positive Hermitian norm. Define the response operator \(L(\mathbf k)=(\mathbf k\times\mathbf z_1,\mathbf k\times\mathbf z_2)\); the actual commutator norm is twice this norm. Let \(a=\|\mathbf z_1\|^2\), \(b=\|\mathbf z_2\|^2\), \(d=\mathbf z_1^\dagger\mathbf z_2\), \(S=a+b\). The complex cross product identity gives
 
 $$L^\dagger L=S\,1-\mathbf z_1\mathbf z_1^\dagger-\mathbf z_2\mathbf z_2^\dagger.$$
@@ -69,14 +73,37 @@ All norms here refer to the same observer and complex representation, not a Lore
 
 For two null probes the previous crossing-angle calculation gives \(r=\cos^2(\varphi/2)\), independent of duality phase. The normalized minimum singular value becomes \(|\sin(\varphi/2)|\). Counterpropagating equal-strength null probes are optimal; copropagating ones are blind to the same generators. This is an algebraic curvature observability result for ideal bivector probes, not an experimental claim that arbitrary optical beams measure gravity directly. Real measurements would require specifying transport, observers, calibration and access to the response.
 
-## 5.5 Try it
+## 5.5 Can more radiation probes make sensitivity uniform?
+
+Two independent probes detect every algebraic curvature direction, but their sensitivities differ. For \(N\) null probes with positive strengths \(a_j=\|\mathbf z_j\|^2\) and propagation directions \(\mathbf n_j\), the null-field identity is
+
+$$\mathbf z_j\mathbf z_j^\dagger
+=\frac{a_j}{2}\left(1-\mathbf n_j\mathbf n_j^{\mathsf T}
++i[\mathbf n_j]_\times\right),$$
+
+where \([\mathbf n]_\times v=\mathbf n\times v\). Thus the combined response has equal singular values precisely when
+
+$$\sum_j a_j\mathbf n_j=0,\qquad
+\sum_j a_j\mathbf n_j\mathbf n_j^{\mathsf T}
+=\frac{\sum_j a_j}{3}\,1.$$
+
+These are a zero directional mean and an isotropic directional second moment, the conditions of a weighted spherical 2-design. Four equally strong radiation directions pointing toward the vertices of a regular tetrahedron satisfy them. For strength \(a\) per probe,
+
+$$L^\dagger L=\frac{8a}{3}\,1,\qquad \kappa(L)=1.$$
+
+Three or fewer positive-strength null probes cannot do this: the zero-mean condition makes their directions linearly dependent, so their second-moment matrix has rank at most two. It cannot be isotropic in three dimensions.
+
+Therefore the exact minimum is two for injectivity and four for isotropic ideal response. The [proof and audit note](../research/chapter5-audit-and-probe-design.md) derives the result and places it in the established spherical-design framework. The operational assumptions about transport responses are the same as above.
+
+## 5.6 Try it
 
 1. Derive the reverse of \((\partial_\mu R)\widetilde R\) using the rotor normalization.
 2. Verify that \(D_\mu\) obeys the product rule on arbitrary multivectors.
 3. Expand \([D_\mu,D_\nu]\) and show that the derivative-of-field terms cancel.
 4. Take two equal-strength pure electric probes along orthogonal axes. Find the three eigenvalues of \(L^\dagger L\).
 5. Explain why a zero response for one probe need not mean flat spacetime. Why does two-probe algebraic completeness not guarantee a practical curvature measurement?
+6. Verify the first and second directional moments for the four vectors \((1,1,1)/\sqrt3\), \((1,-1,-1)/\sqrt3\), \((-1,1,-1)/\sqrt3\), and \((-1,-1,1)/\sqrt3\).
 
 ## Further reading and status
 
-The rotor connection and curvature construction is established. See A. Lasenby, C. Doran and S. Gull, [Gravity, gauge theories and geometric algebra](https://arxiv.org/abs/gr-qc/0405033), Phil. Trans. R. Soc. A 356 (1998), 487–582, DOI 10.1098/rsta.1998.0178. The probe spectrum is an elementary derived extension; priority and independent proof audit remain open. The text does not claim a new theory of gravity.
+The rotor connection and curvature construction is established. See A. Lasenby, C. Doran and S. Gull, [Gravity, gauge theories and geometric algebra](https://arxiv.org/abs/gr-qc/0405033), Phil. Trans. R. Soc. A 356 (1998), 487–582, DOI 10.1098/rsta.1998.0178. The probe spectrum and tetrahedral design received a separate model derivation check and reproducible numerical checks; this is not outside peer review. Priority for this presentation remains unverified. The text does not claim a new theory of gravity.

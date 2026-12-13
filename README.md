@@ -6,6 +6,8 @@ What can we learn from Maxwell's equations by treating the electromagnetic field
 
 This developing text is intended for upper-level undergraduates and graduate students in physics and engineering. Familiarity with elementary electromagnetism and vector calculus is helpful; geometric algebra is developed as needed. The aim is not to replace mathematical rigor with notation, but to make the mathematical operations that reveal physical meaning more natural.
 
+The reading path begins accessibly and follows promising consequences into advanced research. Its entry level does not impose a ceiling on mathematical depth or physical significance.
+
 ## Reading path
 
 1. [One field, one equation](text/01-one-field.md) — the geometric product, spacetime bivectors, conservation and waves.
@@ -13,8 +15,9 @@ This developing text is intended for upper-level undergraduates and graduate stu
 3. [Changing a field](text/03-modulation.md) — duality, exact modulation, local rigidity, twist and confinement.
 4. [Combining fields](text/04-superposition.md) — crossing radiation, interference, mutual invariants and nonlinear composition.
 5. [Rotating a field](text/05-rotating-fields.md) — covariant differentiation, curvature, and electromagnetic probe observability.
+6. [What can light reveal about spacetime?](text/06-what-light-can-reveal.md) — conformal ambiguity, gravitational energy constraints, and constitutive rigidity.
 
-The first five chapters are working drafts. Read them in order or follow a physical question of interest.
+The first six chapters are working drafts. Read them in order or follow a physical question of interest. Advanced companion notes develop [conformal energy rigidity](research/conformal-energy-rigidity.md), [constitutive classification and a finite stability bound](research/constitutive-rigidity.md), and [ideal radiation-probe design](research/chapter5-audit-and-probe-design.md).
 
 ## Method
 

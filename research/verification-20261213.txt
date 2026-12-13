@@ -1,0 +1,43 @@
+Checkpoint 6 verification — 2026-12-13
+Base remote commit: 2274b002253b2eed78f1deace56599bb3b871dca
+Runtime dependencies: NumPy 2.3.5; SymPy 1.14.0; SciPy 1.17.0 (SciPy not required by these scripts).
+All commands exited with code 0. These are reproducible computational consistency checks, not external peer review.
+
+$ python research/check_conformal_geometry.py
+General Lorentz metrics tested: 256
+Max relative conformal Hodge error: 1.254217e-15
+Max relative Hodge-square error: 5.800056e-16
+Direct Christoffel/Ricci contraction: exactly 2 f''/f
+Physical affine null geodesic equation: all four components exactly zero
+Exact test-profile averaged null curvature: -262144*delta**2/45045
+Ratio to sharp contrast bound (L=2): 65536/45045
+Exact integration-by-parts and contrast checks passed
+
+$ python research/check_constitutive_rigidity.py
+Polarized null probes: 12
+Constitutive constraint matrix: 48 x 36
+Exact rank: 34; kernel dimension: 2
+Exact kernel: span{Id, Hodge star}
+Exact squared singular values and multiplicities:
+  0: 2
+  4 - 2*sqrt(2): 12
+  2: 4
+  6: 4
+  2*sqrt(2) + 4: 12
+  8: 2
+Characteristic polynomial: exact match
+Sharp lower bound: 4 - 2*sqrt(2)
+Sharp upper bound: 8
+Constant-background gradient matrix rank: 8 / 8
+All exact checks passed.
+
+$ python research/check_probe_design.py
+500 random pairs: max normalized Gram/spectrum error = 1.0680128016601864e-15
+Unit-strength tetrahedral Gram error = 8.8817841970012523e-16
+Null-projector identity error = 2.2204460492503131e-16
+Tetrahedral squared singular values = [2.66666667 2.66666667 2.66666667]
+
+$ python research/checks.py
+Modulation spectrum: 10,000 cases; max normalized eigenvalue error 3.775e-15
+Crossing-angle law: 10,000 pairs; max normalized error 9.291e-16
+Two-probe curvature spectrum: 10,000 pairs; max normalized error 1.646e-15
