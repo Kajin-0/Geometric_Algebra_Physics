@@ -169,4 +169,32 @@ For a nonzero null field, the infimum is zero but no timelike observer
 attains it. At \(F=0\), every observer sees zero energy and flux.
 These are local statements, not a global rest-frame or radiation test.
 
+## Multipliers and duality
+
+Chapter 3 uses a dimensionless scalar–pseudoscalar multiplier
+
+$h=a+Ib,\qquad \bar h=a-Ib,\qquad a,b\ \text{real}.$
+
+The bar denotes conjugation in this two-dimensional plane.
+It differs from spacetime reversion: \(\widetilde h=h\).
+For a spacetime vector \(v\), \(vh=\bar h v\), whereas \(hF=Fh\).
+The full \(C^1\) product rule is
+
+$
+\partial(hF)=[\partial a+(\partial b)I]F+\bar h\,\partial F.
+$
+
+The corresponding observer fields are
+
+$
+\mathbf E'=a\mathbf E-bc\mathbf B,\qquad
+c\mathbf B'=b\mathbf E+ac\mathbf B.
+$
+
+Constant duality has \(a=\cos\theta,\ b=\sin\theta\) and preserves vacuum
+Maxwell. Pointwise, \(T_{hF}=(a^2+b^2)T_F\); this algebraic identity alone
+does not establish the field equation for a varying multiplier.
+The local polar form \(h=e^{\alpha+I\theta}\) requires \(h\ne0\) and a
+local phase branch. The Cartesian form \(a+Ib\) includes zeros.
+
 Return to [chapter 1](01-one-field.md) or the [reading map](00-reading-map.md).

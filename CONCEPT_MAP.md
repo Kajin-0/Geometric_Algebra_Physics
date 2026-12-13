@@ -48,9 +48,9 @@ proof status and checks.
 | Result IDs | Main concept | Destination and editorial treatment |
 |---|---|---|
 | GA01 | Grade separation, invariants, stress-energy and rest frames | Core chapters 1–2 developed with the component bridge, physical examples and twelve worked solutions; final cross-chapter audit pending |
-| GA02 | Local modulation and compatibility | Core chapter 3 for null/non-null modulation; extension for candidate-field compatibility |
+| GA02 | Local modulation and compatibility | Core chapter 3 developed with the full product rule, inverse/kernel contrast, source checks and six worked solutions; candidate-field compatibility remains optional |
 | GA03 | Nearly null modulation sensitivity | Chapter 3 extension; physical interpretation before singular-spectrum proof |
-| GA04 | Null twist and coupled amplitude/phase | Chapter 3 extension; Frobenius and global prerequisites explicit |
+| GA04 | Null twist and coupled amplitude/phase | Core chapter 3 includes a constant-null transverse cancellation example; varying-direction twist and general compatibility remain optional, with Frobenius and global prerequisites explicit |
 | GA05 | Duration and aperture residuals | Chapter 3 extension; distinguish residual from power, diffraction and bandwidth |
 | GA06 | Two-field invariants and interference | Core chapter 4; crossing and counterpropagating examples |
 | GA07 | Three-field invariant triangle | Chapter 4 extension; finish outstanding proof audit before promotion |
@@ -86,6 +86,9 @@ the archive, and no advanced branch is required to finish the five chapters.
 | \(\partial\), spatial \(\nabla\), spacetime exterior \(d\), field-space exterior derivative | Which space is differentiated and what is held fixed |
 | \(F^2\) versus \(F\wedge F\) | Clifford invertibility/nullity versus simplicity in four dimensions |
 | Complex bilinear versus Hermitian products | Invariant geometry versus positive observer energy norm |
+| Duality conjugation versus spacetime reversion | For \(h=a+Ib\), \(\bar h=a-Ib\) while \(\widetilde h=h\); factor order in the derivative matters |
+| Common multiplier versus independent constituent changes | Rigidity of \(hF\) does not prohibit reshaping separate solutions before superposition |
+| Pointwise algebraic preservation versus Maxwell preservation | A null square or unchanged stress-energy map does not determine the derivative residual |
 | Energy velocity versus rest-frame boost | \(\lvert\mathbf S\rvert/u\) and \(\mathbf S/(u+\chi)\) answer different questions |
 | Instantaneous zero versus full phasor zero | A temporal zero crossing need not eliminate the time derivative |
 | Spacetime versus internal-state or feature-space wedge | The operation generalizes, but its physical space and metric have changed |

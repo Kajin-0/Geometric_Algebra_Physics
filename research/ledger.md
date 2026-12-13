@@ -171,12 +171,92 @@ exercise solutions complete. The six capstone answer checks remain
 complete. Chapter 3's product-rule and modulation narrative is next;
 the full core audit, assembly and versioned first edition remain pending.
 
+## Editorial development E4 — chapter 3
+
+[Changing a field](../text/03-modulation.md) is now a developed teaching
+draft, centered on the operation \(F\mapsto hF\), with \(h=a+Ib\).
+It begins with a real product rule, introduces constant duality through
+its electric/magnetic components, and derives the exact full rule
+
+$$
+\partial(hF)=[\partial a+(\partial b)I]F+(a-Ib)\partial F.
+$$
+
+The distinction between scalar–pseudoscalar conjugation and spacetime
+reversion is explicit. The stress-energy identity
+\(T_{hF}=(a^2+b^2)T_F\) shows why even pointwise preservation of the whole
+stress map does not establish Maxwell preservation. Constant duality
+also generally turns an electric source into a vector-plus-trivector
+residual; that is not an ordinary electric current alone.
+
+On a connected non-null vacuum region, right cancellation by \(F^{-1}\)
+and grade separation force \(a,b\) to be constant. The proof does not
+divide by the multiplier and therefore includes zeros. The chapter
+states the \(C^1\), dense-non-null-set, open-zero-region, local polar-branch
+and distributional-jump qualifications.
+
+The central example factors
+\(F_0=E_0\gamma_1(\gamma_0+\gamma_3)\). Its left null kernel permits
+arbitrary \(a(z-ct)+Ib(z-ct)\), with all four component Maxwell equations,
+energy, flux and the polarization-angle sign worked out. A pure-electric
+profile and a laboratory-time gate provide the two contrasts. The latter
+retains null algebraic geometry where nonzero but fails Faraday's law
+where the gate changes.
+
+The complete constant-null multiplier equations are
+\(h_x+ih_y=0\) and \(h_t/c+h_z=0\). The simple transverse multiplier
+\((x+Iy)/L\) makes cancellation between amplitude and duality residuals
+concrete. The text states its Cauchy–Riemann restriction, axis zeros and
+unbounded energy, and does not identify it as a finite-energy beam.
+A short two-wave bridge derives \(F^2=4A_+A_-\) and distinguishes one
+common multiplier from independent changes of constituent solutions.
+
+The [six complete solutions](../text/solutions/03-modulation-solutions.md)
+cover prediction, derivation, translation, counterexample, assumptions
+and transfer. The [convention sheet](../text/conventions.md) now records
+the general multiplier, its field components and the full product rule.
+The candidate-field compatibility criterion remains optional, with its
+factorization and regional exactness assumption explained. Existing
+§§3.2–3.4 and their exercises are retained byte-for-byte; their quantitative
+and general twist results are not revalidated or promoted by this pass.
+
+The [focused verification script](check_chapter3_core.py) reuses the
+chapter-1 16-blade implementation. Root reproduction passed **77 exact
+identities in 10 groups**, comparing all 16 Clifford coefficients for
+each equality, without numerical sampling.
+The [verification record](verification-chapter3-20261213.txt) records
+the command, output and scope. An initial author run encountered a SymPy
+real-derivative inference limitation; exact real jet substitution corrected
+the harness before the successful reproduction. No physical sign error
+was exposed.
+
+Separate read-only mathematical and teaching reviews of the actual
+chapter and all six solutions passed after two small completeness edits:
+the gate-zero wording distinguishes the zero field from a nonzero null
+field, and the traveling-wave solution identifies the undefined flux
+ratio as well as polarization at a profile zero. These are internal
+checks, not external peer review or experimental evidence.
+
+Primary references were checked directly:
+
+- Dressel, Bliokh and Nori, [Spacetime algebra as a powerful tool for electromagnetism](https://justindressel.com/papers/PhysRep.589.1.pdf), *Physics Reports* 589, 1–71 (2015), §§5.2 and 7.4: duality signs and the source restriction.
+- I. Bialynicki-Birula, [Electromagnetic vortex lines riding atop null solutions of the Maxwell equations](https://arxiv.org/abs/physics/0309112) (2003 preprint), equations (4)–(13): direct prior art for complex multiplier rigidity, null-background freedom and the transverse complex condition.
+
+These established results are developed for conceptual understanding,
+with no new physical prediction, priority claim or GA61 entry.
+
+Progress: **three of five** core chapters developed and **eighteen of
+thirty** core exercise solutions complete. The six capstone answer
+checks remain complete. Chapter 4's superposition and interference
+narrative is next; the full core audit, assembly and versioned first
+edition remain pending.
+
 ## Recorded research results
 
 | ID | Result | Status / next check |
 |---|---|---|
 | GA01 | Grade separation of repeated Maxwell derivative; invariants and nullity; stress-energy square and rest-frame boost | Established; check notation consistently in later chapters |
-| GA02 | Complex modulation rigidity; local compatibility criterion | Established ingredients / derived presentation; compare Rainich and Bateman literature |
+| GA02 | Complex modulation rigidity; local compatibility criterion | Core derivation and six solutions checked in E4; multiplier prior art verified directly; optional compatibility retains its regional exactness assumptions |
 | GA03 | Exact modulation singular spectrum and sharp residual bound | Derived; reproducible numerical check below; priority unresolved |
 | GA04 | Null twist obstruction and coupled amplitude–phase residual | Established qualitative ingredients; residual derived; review Frobenius scope and sign conventions |
 | GA05 | Sharp temporal and plane-fronted aperture residual bounds | Derived from standard Poincaré inequalities; no claim of universal diffraction or power limit |

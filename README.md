@@ -25,14 +25,17 @@ The detailed scope, remaining passes and definition of done are in
 [BOOK_PLAN.md](BOOK_PLAN.md). The current sources are drafts; the fully
 expanded manuscript and complete core answer key are still to be finished.
 
-Chapters 1–2 are now developed teaching drafts, with the full Maxwell
-translation, traveling-wave geometry, field invariants and the local
-energy/rest-observer construction. Each has six complete solutions:
-[chapter 1](text/solutions/01-one-field-solutions.md) and
-[chapter 2](text/solutions/02-field-geometry-solutions.md).
+Chapters 1–3 are now developed teaching drafts. They build the Maxwell
+translation, field invariants and energy geometry, then use the product
+rule to explain which amplitude and duality changes preserve a solution.
+The third chapter contrasts non-null rigidity with null traveling
+profiles and a coupled transverse example. Each has six complete solutions:
+[chapter 1](text/solutions/01-one-field-solutions.md),
+[chapter 2](text/solutions/02-field-geometry-solutions.md), and
+[chapter 3](text/solutions/03-modulation-solutions.md).
 The [shared convention sheet](text/conventions.md) fixes the algebra and
-SI factors. Chapter 3 is next in the core-development pass; the core
-answer key now contains 12 of the planned 30 solutions.
+SI factors. Chapter 4 is next in the core-development pass; the core
+answer key now contains 18 of the planned 30 solutions.
 
 ## Start here
 

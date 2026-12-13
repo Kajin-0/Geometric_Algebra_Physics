@@ -59,7 +59,7 @@ sections interrupt that sequence.
 |---|---|---|
 | 1 | Oriented-area multiplication; explicit basis examples; relative spatial vectors as spacetime bivectors; the full grade-to-components Maxwell expansion; source normalization | Representation-dependent spectral calculations |
 | 2 | Pure electric field and one plane wave as contrasting examples; energy identity; stress-energy map and the nonunique rest observer | Operator/spectral refinements beyond the worked rest-frame construction |
-| 3 | Constant duality versus a local change; product rule with every factor; null kernel example; changing one wave versus multiplying a composite field | §3.1 candidate-field compatibility; §3.2 full singular spectrum; §§3.3–3.4 twist, coupled modulation and aperture bounds |
+| 3 | Constant duality versus a local change; product rule with every factor; null kernel example; changing one wave versus multiplying a composite field | Candidate-field compatibility; §3.2 full singular spectrum; §§3.3–3.4 twist, general coupled modulation and aperture bounds |
 | 4 | Two-field worked examples; bilinear versus Hermitian products; local versus global flux; elementary sandwich identity | §4.3 triangle theorem; Fourier obstruction in §4.5; §4.6 universal pointwise classification |
 | 5 | A plane-rotation rotor and half-angle before a local rotor; an actively rotated field's source; connection and curvature product-rule derivations | §§5.4–5.5 calibrated probes, singular spectra and tetrahedral designs; noncoordinate-frame technical details |
 
@@ -163,29 +163,33 @@ it belongs to a possible later project.
 ## Current status
 
 The structural consolidation and worked capstone are implemented.
-Chapters 1–2 are developed teaching drafts. Chapter 1 builds the geometric
+Chapters 1–3 are developed teaching drafts. Chapter 1 builds the geometric
 product, observer split, full Maxwell expansion, continuity and waves.
-Chapter 2 derives the field invariants, simplicity and inverse criteria,
-energy identity, stress-energy square and local rest-observer construction.
-Its crossed-field example distinguishes the flux-to-density ratio from
-the boost removing the flux; pure electric and null fields provide the
-contrasts. Each chapter has six complete solutions.
-The shared [convention sheet](text/conventions.md) is in place;
-the remaining chapters still need their cross-chapter consistency audit.
+Chapter 2 derives field invariants, the inverse and stress-energy map,
+and the local rest-observer construction.
+Chapter 3 derives the complete multiplier product rule, non-null rigidity,
+arbitrary null traveling profiles and the coupled transverse exception
+to a real-multiplier restriction. A laboratory-time gate exposes the
+difference between algebraic nullity and a Maxwell solution; independent
+counterpropagating profiles prepare the transition to superposition.
+Each chapter has six complete solutions.
+The shared [convention sheet](text/conventions.md) includes the multiplier
+and duality conventions; the final cross-chapter consistency audit remains.
 
 | Unit | Development status | Complete exercise solutions |
 |---|---|---|
 | Entrance and convention sheet | Implemented; final reading audit pending | Not applicable |
 | Chapter 1 | Developed draft; focused mathematical and teaching checks complete | [6 of 6](text/solutions/01-one-field-solutions.md) |
 | Chapter 2 | Developed draft; focused mathematical and teaching checks complete | [6 of 6](text/solutions/02-field-geometry-solutions.md) |
-| Chapter 3 | Source draft; next to develop | 0 of 6 in the planned answer key |
-| Chapter 4 | Source draft; development pending | 0 of 6 in the planned answer key |
+| Chapter 3 | Developed draft; focused mathematical and teaching checks complete | [6 of 6](text/solutions/03-modulation-solutions.md) |
+| Chapter 4 | Source draft; next to develop | 0 of 6 in the planned answer key |
 | Chapter 5 | Source draft; development pending | 0 of 6 in the planned answer key |
 | Closing field laboratory | Worked capstone; internal mathematical review complete | 6 of 6 closing answer checks |
 
-The active pass remains **core development**. The next unit is chapter 3:
-explain constant duality and local modulation, apply the product rule with
-factor order explicit, and compare non-null inversion with a null
-traveling-profile kernel. The core answer key stands at **12 of 30**.
-The full five-chapter audit,
-assembled manuscript and versioned first edition remain unfinished.
+The active pass remains **core development**. The next unit is chapter 4:
+work through superposition and interference, distinguish complex bilinear
+from Hermitian products, and connect the elementary sandwich identity to
+the difference between an algebraic transformation and a Maxwell solution.
+The core answer key stands at **18 of 30**.
+The full five-chapter audit, assembled manuscript and versioned first
+edition remain unfinished.
