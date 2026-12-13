@@ -28,3 +28,17 @@ pred = np.sqrt(u[0]*u[1])*(1-np.sum(n[0]*n[1], axis=-1))
 err2 = np.max(abs(chi-pred)/u.sum(axis=0))
 print(f"Crossing-angle law: {N:,} pairs; max normalized error {err2:.3e}")
 assert err1 < 1e-12 and err2 < 1e-12
+
+# Two-probe curvature response: complex cross products, without the factor 2.
+rng = np.random.default_rng(125)
+z = rng.normal(size=(N, 2, 3)) + 1j*rng.normal(size=(N, 2, 3))
+L = np.stack([np.cross(np.eye(3)[j], z).reshape(N, 6) for j in range(3)], axis=-1)
+v = np.linalg.eigvalsh(L.conj().transpose(0, 2, 1) @ L)
+a, b = np.sum(abs(z)**2, axis=-1).T
+d = np.sum(z[:, 0].conj()*z[:, 1], axis=-1)
+s = a+b
+g = np.sqrt((a-b)**2 + 4*abs(d)**2)
+target = np.stack([(s-g)/2, (s+g)/2, s], axis=-1)
+err3 = np.max(abs(v-target)/s[:, None])
+print(f"Two-probe curvature spectrum: {N:,} pairs; max normalized error {err3:.3e}")
+assert err3 < 1e-12
