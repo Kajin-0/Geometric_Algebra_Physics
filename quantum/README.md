@@ -20,9 +20,9 @@ Required course: seven chapters with one central example, two contrasts, six wor
 
 ## Status
 
-Q7: [chapter 6 — Combining systems: local states and joint geometry](06-combining-systems.md) is developed with [six worked solutions](solutions/06-combining-systems-solutions.md). Two commuting local algebras and a shared complex structure make the composition rule explicit. An exactly solvable interaction carries a pure pair from a product state through maximal entanglement and back to a product. The reduced equation separates local rotation from correlation-dependent change of purity. The first contrast distinguishes entanglement, separable correlation, and independent mixing with identical marginals; the second separates conditional remote preparation from unchanged unconditioned local statistics. The chapter also connects pure-state entanglement to chapter 4's local uncertainty gap. See the [internal audit](audits/06-combining-systems-audit.md).
+Q8: [chapter 7 — Local phase, electromagnetic curvature, and global consistency](07-local-phase-and-em.md) is developed with [six worked solutions](solutions/07-local-phase-and-em-solutions.md). The product rule leads to a phase-compatible derivative in both column-spinor and even-GA notation. Its commutators recover electric and magnetic curvature, while the Jacobi identity supplies the homogeneous Maxwell identities. The ring anchor gives a flux-dependent spectrum and current and shows how removing the potential transfers its effect into a twisted operator domain. The two contrasts distinguish gauge changes from physical phase imprints, and electromagnetic connections from the Berry connection of a varying internal state. An exact derivative decomposition recovers the quantum metric as a positive kinetic-energy term. See the [internal audit](audits/07-local-phase-and-em-audit.md).
 
-Six of seven chapters and 36 of 42 exercise solutions are developed. The course endpoint remains the seven-chapter text, 42 solutions, integrated closing problem, final audit, and versioned assembly. Next: chapter 7, local phase and electromagnetic coupling. Final integration and assembly are pending.
+All seven chapters and 42 of 42 exercise solutions are developed. Chapter drafting is complete. The course endpoint still requires the integrated closing problem, final consistency audit, and versioned assembly. Next is that closing integration, using a charged spinor on a flux-threaded ring to connect phase transport, spin–orbital correlations, uncertainty, and kinetic geometry. No additional core chapter is planned.
 
 ## Current reading path
 
@@ -34,13 +34,14 @@ Six of seven chapters and 36 of 42 exercise solutions are developed. The course 
 | 4 | [Uncertainty, covariance, and geometric area](04-uncertainty.md) | [Six solutions](solutions/04-uncertainty-solutions.md) |
 | 5 | [Evolution, generators, and conserved geometry](05-evolution.md) | [Six solutions](solutions/05-evolution-solutions.md) |
 | 6 | [Combining systems: local states and joint geometry](06-combining-systems.md) | [Six solutions](solutions/06-combining-systems-solutions.md) |
+| 7 | [Local phase, electromagnetic curvature, and global consistency](07-local-phase-and-em.md) | [Six solutions](solutions/07-local-phase-and-em-solutions.md) |
 
 Shared [conventions](conventions.md) and [teaching ledger](ledger.md). The [Q1 research seed](q1-state-phase-geometry.md) is preserved as background, separate from the main reading path.
 
-Verification scripts: [Q1](check_q1.py), [Q2](check_q2.py), [Q3](check_q3.py), [Q4](check_q4.py), [Q5](check_q5.py), [Q6](check_q6.py), [Q7](check_q7.py). Run the current chapter's checks with the following command from the repository root; SymPy is required.
+Verification scripts: [Q1](check_q1.py), [Q2](check_q2.py), [Q3](check_q3.py), [Q4](check_q4.py), [Q5](check_q5.py), [Q6](check_q6.py), [Q7](check_q7.py), [Q8](check_q8.py). Run the current chapter's checks with the following command from the repository root; SymPy is required.
 
 ~~~sh
-python quantum/check_q7.py
+python quantum/check_q8.py
 ~~~
 
-Q7 checks the composite observable algebra, general joint-state expansions and reductions, arbitrary complex pure-state coefficients, the exact entangling anchor, correlation-dependent local dynamics, an explicitly separable state with changing local purity, witness formulas, and conditional/nonselective local measurements. The separable witness inequality has a written Cauchy–Schwarz and convexity proof. The checks do not derive composition or measurement postulates, classify all mixed-state entanglement, specify an experimental coupling, or establish teaching effectiveness.
+Q8 checks arbitrary smooth-potential gauge covariance and curvature, the native GA right phase, the flux-threaded ring including both transformed boundary conditions, physical phase imprinting of a normalizable Gaussian, and the projected electromagnetic/Berry connection with its metric remainder. The ring's Fourier-domain argument and global interpretation are written explicitly. Symbolic checks do not establish global gauge classification, self-adjoint domains, experimental persistent currents, autonomous projected dynamics, adiabatic error bounds, or teaching effectiveness.
