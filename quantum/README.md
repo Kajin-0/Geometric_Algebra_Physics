@@ -20,9 +20,9 @@ Required course: seven chapters with one central example, two contrasts, six wor
 
 ## Status
 
-Q5: [chapter 4 — Uncertainty, covariance, and geometric area](04-uncertainty.md) is developed with [six worked solutions](solutions/04-uncertainty-solutions.md). The symmetric and antisymmetric parts of an ordered fluctuation product give the full uncertainty relation. For a qubit, its exact gap factors into the squared area of the observable vectors and the state's mixedness. One spin example distinguishes a zero commutator expectation from compatible observables. Two contrasts separate saturation from minimum uncertainty and pure-qubit equality from larger state spaces. A final transfer recovers chapter 3's orbital magnetic energy floor. See the [internal audit](audits/04-uncertainty-audit.md).
+Q6: [chapter 5 — Evolution, generators, and conserved geometry](05-evolution.md) is developed with [six worked solutions](solutions/05-evolution-solutions.md). Differentiating a unitary identifies its Hermitian generator; the qubit generator becomes a rotation plane. The spin-precession anchor connects changing probabilities with conserved purity and uncertainty gap. The first contrast separates stationary mixed-state energy spread from pure-state geometric speed; the second shows why pulse order matters. The speed-limit derivation distinguishes a lower bound from a reachable target. See the [internal audit](audits/05-evolution-audit.md).
 
-Four of seven chapters and 24 of 42 exercise solutions are developed. The course endpoint remains the seven-chapter text, 42 solutions, integrated closing problem, final audit, and versioned assembly. Next: chapter 5, unitary evolution, conserved quantities, and the geometry of generators. Final integration and assembly are pending.
+Five of seven chapters and 30 of 42 exercise solutions are developed. The course endpoint remains the seven-chapter text, 42 solutions, integrated closing problem, final audit, and versioned assembly. Next: chapter 6, combining systems, joint observables, and entanglement. Final integration and assembly are pending.
 
 ## Current reading path
 
@@ -32,13 +32,14 @@ Four of seven chapters and 24 of 42 exercise solutions are developed. The course
 | 2 | [The meaning of quantum phase](02-meaning-of-phase.md) | [Six solutions](solutions/02-phase-solutions.md) |
 | 3 | [Squaring quantum operators](03-squaring-operators.md) | [Six solutions](solutions/03-squaring-solutions.md) |
 | 4 | [Uncertainty, covariance, and geometric area](04-uncertainty.md) | [Six solutions](solutions/04-uncertainty-solutions.md) |
+| 5 | [Evolution, generators, and conserved geometry](05-evolution.md) | [Six solutions](solutions/05-evolution-solutions.md) |
 
 Shared [conventions](conventions.md) and [teaching ledger](ledger.md). The [Q1 research seed](q1-state-phase-geometry.md) is preserved as background, separate from the main reading path.
 
-Verification scripts: [Q1](check_q1.py), [Q2](check_q2.py), [Q3](check_q3.py), [Q4](check_q4.py), [Q5](check_q5.py). Run the current chapter's checks with the following command from the repository root; SymPy is required.
+Verification scripts: [Q1](check_q1.py), [Q2](check_q2.py), [Q3](check_q3.py), [Q4](check_q4.py), [Q5](check_q5.py), [Q6](check_q6.py). Run the current chapter's checks with the following command from the repository root; SymPy is required.
 
 ~~~sh
-python quantum/check_q5.py
+python quantum/check_q6.py
 ~~~
 
-Q5 checks exact qubit identities, spectral ingredients and attaining states, and differential moments of explicit normalizable continuum states. It does not establish general self-adjoint domains, measurement-disturbance relations, experimental uncertainty, or teaching effectiveness.
+Q6 checks general qubit generator identities, exact finite rotations, uncertainty transport, pure-state tangent geometry, stationary mixed states, and ordered pulses. It does not prove the general path-length inequality, select a physical Hamiltonian, solve arbitrary time-ordered evolution, or establish infinite-dimensional domains, experimental values, or teaching effectiveness.
