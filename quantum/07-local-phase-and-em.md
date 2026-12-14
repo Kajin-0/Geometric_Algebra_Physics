@@ -500,7 +500,7 @@ These are exact identities for the specified family of wavefunctions and its kin
 
 The product rule required a comparison rule for local phases. A commutator exposed its curvature; the geometric square turned spatial curvature into a spin operator; a closed loop exposed global information that the local curvature could miss. On the ring, the same flux appeared in either the operator or its boundary domain. Projecting onto a varying internal ray produced both a phase connection and the metric cost of the discarded derivative.
 
-These connections join the earlier chapters without identifying their different mathematical spaces or adding a new dynamical postulate by notation. The seven-chapter course now has its full sequence. Its remaining work is an integrated closing problem, a consistency audit, and assembly into the bounded edition.
+These connections join the earlier chapters without identifying their different mathematical spaces or adding a new dynamical postulate by notation. The [closing capstone](capstone.md) combines them in one charged spinor on a flux-threaded ring, connecting local spin geometry, reduced-state uncertainty, current, kinetic energy and exact evolution.
 
 ## Six exercises
 

@@ -1,0 +1,106 @@
+{
+  "edition": "Geometric Algebra and Quantum Mechanics",
+  "version": "1.0.0",
+  "date": "2026-12-13",
+  "timezone": "America/New_York",
+  "source_base_commit": "2f8ddac111d27f75dc6d0115dac4cb75680071c8",
+  "status": "PASS for the stated mathematical, editorial and assembly scope",
+  "scope": "Internal review; not external peer review or measured teaching effectiveness",
+  "reading_units": 17,
+  "chapters": 7,
+  "worked_solutions": 42,
+  "capstone_answer_checks": 6,
+  "assembled_whitespace_words": 35987,
+  "heading_anchors": 153,
+  "internal_link_occurrences": 34,
+  "mathematical_fidelity": {
+    "all_payloads_identical_in_order": true,
+    "expressions": 2811,
+    "display": 555,
+    "inline": 2256,
+    "payload_sha256": "dc536ad38ec95fc209d40075e75d642f8dc3e11be17cdf019542a92855c4f954"
+  },
+  "source_and_assembly_hashes_match": true,
+  "manuscript_sha256": "7aa6cc519f3500dda40b775ea5bfd971c824b3e0378cb242ebb745467a63cc1e",
+  "pdf_build": {
+    "pdf": "Geometric_Algebra_and_Quantum_Mechanics_v1.0.0.pdf",
+    "pdf_sha256": "26863c98cb6bab75e57879002f97965c5c3f3155b11f76e93f0440636e9da3f3",
+    "bytes": 585432,
+    "manuscript_sha256": "7aa6cc519f3500dda40b775ea5bfd971c824b3e0378cb242ebb745467a63cc1e",
+    "parsed_mathematics_matches_source": true,
+    "parsed_math_expressions": 2811,
+    "engine": "tectonic",
+    "pass_control": "automatic convergence",
+    "reference_state_stable": true,
+    "pandoc": "pandoc 3.1.11.1",
+    "engine_version": "Tectonic 0.17.0",
+    "warnings": {
+      "overfull_boxes": [],
+      "missing_characters": [],
+      "undefined_references": [],
+      "pandoc": []
+    },
+    "figure_pdf_sha256": "deb6265ec94c1360a742610b4b536844342ef291fa3d750f036adbeea3a46d76"
+  },
+  "pdf_inspection": {
+    "pages": 123,
+    "link_annotations_checked_by_builder": 237,
+    "invalid_internal_targets": 0,
+    "text_outside_page_bounds": 0,
+    "builder_visually_inspected_pages": [
+      1,
+      6,
+      10,
+      35,
+      61,
+      76,
+      77,
+      80,
+      86,
+      89,
+      117,
+      123
+    ],
+    "author_visually_inspected_pages": [
+      6,
+      10,
+      70,
+      77,
+      86,
+      89
+    ],
+    "author_rendering": "Poppler pdftoppm, maximum dimension 1500 px",
+    "result": "Readable text, mathematical glyphs, tables, vector figure and solutions; no observed clipping or overlap"
+  },
+  "symbolic_verification": {
+    "scripts": 9,
+    "grouped_checks": 307,
+    "counts": {
+      "quantum/check_q1.py": 42,
+      "quantum/check_q2.py": 30,
+      "quantum/check_q3.py": 36,
+      "quantum/check_q4.py": 26,
+      "quantum/check_q5.py": 23,
+      "quantum/check_q6.py": 30,
+      "quantum/check_q7.py": 41,
+      "quantum/check_q8.py": 36,
+      "quantum/check_capstone.py": 43
+    },
+    "all_pass": true,
+    "record": "quantum/audits/verification-v1.0.0.txt",
+    "scope": "Grouped exact checks may overlap; no numerical sampling or tolerance."
+  },
+  "retained_pdf_comparison": {
+    "source_sha256": "26863c98cb6bab75e57879002f97965c5c3f3155b11f76e93f0440636e9da3f3",
+    "retained_sha256": "7579fd913988d04bfdefee2acccdd5f67c8eb91bc262c08159751be08b8082a5",
+    "source_bytes": 585432,
+    "retained_bytes": 749169,
+    "pages_compared": 123,
+    "all_extracted_text_equal": true,
+    "all_link_targets_equal": true,
+    "all_72dpi_page_pixels_equal": true,
+    "outlines_equal": true,
+    "issues": [],
+    "note": "The retained delivery is a different PDF serialization. All page text, link targets, outline entries and rendered page pixels were compared."
+  }
+}

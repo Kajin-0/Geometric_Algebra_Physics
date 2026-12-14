@@ -1,0 +1,123 @@
+Quantum volume v1.0.0: full verification suite
+Source baseline: 2f8ddac111d27f75dc6d0115dac4cb75680071c8
+These are observed script results; coverage and limits are stated by each script.
+
+## quantum/check_q1.py
+SHA256: 20034e39010e9aae532d0f10b0d60a35f33cba01eabebbaaa572255d6a220594
+Return code: 0
+Wall seconds: 1.476
+PASS: 42 exact symbolic identities using Pauli matrix representation; no numerical sampling.
+
+
+## quantum/check_q2.py
+SHA256: 67f2113c4fed31f8059a6e2df85da9e31ad6de93a5d23474fe6ca69ef0530e9f
+Return code: 0
+Wall seconds: 0.471
+PASS: 30 exact symbolic identities
+
+
+## quantum/check_q3.py
+SHA256: e2a07db8ddb8260b67003174fcf5f57615962e5da88438d0886a3ad1cd3322c9
+Return code: 0
+Wall seconds: 1.827
+PASS: 36 exact symbolic identities in Pauli representation
+
+
+## quantum/check_q4.py
+SHA256: caace1c28b4f2f54cd3d3fafae28e7d9b298b5f59f813d5ed29fe499b467cd3e
+Return code: 0
+Wall seconds: 1.266
+PASS: 26 exact identities/linear-system checks; SymPy 1.14.0
+  general differential identities: 5
+  gauge covariance: 4
+  free relativistic factorization: 2
+  uniform-field spectra: 6
+  transverse zero modes: 2
+  charge and spin interpretation: 1
+  spacetime electromagnetic square: 4
+  squaring loses a constraint: 2
+Runtime: 0.864 s
+Scope: arbitrary smooth test functions for the operator identities; both signs of qB for the uniform-field checks.
+Not checked: self-adjoint domains, nonrelativistic approximation error, experimental g factors, or teaching efficacy.
+
+
+## quantum/check_q5.py
+SHA256: d20080242349f4e949d8538920d97b86fd498e9b1fa3b5f62a71d86eb139993d
+Return code: 0
+Wall seconds: 1.657
+PASS: 23 exact identities/moment checks; SymPy 1.14.0
+  general qubit identities: 6
+  spin units: 1
+  anchor and limits: 4
+  tight sum bound: 6
+  pure oscillator contrast: 3
+  magnetic Gaussian: 3
+Runtime: 1.364 s
+Scope: general real qubit coefficients, exact spectral ingredients and attaining states, and differential moments of explicit normalizable continuum states.
+Not checked: general self-adjoint domains, measurement-disturbance relations, experimental uncertainty, or teaching efficacy.
+
+
+## quantum/check_q6.py
+SHA256: ea23385be047ca1611e41a5f61ec9563fdc85eb3d0bd76808d464615aa033bab
+Return code: 0
+Wall seconds: 0.816
+PASS: 30 exact identities/propagator checks; SymPy 1.14.0
+  general evolution identities: 6
+  rotor and picture conventions: 4
+  precession anchor: 7
+  stationary state contrast: 2
+  pure projective speed: 6
+  pulse order: 5
+Runtime: 0.537 s
+Scope: general qubit generator identities, exact finite rotations, uncertainty transport, pure-state tangent geometry, stationary mixed states, and ordered pulses.
+Not checked: the general path-length inequality, physical Hamiltonian selection, arbitrary time-ordered solutions, infinite-dimensional domains, experimental values, or teaching efficacy.
+
+
+## quantum/check_q7.py
+SHA256: d899b26a49516b2786154755ffc1cf024a4af45655e197000839f8a71977fabf
+Return code: 0
+Wall seconds: 1.69
+PASS: 41 exact identities/reduction checks; SymPy 1.14.0
+  composite algebra: 3
+  joint state and reductions: 6
+  local rotations: 1
+  general pure states: 5
+  entangling anchor: 9
+  correlations and reduced dynamics: 5
+  correlations and entanglement witness: 5
+  local measurements and no signalling: 7
+Runtime: 1.356 s
+Scope: general two-qubit Fano identities, complex pure-state reductions, exact entangling evolution, correlation-dependent local dynamics, witness formulas, and conditional/nonselective local measurements.
+Not checked: the separable fidelity inequality beyond its algebraic ingredients, complete mixed-state entanglement classification, a physical implementation of the coupling, experimental values, or teaching efficacy.
+
+
+## quantum/check_q8.py
+SHA256: 3d7ce61e49d97291276838632dbbb791e259263fd9afe848ac55b2da20cba089
+Return code: 0
+Wall seconds: 2.107
+PASS: 36 exact identities/operator checks; SymPy 1.14.0
+  local phase and covariance: 5
+  curvature and the Clifford square: 7
+  native GA right phase: 3
+  flux-threaded ring: 9
+  gauge versus phase imprint: 5
+  electromagnetic and Berry connections: 7
+Runtime: 1.662 s
+Scope: arbitrary smooth electromagnetic potentials and test fields, native GA right phase, the exact flux-threaded ring, physical phase imprinting, and the projected Berry/EM connection with its metric remainder.
+Not checked: quantum or electromagnetic dynamical postulates, global gauge classifications, self-adjointness or spectral completeness proofs, experimental persistent currents, adiabatic error bounds, or teaching efficacy.
+
+
+## quantum/check_capstone.py
+SHA256: 31081456773d506c00a599c1f8675460857fdbb9b1b3ce877c32ffa11c162e54
+Return code: 0
+Wall seconds: 2.41
+PASS: 43 exact grouped checks; SymPy 1.14.0
+  state, reduction, and uncertainty: 8
+  GA and internal geometry: 7
+  energy, current, and holonomy: 8
+  exact evolution and projection: 9
+  gauge and boundary conditions: 4
+  limits and physical scope: 7
+Runtime: 2.047 s
+Scope: the stipulated periodic spin-independent flux ring, the pure two-mode family, its exact GA/state-space geometry, current and energy, reductions, gauge domains, normal residual, and exact time evolution.
+Not checked: dynamical or composition postulates, experimental preparation, self-adjointness/completeness proofs, general mixed-state entanglement, autonomous projected dynamics, adiabatic error bounds, or teaching efficacy.

@@ -1,0 +1,21 @@
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{etoolbox}
+\definecolor{bookink}{HTML}{173642}
+\definecolor{booklink}{HTML}{1E5968}
+\AtBeginDocument{\hypersetup{linkcolor=booklink,urlcolor=booklink,citecolor=booklink}}
+\setlength{\emergencystretch}{3em}
+\setlength{\parskip}{0.4em}
+\setlength{\parindent}{0pt}
+\setlength{\headheight}{15pt}
+\allowdisplaybreaks[2]
+\AtBeginEnvironment{longtable}{\small}
+\renewcommand{\arraystretch}{1.12}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily Geometric Algebra and Quantum Mechanics}
+\fancyhead[R]{\small\sffamily Volume II}
+\fancyfoot[C]{\small\sffamily\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\sffamily\thepage}\renewcommand{\headrulewidth}{0pt}}

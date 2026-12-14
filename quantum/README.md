@@ -1,6 +1,8 @@
-# Geometric Algebra and Quantum Mechanics — bounded volume II
+# Geometric Algebra and Quantum Mechanics — volume II, v1.0.0
 
-Independent investigation on the quantum-mechanics branch. The electromagnetism v1.0.0 edition is frozen; do not modify it or merge into Gedanken. The branch is a storage decision, not a new public-release claim.
+The bounded quantum course is complete. Read the [assembled v1.0.0 manuscript](edition/Geometric_Algebra_and_Quantum_Mechanics_v1.0.0.md), beginning with the [reader guide](00-reader-guide.md). The [edition instructions](edition/README.md) explain how to reproduce the Markdown and reading PDF.
+
+This volume is maintained independently on the quantum-mechanics branch. The electromagnetism v1.0.0 edition is frozen; do not modify it or merge this project into Gedanken. Version 1.0.0 identifies the assembled teaching edition, not external peer review or a research-priority claim.
 
 ## Objective
 
@@ -16,15 +18,17 @@ Teach readers with undergraduate quantum mechanics to select a geometric operati
 | 6. Combining systems | What does entanglement mean geometrically? | Tensor/product structure, reductions |
 | 7. Local phase and EM coupling | Why is a connection required? | Covariant derivatives and curvature |
 
-Required course: seven chapters with one central example, two contrasts, six worked exercises each (42 total), a convention sheet, and a closing integrated problem. Final audit and versioned assembly are the stop gate. Dirac theory and multipartite generalization require explicit bridges; no claim that ordinary GA alone derives Born probabilities, spin quantization, or quantum dynamics. Use established results freely for insight; new priority requires primary-source comparison and independent proof. Keep research separate from student-facing lessons.
+The completed course has seven chapters with one central example, two contrasts and six worked exercises each (42 total), a convention reference, and a closing integrated problem. Dirac theory and multipartite generalization require explicit bridges; ordinary GA is not claimed to derive Born probabilities, spin quantization or quantum dynamics. Established results are used for insight, with research records kept separate from student-facing lessons.
 
 ## Status
 
-Q8: [chapter 7 — Local phase, electromagnetic curvature, and global consistency](07-local-phase-and-em.md) is developed with [six worked solutions](solutions/07-local-phase-and-em-solutions.md). The product rule leads to a phase-compatible derivative in both column-spinor and even-GA notation. Its commutators recover electric and magnetic curvature, while the Jacobi identity supplies the homogeneous Maxwell identities. The ring anchor gives a flux-dependent spectrum and current and shows how removing the potential transfers its effect into a twisted operator domain. The two contrasts distinguish gauge changes from physical phase imprints, and electromagnetic connections from the Berry connection of a varying internal state. An exact derivative decomposition recovers the quantum metric as a positive kinetic-energy term. See the [internal audit](audits/07-local-phase-and-em-audit.md).
+Q9 closes the course with [one spinor on a flux-threaded ring](capstone.md). The capstone connects the periodic GA rotor, local spin direction, orbital partial trace, concurrence, full uncertainty gap, Berry/electromagnetic comparison phases, current, kinetic energy and exact evolution. Its six closing checks distinguish zero current from stationarity and a coherent preparation from a separable mixture with the same coarse observations.
 
-All seven chapters and 42 of 42 exercise solutions are developed. Chapter drafting is complete. The course endpoint still requires the integrated closing problem, final consistency audit, and versioned assembly. Next is that closing integration, using a charged spinor on a flux-threaded ring to connect phase transport, spin–orbital correlations, uncertainty, and kinetic geometry. No additional core chapter is planned.
+The [full-volume audit](audits/volume-v1.0.0-audit.md) records the mathematical and pedagogical reviews, two capstone endpoint qualifications and targeted typography corrections. [The complete verification run](audits/verification-v1.0.0.txt) passed all nine scripts: 307 grouped exact checks, including the preserved seed, seven chapters and 43 capstone checks. These counts include overlapping identities and do not establish experimental or teaching effectiveness.
 
-## Current reading path
+The versioned assembly contains 17 source units: reader guide, seven chapters, capstone, conventions and seven solution files. Its [manifest](edition/build-manifest.json) preserves source/input hashes and checks that every mathematical expression survives assembly in order. The reading PDF has 123 pages, including its title and contents, with a vector capstone figure. The [edition verification record](audits/edition-verification-v1.0.0.json) records the final manuscript/PDF checksums and rendering checks.
+
+## Reading path
 
 | Chapter | Text | Worked solutions |
 |---|---|---|
@@ -36,12 +40,31 @@ All seven chapters and 42 of 42 exercise solutions are developed. Chapter drafti
 | 6 | [Combining systems: local states and joint geometry](06-combining-systems.md) | [Six solutions](solutions/06-combining-systems-solutions.md) |
 | 7 | [Local phase, electromagnetic curvature, and global consistency](07-local-phase-and-em.md) | [Six solutions](solutions/07-local-phase-and-em-solutions.md) |
 
-Shared [conventions](conventions.md) and [teaching ledger](ledger.md). The [Q1 research seed](q1-state-phase-geometry.md) is preserved as background, separate from the main reading path.
+Begin with the [reader guide](00-reader-guide.md), then read the chapters in order and finish with the [integrated capstone](capstone.md). Keep the shared [conventions](conventions.md) nearby. The [teaching ledger](ledger.md) and [Q1 research seed](q1-state-phase-geometry.md) are preserved as background, outside the main reading path.
 
-Verification scripts: [Q1](check_q1.py), [Q2](check_q2.py), [Q3](check_q3.py), [Q4](check_q4.py), [Q5](check_q5.py), [Q6](check_q6.py), [Q7](check_q7.py), [Q8](check_q8.py). Run the current chapter's checks with the following command from the repository root; SymPy is required.
+## Reproduction and completion boundary
+
+Verification scripts: [Q1](check_q1.py), [Q2](check_q2.py), [Q3](check_q3.py), [Q4](check_q4.py), [Q5](check_q5.py), [Q6](check_q6.py), [Q7](check_q7.py), [Q8](check_q8.py), and [capstone](check_capstone.py). From the repository root, run the capstone checks with SymPy installed:
 
 ~~~sh
-python quantum/check_q8.py
+python quantum/check_capstone.py
 ~~~
 
-Q8 checks arbitrary smooth-potential gauge covariance and curvature, the native GA right phase, the flux-threaded ring including both transformed boundary conditions, physical phase imprinting of a normalizable Gaussian, and the projected electromagnetic/Berry connection with its metric remainder. The ring's Fourier-domain argument and global interpretation are written explicitly. Symbolic checks do not establish global gauge classification, self-adjoint domains, experimental persistent currents, autonomous projected dynamics, adiabatic error bounds, or teaching effectiveness.
+Build the manuscript with:
+
+~~~sh
+python quantum/build_edition.py
+~~~
+
+The [edition instructions](edition/README.md) describe PDF export and its dependencies. The [plot source](plot_capstone.py) evaluates the capstone's exact formulas to reproduce the editable vector figure.
+
+The finite completion gates are satisfied:
+
+- [x] Seven core chapters with 42 complete exercise solutions.
+- [x] Reader entrance and shared conventions.
+- [x] Integrated capstone with six closing answer checks.
+- [x] Full mathematical and pedagogical review, with corrections incorporated.
+- [x] Executed verification suite and documented limits.
+- [x] Reproducible versioned manuscript and inspected reading PDF.
+
+The first quantum-edition completion campaign is closed. Preserve this edition and its evidence. Future work should identify a concrete erratum or a separately stated new scope and endpoint; no eighth core chapter or new investigation follows automatically.

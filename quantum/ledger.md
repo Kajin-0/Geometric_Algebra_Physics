@@ -91,3 +91,33 @@ The script was authored separately, read in full, and executed by the chapter au
 The script author's first run stopped because SymPy left conjugates of derivatives of declared real functions unsimplified. Replacing \(\overline{\partial_x\psi}\) by the equivalent \(\partial_x\overline\psi\) in the current implementation allowed the real-function assumptions to be applied before differentiation. The next script-author run and the final chapter-author run passed. No physics formula, target identity, tolerance, or approximation was changed.
 
 Written arguments supply the ring's Fourier self-adjoint realization, global gauge interpretation, general projection identity, and physical-scope qualifications. The symbolic checks do not establish global gauge classifications, experimental currents, autonomous projected dynamics, adiabatic error bounds, or teaching efficacy. Reviews are internal, not external peer review. Progress: 7/7 core chapters and 42/42 solutions. Chapter drafting is complete; the remaining bounded work is the integrated charged-spinor ring problem, final consistency audit, and versioned assembly.
+
+Q9 (2026-12-13, America/New_York): **bounded quantum edition v1.0.0 completed.** The [reader guide](00-reader-guide.md), [integrated capstone](capstone.md), [full-volume audit](audits/volume-v1.0.0-audit.md), [verification record](audits/verification-v1.0.0.txt) and [versioned assembly](edition/Geometric_Algebra_and_Quantum_Mechanics_v1.0.0.md) close the stated course. The [edition instructions](edition/README.md) give reproducible builds. No additional chapter or investigation is automatically opened.
+
+The capstone prepares \(c|n,\uparrow\rangle+s|n+w,\downarrow\rangle\), with \(c=\cos(\theta/2)\), \(s=\sin(\theta/2)\), integer \(w\ne0\), and the stipulated periodic spin-independent flux-ring Hamiltonian. A periodic native GA rotor describes its local spin direction; orbital partial trace gives spin vector \(\cos\theta\,e_3\). The pure-family concurrence is \(\sin\theta\), spin purity \((1+\cos^2\theta)/2\), and transverse full uncertainty gap \(\sin^2\theta\).
+
+The same family has \(\mathcal A_{\mathrm B,x}=(2\pi w/L)s^2\), \(g_{xx}=(2\pi w/L)^2c^2s^2\), and the exact kinetic split
+
+$$
+\langle H\rangle
+=E_*(n+ws^2-\alpha)^2+W_{\rm geom},
+\qquad
+W_{\rm geom}=E_*w^2c^2s^2
+=\frac{\operatorname{Var}(\pi)}{2m}.
+$$
+
+Thus \(\mathcal C^2=\mathcal U_{XY}=2(1-\mathcal P_{\rm spin})=4W_{\rm geom}/(E_*w^2)\) within the declared pure helical family. The separable mixture of the two components shares the listed reduced spin, energy, current and gap; a joint mode-spin correlation distinguishes it. The identity is therefore not a universal energy-entanglement law or a witness from those coarse data. At \(w=0\), the trace is recalculated before using mode orthogonality and the state is a product.
+
+Exact full evolution gives \(\Delta E=E_*w[2(n-\alpha)+w]\), normal residual \(QH\Psi=cs\Delta E f_nv\), and departure weight \(\|Q\Psi(t)\|^2=\sin^2\theta\sin^2(\Delta Et/(2\hbar))\). Zero current occurs at \(\alpha=n+ws^2\); stationarity for interior mixing occurs at \(\alpha=n+w/2\). A stationary member does not make the full fixed-ray family invariant. At degeneracy the total \(E_*w^2/4\) is independent of \(\theta\), with mean-momentum and metric terms proportional to \(\cos^2\theta,\sin^2\theta\). The vector figure compares this redistribution with the different current and stationarity conditions.
+
+Independent derivation and actual-file physics review checked the complete capstone and six closing answers. The only required scope edits were to state constant Bloch directions at the poles and to restrict the distinct-mixture comparison to \(0<\theta<\pi\). Both were applied and read back; final PASS. A separate complete-course reviewer read all seven chapters, all 42 solutions, the reader guide, capstone and conventions; final mathematical and pedagogical PASS with no unresolved correction.
+
+All nine scripts were executed in the final suite, returning zero: 42 seed checks, 222 chapter checks and 43 capstone checks, total 307 grouped exact checks with overlapping identities. Capstone author execution: SymPy 1.14.0, 2.047 seconds; sum of subprocess wall times 13.720 seconds. No numerical tolerance, random sampling or adiabatic approximation was added. The recorded script hashes make the execution scope reproducible.
+
+Rendering exposed bare ASCII mathematics in the early sources. Targeted LaTeX normalization corrected chapter 1, its solutions, the chapter 2 solutions and the opening convention bullets. The chapter's 16 original displays were byte-preserved, with a new proper Pauli-matrix display; all exercises and answers retained their mathematical meanings. Reviewers checked the original versus edited content. The builder additionally disables prose superscript/subscript interpretation. This was a presentation correction, not a physics correction.
+
+The assembled volume includes 17 full source units, 35,987 whitespace-delimited words, 153 heading anchors, 34 internal link occurrences and 2,811 preserved mathematical expressions (555 display, 2,256 inline). Pandoc's parsed mathematical sequence matches the source. The PDF has 123 pages, including title and contents, and a vector figure. Pandoc 3.1.11.1 with Tectonic 0.17.0 produced no overfull-box, missing-character, undefined-reference or Pandoc warnings. The [edition verification record](audits/edition-verification-v1.0.0.json) records checksums and inspected pages. The author also inspected representative final pages covering the guide, chapter 1, capstone, figure and early solution corrections.
+
+The physical mechanisms have established precedent in Havel-Doran, Aharonov-Bohm, Dalibard et al., and Anandan-Aharonov, as documented in the capstone and audit. This remains an internally reviewed teaching synthesis, with no claim of research priority, experimental validation or measured teaching effectiveness.
+
+**Completion gate satisfied:** seven chapters; 42 worked exercise solutions; reader entrance; convention reference; integrated capstone with six closing checks; final review; reproducible versioned manuscript; inspected reading PDF. The electromagnetism edition is preserved. Further work requires a concrete correction or a newly specified objective and endpoint.

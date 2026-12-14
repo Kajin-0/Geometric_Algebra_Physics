@@ -1,0 +1,28 @@
+{
+  "version": "1.0.0",
+  "date": "2026-12-13",
+  "title": "Geometric Algebra and Quantum Mechanics",
+  "subtitle": "Learning physics through states, phases, and operations",
+  "repository": "https://github.com/Kajin-0/Geometric_Algebra_Physics",
+  "branch": "quantum-mechanics",
+  "source_base_commit": "2f8ddac111d27f75dc6d0115dac4cb75680071c8",
+  "units": [
+    {"id": "reading", "path": "quantum/00-reader-guide.md", "kind": "orientation"},
+    {"id": "ch1", "path": "quantum/01-geometry-of-state.md", "kind": "chapter"},
+    {"id": "ch2", "path": "quantum/02-meaning-of-phase.md", "kind": "chapter"},
+    {"id": "ch3", "path": "quantum/03-squaring-operators.md", "kind": "chapter"},
+    {"id": "ch4", "path": "quantum/04-uncertainty.md", "kind": "chapter"},
+    {"id": "ch5", "path": "quantum/05-evolution.md", "kind": "chapter"},
+    {"id": "ch6", "path": "quantum/06-combining-systems.md", "kind": "chapter"},
+    {"id": "ch7", "path": "quantum/07-local-phase-and-em.md", "kind": "chapter"},
+    {"id": "capstone", "path": "quantum/capstone.md", "kind": "capstone"},
+    {"id": "conventions", "path": "quantum/conventions.md", "kind": "reference"},
+    {"id": "solutions1", "path": "quantum/solutions/01-state-solutions.md", "kind": "solutions"},
+    {"id": "solutions2", "path": "quantum/solutions/02-phase-solutions.md", "kind": "solutions"},
+    {"id": "solutions3", "path": "quantum/solutions/03-squaring-solutions.md", "kind": "solutions"},
+    {"id": "solutions4", "path": "quantum/solutions/04-uncertainty-solutions.md", "kind": "solutions"},
+    {"id": "solutions5", "path": "quantum/solutions/05-evolution-solutions.md", "kind": "solutions"},
+    {"id": "solutions6", "path": "quantum/solutions/06-combining-systems-solutions.md", "kind": "solutions"},
+    {"id": "solutions7", "path": "quantum/solutions/07-local-phase-and-em-solutions.md", "kind": "solutions"}
+  ]
+}

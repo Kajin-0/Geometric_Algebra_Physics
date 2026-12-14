@@ -1,0 +1,180 @@
+{
+  "version": "1.0.0",
+  "date": "2026-12-13",
+  "source_base_commit": "2f8ddac111d27f75dc6d0115dac4cb75680071c8",
+  "source_branch": "quantum-mechanics",
+  "required_units": 17,
+  "chapters": 7,
+  "core_solutions": 42,
+  "capstone_units": 1,
+  "source_whitespace_words": 35803,
+  "assembled_whitespace_words": 35987,
+  "headings": 153,
+  "internal_link_occurrences": 34,
+  "rewritten_source_relative_links": 46,
+  "rewritten_internal_links": 34,
+  "externalized_source_links": 11,
+  "mathematical_fidelity": {
+    "all_payloads_identical_in_order": true,
+    "expressions": 2811,
+    "display": 555,
+    "inline": 2256,
+    "payload_sha256": "dc536ad38ec95fc209d40075e75d642f8dc3e11be17cdf019542a92855c4f954"
+  },
+  "manuscript": "Geometric_Algebra_and_Quantum_Mechanics_v1.0.0.md",
+  "manuscript_sha256": "7aa6cc519f3500dda40b775ea5bfd971c824b3e0378cb242ebb745467a63cc1e",
+  "sources": {
+    "quantum/00-reader-guide.md": {
+      "unit": "reading",
+      "kind": "orientation",
+      "source_sha256": "327bee78c1d65ff13bd0d1f81a2b53beef89f0bbbec15c28c72b81fd9d1add7f",
+      "included_text_sha256": "327bee78c1d65ff13bd0d1f81a2b53beef89f0bbbec15c28c72b81fd9d1add7f",
+      "whitespace_words": 1236,
+      "math_expressions": 4
+    },
+    "quantum/01-geometry-of-state.md": {
+      "unit": "ch1",
+      "kind": "chapter",
+      "source_sha256": "09777de6208fd7d884c106e40391324cc5943211ec82206e0f6da2c06ed55d19",
+      "included_text_sha256": "09777de6208fd7d884c106e40391324cc5943211ec82206e0f6da2c06ed55d19",
+      "whitespace_words": 1913,
+      "math_expressions": 158
+    },
+    "quantum/02-meaning-of-phase.md": {
+      "unit": "ch2",
+      "kind": "chapter",
+      "source_sha256": "d13754ca3e93bf4f97f776171e912085d8f6c5bdea727f328559f697c6e6d00e",
+      "included_text_sha256": "d13754ca3e93bf4f97f776171e912085d8f6c5bdea727f328559f697c6e6d00e",
+      "whitespace_words": 2573,
+      "math_expressions": 166
+    },
+    "quantum/03-squaring-operators.md": {
+      "unit": "ch3",
+      "kind": "chapter",
+      "source_sha256": "c1b75f9e1f8ee89fca36c839e46b930f8f08f00b6e4bfb9a1e111cbfc41724bd",
+      "included_text_sha256": "c1b75f9e1f8ee89fca36c839e46b930f8f08f00b6e4bfb9a1e111cbfc41724bd",
+      "whitespace_words": 3209,
+      "math_expressions": 185
+    },
+    "quantum/04-uncertainty.md": {
+      "unit": "ch4",
+      "kind": "chapter",
+      "source_sha256": "04c8df8299301b6c29ccf24eb62bc3c9220ff5b284b978173025079933de2273",
+      "included_text_sha256": "04c8df8299301b6c29ccf24eb62bc3c9220ff5b284b978173025079933de2273",
+      "whitespace_words": 2820,
+      "math_expressions": 170
+    },
+    "quantum/05-evolution.md": {
+      "unit": "ch5",
+      "kind": "chapter",
+      "source_sha256": "447679888955df0462c2b40f19c4d9fff587d179577d56588212806f6280a807",
+      "included_text_sha256": "447679888955df0462c2b40f19c4d9fff587d179577d56588212806f6280a807",
+      "whitespace_words": 2724,
+      "math_expressions": 191
+    },
+    "quantum/06-combining-systems.md": {
+      "unit": "ch6",
+      "kind": "chapter",
+      "source_sha256": "f70b80a22dfc8f5d37da413e7972a1c17d1ba3a4e5fec1c667331846693b6787",
+      "included_text_sha256": "f70b80a22dfc8f5d37da413e7972a1c17d1ba3a4e5fec1c667331846693b6787",
+      "whitespace_words": 3088,
+      "math_expressions": 225
+    },
+    "quantum/07-local-phase-and-em.md": {
+      "unit": "ch7",
+      "kind": "chapter",
+      "source_sha256": "5c8d0cad517b00810e82095d2de4dec74a99d7e88c3733c8b5d1fcde018c9160",
+      "included_text_sha256": "5c8d0cad517b00810e82095d2de4dec74a99d7e88c3733c8b5d1fcde018c9160",
+      "whitespace_words": 3275,
+      "math_expressions": 158
+    },
+    "quantum/capstone.md": {
+      "unit": "capstone",
+      "kind": "capstone",
+      "source_sha256": "06aa4ed28ef734bc0f2fee0e33447440e0aac685de2469a086c41101de3838b5",
+      "included_text_sha256": "06aa4ed28ef734bc0f2fee0e33447440e0aac685de2469a086c41101de3838b5",
+      "whitespace_words": 2831,
+      "math_expressions": 182
+    },
+    "quantum/conventions.md": {
+      "unit": "conventions",
+      "kind": "reference",
+      "source_sha256": "0675d373681776101144417fc72a74df6fc369c6810e001476b73cf4c975b80b",
+      "included_text_sha256": "0675d373681776101144417fc72a74df6fc369c6810e001476b73cf4c975b80b",
+      "whitespace_words": 3034,
+      "math_expressions": 402
+    },
+    "quantum/solutions/01-state-solutions.md": {
+      "unit": "solutions1",
+      "kind": "solutions",
+      "source_sha256": "aacdf949cb8ecd1a70cc5ed0b09d70d255697716a5af82c269b566a9949a741c",
+      "included_text_sha256": "aacdf949cb8ecd1a70cc5ed0b09d70d255697716a5af82c269b566a9949a741c",
+      "whitespace_words": 618,
+      "math_expressions": 80
+    },
+    "quantum/solutions/02-phase-solutions.md": {
+      "unit": "solutions2",
+      "kind": "solutions",
+      "source_sha256": "44ea03564ce042f465a160037e3739ea53741c5d42a7495774cd734eff566dfa",
+      "included_text_sha256": "44ea03564ce042f465a160037e3739ea53741c5d42a7495774cd734eff566dfa",
+      "whitespace_words": 689,
+      "math_expressions": 64
+    },
+    "quantum/solutions/03-squaring-solutions.md": {
+      "unit": "solutions3",
+      "kind": "solutions",
+      "source_sha256": "f40d44eeb92171499eb2930722f3e641c579e8877cf0c8717ab95f7ddf767b28",
+      "included_text_sha256": "f40d44eeb92171499eb2930722f3e641c579e8877cf0c8717ab95f7ddf767b28",
+      "whitespace_words": 1431,
+      "math_expressions": 111
+    },
+    "quantum/solutions/04-uncertainty-solutions.md": {
+      "unit": "solutions4",
+      "kind": "solutions",
+      "source_sha256": "38820007e4abe3b9623c045b3ed1936769a8de5cc126925c03b7ac2a5e11c82b",
+      "included_text_sha256": "38820007e4abe3b9623c045b3ed1936769a8de5cc126925c03b7ac2a5e11c82b",
+      "whitespace_words": 1428,
+      "math_expressions": 180
+    },
+    "quantum/solutions/05-evolution-solutions.md": {
+      "unit": "solutions5",
+      "kind": "solutions",
+      "source_sha256": "eff0dc7e087575d1afb8fee9fed68d56a9c7d61ee9aec20f58432aca6b339df4",
+      "included_text_sha256": "eff0dc7e087575d1afb8fee9fed68d56a9c7d61ee9aec20f58432aca6b339df4",
+      "whitespace_words": 1565,
+      "math_expressions": 163
+    },
+    "quantum/solutions/06-combining-systems-solutions.md": {
+      "unit": "solutions6",
+      "kind": "solutions",
+      "source_sha256": "2c77ddac8ba4e72f42f6a94010af499f91a0e73bab2736648cb52c76d3a710da",
+      "included_text_sha256": "2c77ddac8ba4e72f42f6a94010af499f91a0e73bab2736648cb52c76d3a710da",
+      "whitespace_words": 1590,
+      "math_expressions": 200
+    },
+    "quantum/solutions/07-local-phase-and-em-solutions.md": {
+      "unit": "solutions7",
+      "kind": "solutions",
+      "source_sha256": "29f7ab2f6d3c56dbac0dc692cca746f315d7334c6623d895fde22dc4b7987a7b",
+      "included_text_sha256": "29f7ab2f6d3c56dbac0dc692cca746f315d7334c6623d895fde22dc4b7987a7b",
+      "whitespace_words": 1779,
+      "math_expressions": 172
+    }
+  },
+  "solution_counts": {
+    "quantum/solutions/01-state-solutions.md": 6,
+    "quantum/solutions/02-phase-solutions.md": 6,
+    "quantum/solutions/03-squaring-solutions.md": 6,
+    "quantum/solutions/04-uncertainty-solutions.md": 6,
+    "quantum/solutions/05-evolution-solutions.md": 6,
+    "quantum/solutions/06-combining-systems-solutions.md": 6,
+    "quantum/solutions/07-local-phase-and-em-solutions.md": 6
+  },
+  "assembly_inputs": {
+    "quantum/edition/route.json": "d4aff0d879ff261ab6437dd1a8d3ae7422d475d9e42dfa0b9a48e0f6e3233d27",
+    "quantum/edition/pdf-preamble.tex": "6cda468217c8a07f9e9c2389ef4f53379a7662174ac93c3cc0e48a71505b529f",
+    "quantum/build_edition.py": "c0c1eb3b33ebab13a65ef90d3f91a2ed81fa23153c2ad118ece0f9a5e393e2b1",
+    "quantum/plot_capstone.py": "f32f0fd3dc3b55e8e4d318d5d36f8c2c9c9ef815fec947f47dde7976461919cf",
+    "quantum/figures/capstone-energy-and-current.svg": "50910dba45e8e4488afe241a4a13a85c5367313f47d9c552a8b96e9909f04528"
+  }
+}
