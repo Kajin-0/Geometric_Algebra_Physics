@@ -20,9 +20,9 @@ Required course: seven chapters with one central example, two contrasts, six wor
 
 ## Status
 
-Q4: [chapter 3 — Squaring quantum operators](03-squaring-operators.md) is developed with [six worked solutions](solutions/03-squaring-solutions.md). The ordered square exposes magnetic coupling; a uniform-field example connects the spin and orbital terms to a cancellation and a positivity bound. Two contrasts separate gauge choice from field strength and free dispersion from interaction choice. The Dirac bridge states the additional dynamics selecting the Pauli model. A final extension recovers the electric time–space commutator and shows what squaring an equation can lose. See the [internal audit](audits/03-squaring-audit.md).
+Q5: [chapter 4 — Uncertainty, covariance, and geometric area](04-uncertainty.md) is developed with [six worked solutions](solutions/04-uncertainty-solutions.md). The symmetric and antisymmetric parts of an ordered fluctuation product give the full uncertainty relation. For a qubit, its exact gap factors into the squared area of the observable vectors and the state's mixedness. One spin example distinguishes a zero commutator expectation from compatible observables. Two contrasts separate saturation from minimum uncertainty and pure-qubit equality from larger state spaces. A final transfer recovers chapter 3's orbital magnetic energy floor. See the [internal audit](audits/04-uncertainty-audit.md).
 
-Three of seven chapters and 18 of 42 exercise solutions are developed. The course endpoint remains the seven-chapter text, 42 solutions, integrated closing problem, final audit, and versioned assembly. Next: chapter 4, uncertainty from symmetric and antisymmetric operator products. Final integration and assembly are pending.
+Four of seven chapters and 24 of 42 exercise solutions are developed. The course endpoint remains the seven-chapter text, 42 solutions, integrated closing problem, final audit, and versioned assembly. Next: chapter 5, unitary evolution, conserved quantities, and the geometry of generators. Final integration and assembly are pending.
 
 ## Current reading path
 
@@ -31,13 +31,14 @@ Three of seven chapters and 18 of 42 exercise solutions are developed. The cours
 | 1 | [The geometry of a state](01-geometry-of-state.md) | [Six solutions](solutions/01-state-solutions.md) |
 | 2 | [The meaning of quantum phase](02-meaning-of-phase.md) | [Six solutions](solutions/02-phase-solutions.md) |
 | 3 | [Squaring quantum operators](03-squaring-operators.md) | [Six solutions](solutions/03-squaring-solutions.md) |
+| 4 | [Uncertainty, covariance, and geometric area](04-uncertainty.md) | [Six solutions](solutions/04-uncertainty-solutions.md) |
 
 Shared [conventions](conventions.md) and [teaching ledger](ledger.md). The [Q1 research seed](q1-state-phase-geometry.md) is preserved as background, separate from the main reading path.
 
-Verification scripts: [Q1](check_q1.py), [Q2](check_q2.py), [Q3](check_q3.py), [Q4](check_q4.py). Run the current chapter's checks with the following command from the repository root; SymPy is required.
+Verification scripts: [Q1](check_q1.py), [Q2](check_q2.py), [Q3](check_q3.py), [Q4](check_q4.py), [Q5](check_q5.py). Run the current chapter's checks with the following command from the repository root; SymPy is required.
 
 ~~~sh
-python quantum/check_q4.py
+python quantum/check_q5.py
 ~~~
 
-Q4 checks formal identities and specific constructions, not self-adjointness, approximation error bounds, experimental values, or teaching effectiveness.
+Q5 checks exact qubit identities, spectral ingredients and attaining states, and differential moments of explicit normalizable continuum states. It does not establish general self-adjoint domains, measurement-disturbance relations, experimental uncertainty, or teaching effectiveness.
